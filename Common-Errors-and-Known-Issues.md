@@ -23,7 +23,7 @@ This is likely a network firewall issue related to cellular networks. A common s
 
 However, you can deploy your own TURN server.  A popular one is called Coturn, and it might solve your problems.  Since obs.ninja is open source, it’s easy to download the code, add your TURN server settings, and just host the code on a private website yourself. Perhaps on the same server as your Coturn server.  I’ve included basic instructions on how to deploy a TURN server in the following link:
 
-Host your own TURN server<br/>
+**Host your own TURN server**<br/>
 [https://github.com/steveseguin/obsninja/blob/master/turnserver.conf](https://github.com/steveseguin/obsninja/blob/master/turnserver.conf)
 
 Google Cloud offers a free small server for life, so it’s possible to do this for free, so long as you keep it all private.
@@ -55,8 +55,8 @@ If the stream *freezes* mid-stream (e.g., 15 or 30 minutes) in, that seems to be
 
 With the perma-link option, there is a basic auto-reconnect, so maybe that will be enough.
 
-## <a name="down"></a>Is the obs.ninja server down?
-The "o" in obs.ninja,in the top left (https://imgur.com/Alox9I5), will go red as an indication that the client cannot talk to the OBS.ninja server. It will *NOT* try to reconnect automatically, although that is a coming feature I will add eventually.
+## <a name="down"></a>Is the OBS.ninja server down?
+The "O" in OBS.ninja,in the top left (https://imgur.com/Alox9I5), will go red as an indication that the client cannot talk to the OBS.ninja server. It will *NOT* try to reconnect automatically, although that is a coming feature I will add eventually.
 
 If on mobile and you tab away from the site, the server connection may be lost. 
 
@@ -94,13 +94,13 @@ However, my goal is to be compatible with as many devices as possible.  If you a
 * If a smartphone, what orientation and what camera (Front/Rear)?
 * Are you using AUDIO or NO AUDIO device? If not using an audio device, perhaps that is causing an issue.
  
-## <a name="bnr"></a>How do control bitrate/quality?
+## <a name="bnr"></a>How do I control bitrate/quality?
 You will soon be able to adjust the bitrate of the streams; to some extent at least. For those gaming, around 20-mbps on a local area network should be quite possible, or around 1080p30 for gaming.
 
 I'd recommend people still use the defaults still for gaming, which is set to 720p.
 The bitrate controls will be accessible initially by means of a URL parameter, along with width/height. Something like https://obs.ninja/beta/?streamid=yyyyy&bitrate=10000 will let the viewer request different bitrates. Obviously, if you try to force it to go higher than your connection can handle, you'll just see a loss of frame rate or corrupted video.
 
-## <a name="persistent"></a>How do I set up a persistent stream that can be disconnected and reconnected, without generating a new URL.
+## <a name="persistent"></a>How do I set up a persistent stream that can be disconnected and reconnected, without generating a new URL?
 
 * If you connect with the "?permaid=xxxx" URL parameter set, you essentially are telling the system what you want the streamID to be.
 * As long as it is not already in use, you can publish to that streamID. If the connection fails and does not reconnect automatically, just refresh the page and it will try to connect again.
