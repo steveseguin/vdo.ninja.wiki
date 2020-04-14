@@ -1,4 +1,4 @@
-## Grey spinning window
+## <a name="greyspin"></a>Grey spinning window
 _If you are experiencing this issue and you are using [MacOS](#MacOS), please refer to the MacOS specific section_
 
 If this happens, there could be numerous reasons.
@@ -12,13 +12,13 @@ I don't quite support this yet, but I will at some point.
 ### Are you using an iPhone? 
 If the resolution is not supported by both parties, no error will be thrown. Try setting the width/height to something like 640x360.
 
-### Are you within a Condo building or corporate office?
+### Are you within a condo building or corporate office?
 Firewalls may be setup that block traffic of this type. Talk to your network administrator
 Other problems? Check test.webrtc.org and see if anything is marked as "RED". You can also try different networks and see if that helps.
 
 In the meantime, obs.ninja/old is up, and will remain up until I can resolve all the issues with the new release.  This may solve your issue temporarily.  So if you have this problem , where you see the fullscreen video, but it is just grey and spinning, then it could be a network issue.
 
-## Browser source doesn’t load when source is a mobile phone or cellular network
+## <a name="browserload"></a>Browser source doesn’t load when source is a mobile phone or cellular network
 This is likely a network firewall issue related to cellular networks. A common solution to this problem is to use a TURN server, which assists in communications of multimedia applications through firewalls.  While a TURN server can sometimes fix this, its implementation is more for advanced users, and it costs money, as well as opens the system up to abuse if made public.  As a result, obs.ninja does not come with one.
 
 However, you can deploy your own TURN server.  A popular one is called Coturn, and it might solve your problems.  Since obs.ninja is open source, it’s easy to download the code, add your TURN server settings, and just host the code on a private website yourself. Perhaps on the same server as your Coturn server.  I’ve included basic instructions on how to deploy a TURN server in the following link:
@@ -38,7 +38,7 @@ Another option is to run OBS in the cloud on a virtual workstation.
 
 If it is important, you can also ask me and I can give your temporary access to my personal TURN server. We can debug any issues and get you setup with your own personal and private TURN server for pretty much free.
 
-## Video is pixelated
+## <a name="pixelated"></a>Video is pixelated
 "Pixelation" (as seen here: https://imgur.com/oKEPOvu) is a difficult issue to troubleshoot as there are several potential upstream configurations which can ultimately lead to high packet loss which is the primary cause. Here are some potential fixes and configurations that may assist in lowering packet loss:
 
 * Change the video codec or video encoder used: h264, VP8, and VP9. Or just try Firefox vs Chrome.  Each codec fails differently when the connection becomes suddenly unstable, but you may prefer the way one fails better over another. Also, each browser does encoding differently.
@@ -50,12 +50,12 @@ If it is important, you can also ask me and I can give your temporary access to 
 * Do not watch a 4K netflix video while streaming; it will increase network congestion and can cause packet loss/bufferbloat.
 * If you have LOW QUALITY video, or low resolution or low bitrates, that perhaps can be adjusted. Please see below re: [bitrates and resolutions](#bnr)
 
-## Video freezes mid-stream
+## <a name="freezes"></a>Video freezes mid-stream
 If the stream *freezes* mid-stream (e.g., 15 or 30 minutes) in, that seems to be an issue quite a few people have had. New code has been added in hopes it will reduce how often that happens, but will continue until an auto-reconnecting feature can be implemented.
 
 With the perma-link option, there is a basic auto-reconnect, so maybe that will be enough.
 
-## Is the obs.ninja server down?
+## <a name="down"></a>Is the obs.ninja server down?
 The "o" in obs.ninja,in the top left (https://imgur.com/Alox9I5), will go red as an indication that the client cannot talk to the OBS.ninja server. It will *NOT* try to reconnect automatically, although that is a coming feature I will add eventually.
 
 If on mobile and you tab away from the site, the server connection may be lost. 
@@ -68,7 +68,7 @@ The video stream happens over a direct peer connection. This connection can be p
 
 Auto-reconnecting does depend on the server though.  When connected over a high quality LAN , two devices really shouldn't see their connection fail though, but if it happens often, please let me know.
 
-## Why can’t I screenshare from certain devices?
+## <a name="screenshare"></a>Why can’t I screenshare from certain devices?
 The Screen sharing feature is highly dependent on the operating system of the device whose screen you are trying to capture.
 
 * Chrome browser used on a PC is most compatible, fully supporting screen sharing with audio.
@@ -80,7 +80,7 @@ In either case, you can use Native mobile apps to solve this problem, but I have
 
 There are existing platform specific solutions solution available which provide this functionality using alternative protocols, (such RTMP), but they come with their own headaches, often with high latency and heavy processing overhead, and are outside the scope of this project.
 
-## I get “Overconstrained" Camera Error when using OBS.Ninja
+## <a name="overconstrained"></a>I get “Overconstrained" Camera Error when using OBS.Ninja
 If you get an Overconstrained error, it typically means the webcam or camera device has settings that are not compatible with obs.ninja code. With every camera being different, and everyone wanting high-quality video, it's a game of whack-a-mole to address each specific instance.  
 
 However, my goal is to be compatible with as many devices as possible.  If you are encountering this error, and would like for it to be addressed, you can help me debug by providing the following information on one the community platforms.
@@ -100,34 +100,35 @@ You will soon be able to adjust the bitrate of the streams; to some extent at le
 I'd recommend people still use the defaults still for gaming, which is set to 720p.
 The bitrate controls will be accessible initially by means of a URL parameter, along with width/height. Something like https://obs.ninja/beta/?streamid=yyyyy&bitrate=10000 will let the viewer request different bitrates. Obviously, if you try to force it to go higher than your connection can handle, you'll just see a loss of frame rate or corrupted video.
 
-## How do I set up a persistent stream that can be disconnected and reconnected, without generating a new URL. 
+## <a name="persistent"></a>How do I set up a persistent stream that can be disconnected and reconnected, without generating a new URL.
+
 * If you connect with the "?permaid=xxxx" URL parameter set, you essentially are telling the system what you want the streamID to be.
 * As long as it is not already in use, you can publish to that streamID. If the connection fails and does not reconnect automatically, just refresh the page and it will try to connect again.
 * A permaID can be up to around 30-characters in length, so it gives you a way to label the stream for easier reference in OBS later.
 * Also there is a hack to create a reusable custom URL. If you open the the Generate Link box and then click on the Invite Link (just above the QR) to open it, you will get a link in the address bar that looks something like this: https://obs.ninja/?permaid=fH6iAk2, you can then manually change the code to something more memorable for you needs, like https://obs.ninja/?permaid=daves_obs_camera_1. Then you can use the custom link to add a camera or screenshare.
 * The best part of this is that you can put this custom link in your OBS or OBS Streamlab (the 'streamid' version, aka https://obs.ninja/?streamid=daves_obs_camera_1 and reuse it as many times as you like, providing no one else creates the same link while you are not using it. This is very nice for setting up templates in OBS.
 
-# Platform Specific Issues
+# <a name="platform"></a>Platform Specific Issues
 
 ## <a name="MacOS"></a>Mac OS
 There are currently several known issues with MacOS and obs.ninja.  Some of these issues are beyond the scope and control of obs.ninja and require changes to be made to the Mac operating system itself.  As described below, there are specific work arounds for some issues, and recent developments in the MacOS which are helping to resolve these issues.  
 
 In the interim, a general workaround which provides the most compatibility is to use OBS v23, rather than the most recent release.  The most recent Beta release of StreamLabs OBS seems also to be addressing some of these issues.
 
-### How to capture audio on Mac?
+### <a name="macaudio"></a>How to capture audio on Mac?
 Everything is being done to provide this capability.  However,  this limitation is a function of how MacOS and Chrome cooperate and is mostly out of my control.
 
 As a workaround, I would suggest you install OBS v23 and use an audio loop back plugin to capture the audio recording.  Alternatively, you can try a screen-capture using OBS v23 with the playback happening in Chrome.
 
 You can track progress on this issue here:[https://github.com/obsproject/obs-browser/issues/209](https://github.com/obsproject/obs-browser/issues/209).  The Chrome embedded team needs to push a patch, and until they do, OBS on Mac is broken. StreamLabs Beta for MacOS will also work, but the video will be choppy on most computers, so it's not a great solution. I assume this is due to the lack of hardware acceleration.
 
-## iOS 
+## <a name="ios"></a>iOS 
 iOS users, please upgrade your iOS to v13.4 (from 13.3)
 There is a bug in 13.3 that can cause the camera to not load sometimes.
 
 Another issue with iOS is that you need to close ALL OLD browser tabs in iOS Safari that have made use of the camera, including old OBS.ninja tabs.  If not, the camera will not load/appear
 
-## Firefox
+## <a name="firefox"></a>Firefox
 Firefox is not fully supported yet, though is functional intermittendly.  It is recommend that you use:
 
 * Chrome on PC
