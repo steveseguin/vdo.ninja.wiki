@@ -26,3 +26,7 @@
 * * [How to capture audio on Mac?](https://github.com/steveseguin/obsninja/wiki/FAQ#macaudio)
 #### * [iOS](https://github.com/steveseguin/obsninja/wiki/FAQ#ios)
 #### * [Firefox](https://github.com/steveseguin/obsninja/wiki/FAQ#firefox)
+
+# [Guide's and How-to's](https://github.com/steveseguin/obsninja/wiki/Guides-and-How-to's)
+* [How to turn your mobile phone camera into a webcam with OBS.ninja (Quick Guide)](https://github.com/steveseguin/obsninja/wiki/Guides-and-How-to's#howto_webcam")
+
