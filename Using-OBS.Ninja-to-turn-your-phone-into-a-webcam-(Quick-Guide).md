@@ -6,14 +6,17 @@ Download it from here: [https://obsproject.com/forum/resources/obs-virtualcam.53
 Once installed, this is how you turn it on:
 
 **How To Use:**
+
     1. Selecting Tools -> VirtualCam
     2. Press start button and close dialogue
     3. Open your 3rd party program and choose "OBS-Camera" as a Video input
 
 **Use Cases:**
+
 OBS VirtualCam is fully compatible with OBS.ninja and is useful for connecting MULTIPLE different OBS mixers together remotely, so you can take turn producing a show. You can also use it to turn your smartphone into webcam. You can also share your "live show" with a small group of friends, perhaps those who are also in the show with you, so everyone has a real-time view of the show that is going on.
 
 _**Notes:**_
+
 It's not compatible with MacOS, but there are alternatives for mac users out there. I just haven't been able to figure them out yet. (I'm not a mac user really).
 
 Sometimes you may need to stop/restart the VirtualCam if it starts crashing your computer.
