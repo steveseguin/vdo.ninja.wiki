@@ -21,7 +21,7 @@
 * [I get "Overconstrained" camera error when using OBS.ninja](https://github.com/steveseguin/obsninja/wiki/Common-Errors-and-Known-Issues#overconstrained)
 * [How do I control bitrate/quality?](https://github.com/steveseguin/obsninja/wiki/Common-Errors-and-Known-Issues#bnr)
 * [How do I set up a persistent stream that can be disconnected and reconnected, without generating a new URL?](https://github.com/steveseguin/obsninja/wiki/Common-Errors-and-Known-Issues#persistent)
-### Platform Specific Issues<br/>
+### [Platform Specific Issues](https://github.com/steveseguin/obsninja/wiki/Common-Errors-and-Known-Issues#platform)<br/>
 #### * [MacOS](https://github.com/steveseguin/obsninja/wiki/Common-Errors-and-Known-Issues#MacOS)
 * * [How to capture audio on Mac?](https://github.com/steveseguin/obsninja/wiki/Common-Errors-and-Known-Issues#macaudio)
 #### * [iOS](https://github.com/steveseguin/obsninja/wiki/Common-Errors-and-Known-Issues#ios)
