@@ -1,13 +1,3 @@
-## <a name="info"></a>Where can I get more information and support?
-
-**Web service URL:** [https://obs.ninja](https://obs.ninja)<br/>
-**Project development URL**: [https://github.com/steveseguin/obsninja](https://github.com/steveseguin/obsninja)<br/>
-**developer/maintainer**: [steve@seguin.email](mailto:steve@seguin.email)
-
-_**Community Support**_<br/>
-**Discord:** [discord.gg/6RqafB](discord.gg/6RqafB)<br/>
-**Reddit:** [reddit.com/r/obsninja](reddit.com/r/obsninja)
-
 ## <a name="whatis"></a>What is obs.ninja?
 In its’ simplest form, obs.ninja brings video from a smartphone, tablet, laptop or computer, directly into your OBS video stream, over the internet.  
 
