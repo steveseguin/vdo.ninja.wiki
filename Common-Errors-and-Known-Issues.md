@@ -3,7 +3,7 @@ _If you are experiencing this issue and you are using [MacOS](#MacOS), please re
 
 If this happens, there could be numerous reasons.
  
-## Are you using cellular?
+### Are you using cellular?
 If you are on cellular, my TURN server may be down or overloaded. Ask me to check if you suspect so. Or, if you are an advanced user, setting up your own is ideal. I'm working on a better guide, but I have a basic guide out already. See more information below.
 
 ### Are you on IPv6? 
