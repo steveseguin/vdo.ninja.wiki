@@ -45,7 +45,7 @@ If it is important, you can also ask me and I can give your temporary access to 
 * Also there is a hack to create a reusable custom URL. If you open the the Generate Link box and then click on the Invite Link (just above the QR) to open it, you will get a link in the address bar that looks something like this: https://obs.ninja/?permaid=fH6iAk2, you can then manually change the code to something more memorable for you needs, like https://obs.ninja/?permaid=daves_obs_camera_1. Then you can use the custom link to add a camera or screenshare.
 * The best part of this is that you can put this custom link in your OBS or OBS Streamlab (the 'streamid' version, aka https://obs.ninja/?streamid=daves_obs_camera_1 and reuse it as many times as you like, providing no one else creates the same link while you are not using it. This is very nice for setting up templates in OBS.
 
-#<a name="MacOS"></a> Mac OS
+# <a name="MacOS"></a>Mac OS
 There are currently several known issues with MacOS and obs.ninja.  Some of these issues are beyond the scope and control of obs.ninja and require changes to be made to the Mac operating system itself.  As described below, there are specific work arounds for some issues, and recent developments in the MacOS which are helping to resolve these issues.  
 
 In the interim, a general workaround which provides the most compatibility is to use OBS v23, rather than the most recent release.  The most recent Beta release of StreamLabs OBS seems also to be addressing some of these issues.
