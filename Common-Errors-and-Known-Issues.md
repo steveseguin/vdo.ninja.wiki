@@ -48,12 +48,57 @@ If it is important, you can also ask me and I can give your temporary access to 
 * Normally the video should "fix itself" after a moment of so, but if it persists for long is unusual.  It might be possible to have it "fix" itself faster with adding code, but this also might be a browser-related issue.
 * Connect over ETHERNET and avoid DSL connections. This lowers the packet loss. Do so for both OBS and the video-connected device.
 * Do not watch a 4K netflix video while streaming; it will increase network congestion and can cause packet loss/bufferbloat.
-* If you have LOW QUALITY video, or low resolution or low bitrates, that perhaps can be adjusted. Please see below re: bitrates and resolutions
+* If you have LOW QUALITY video, or low resolution or low bitrates, that perhaps can be adjusted. Please see below re: [bitrates and resolutions](#bnr)
 
 ## Video freezes mid-stream
 If the stream *freezes* mid-stream (e.g., 15 or 30 minutes) in, that seems to be an issue quite a few people have had. New code has been added in hopes it will reduce how often that happens, but will continue until an auto-reconnecting feature can be implemented.
 
 With the perma-link option, there is a basic auto-reconnect, so maybe that will be enough.
+
+## Is the obs.ninja server down?
+The "o" in obs.ninja,in the top left (https://imgur.com/Alox9I5), will go red as an indication that the client cannot talk to the OBS.ninja server. It will *NOT* try to reconnect automatically, although that is a coming feature I will add eventually.
+
+If on mobile and you tab away from the site, the server connection may be lost. 
+
+If the O is red, then you will need to REFRESH the page to reconnect. I'll fix this hassle eventually.
+
+However, if the server goes down, the video stream will NOT stop if already start, as the video stream does not go thru the server. If the server goes down it just means that no one new can connect to the stream anymore, but if already connected, you are fine. I may also fix this in the future, but I don't see the urgency for it.
+
+The video stream happens over a direct peer connection. This connection can be pretty unstable as cellular phones are not the most reliable things in the world. If a video stream dies, it is not the server's fault, but a failure of the peers to hold a reliable connection open. 
+
+Auto-reconnecting does depend on the server though.  When connected over a high quality LAN , two devices really shouldn't see their connection fail though, but if it happens often, please let me know.
+
+## Why can’t I screenshare from certain devices?
+The Screen sharing feature is highly dependent on the operating system of the device whose screen you are trying to capture.
+
+* Chrome browser used on a PC is most compatible, fully supporting screen sharing with audio.
+* Firefox on PC supports screen sharing, but it cannot screen share with audio. 
+* Safari on iOS does not yet support it officially, although it does support it with the "technical builds" designed for developers. Until Apple officially supports, there isn't much I can do there easily.
+* Android does not support it and it is doubtful that it will in the near future.
+
+In either case, you can use Native mobile apps to solve this problem, but I have not made one yet to do so.  If I do, it won't be anytime soon.
+
+There are existing platform specific solutions solution available which provide this functionality using alternative protocols, (such RTMP), but they come with their own headaches, often with high latency and heavy processing overhead, and are outside the scope of this project.
+
+## I get “Overconstrained" Camera Error when using OBS.Ninja
+If you get an Overconstrained error, it typically means the webcam or camera device has settings that are not compatible with obs.ninja code. With every camera being different, and everyone wanting high-quality video, it's a game of whack-a-mole to address each specific instance.  
+
+However, my goal is to be compatible with as many devices as possible.  If you are encountering this error, and would like for it to be addressed, you can help me debug by providing the following information on one the community platforms.
+
+* Does https://obs.ninja/old/ work for your device?
+* Does https://obs.ninja/ work?
+* Please go to the following website, run it's test, and share the results with me. https://test.webrtc.org/ 
+* I'm interested in the detailed camera results as shown like: https://imgur.com/POYazSI You will notice that some resolutions are not supported. (Please select the camera you are having problems with from the menu there before running the test. You can also export the results, vs screen capping, but either works)
+* What browser are you using? Mobile, MacOS, or PC? What version?
+* What camera, webcam, HDMI capture card, or smartphone are you using? Are there any special frame rates resolution set?
+* If a smartphone, what orientation and what camera (Front/Rear)?
+* Are you using AUDIO or NO AUDIO device? If not using an audio device, perhaps that is causing an issue.
+ 
+## <a name="bnr"></a>How do control bitrate/quality?
+You will soon be able to adjust the bitrate of the streams; to some extent at least. For those gaming, around 20-mbps on a local area network should be quite possible, or around 1080p30 for gaming.
+
+I'd recommend people still use the defaults still for gaming, which is set to 720p.
+The bitrate controls will be accessible initially by means of a URL parameter, along with width/height. Something like https://obs.ninja/beta/?streamid=yyyyy&bitrate=10000 will let the viewer request different bitrates. Obviously, if you try to force it to go higher than your connection can handle, you'll just see a loss of frame rate or corrupted video.
 
 ## How do I set up a persistent stream that can be disconnected and reconnected, without generating a new URL. 
 * If you connect with the "?permaid=xxxx" URL parameter set, you essentially are telling the system what you want the streamID to be.
@@ -81,3 +126,14 @@ iOS users, please upgrade your iOS to v13.4 (from 13.3)
 There is a bug in 13.3 that can cause the camera to not load sometimes.
 
 Another issue with iOS is that you need to close ALL OLD browser tabs in iOS Safari that have made use of the camera, including old OBS.ninja tabs.  If not, the camera will not load/appear
+
+## Firefox
+Firefox is not fully supported yet, though is functional intermittendly.  It is recommend that you use:
+
+* Chrome on PC
+* Chrome on Android (maybe Opera if issues arise with Chrome)
+* Chrome on MacOS
+* Safari on iOS
+
+OBS uses Chrome (CEF), so there should be fewest issues if you stick to using Chrome.
+Firefox will be supported when I have time, but it remains a low-priority considering the more critical issues that exist.
