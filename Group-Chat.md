@@ -1,6 +1,6 @@
 The ‘Group Chat’ feature creates a virtual room where multiple devices can direct their video, and where a ‘director’ can manage those multiple sources for ultimate use in OBS either as individual sources or as a singular pre-mixed source containing all selected videos. 
 
-## How does Group Chat work?
+## <a name="howgroup"></a>How does Group Chat work?
 Group chat is a work in progress, and features are actively being added/updated.  Currently, this is how it is implemented: 
 
 * Guests have their own link to join the chat room. They will be able to see all of those in the chatroom, including themselves.
@@ -11,7 +11,7 @@ Group chat is a work in progress, and features are actively being added/updated.
 
 Using OBS Virtualcam (or the Mac equivalent), you can even let your guests view the live stream with sub-100ms of latency. Ideally, they would want to watch it muted though,as otherwise they would hear themselves.
 
-## How many people does the Group chat support?
+## <a name="howmanygroup"></a>How many people does the Group chat support?
 There is no technical limit restricting the number of ‘people’ in a group chat.  The limititation is more a function of video decoding processor power on the host computer and (to a lesser degree) network bandwidth. 
 
 Currently it is designed to accommodate up to 4 people; it might be able to do more, but the weakest link in the group would likely cause it to fail before then.  If you want a group chat that can handle, (lets say 20 people even), it can be done, but no one has asked for it yet.
