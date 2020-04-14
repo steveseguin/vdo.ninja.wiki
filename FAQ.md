@@ -60,7 +60,7 @@ It is most helpful to report bugs via the official [Github](https://github.com/s
 ## <a name="justobs"></a>Can I use obs.ninja with other broadcast software?
 The technologies used in the creation of obs.ninja are application agnostic.  It doesn’t know how the output URL is being used.  To that end, any software that can use a browser based source should be capable of using the output URL provided by obs.ninja.  However, obs.ninja is only officially tested using OBS ([obsproject.com](http://obsproject.com)), and functionality developed to address the needs of that user base.
 
-# Group Chat
+# <a name="groupchat"></a>Group Chat
 
 The ‘Group Chat’ feature creates a virtual room where multiple devices can direct their video, and where a ‘director’ can manage those multiple sources for ultimate use in OBS either as individual sources or as a singular pre-mixed source containing all selected videos. 
 
