@@ -38,6 +38,23 @@ Another option is to run OBS in the cloud on a virtual workstation.
 
 If it is important, you can also ask me and I can give your temporary access to my personal TURN server. We can debug any issues and get you setup with your own personal and private TURN server for pretty much free.
 
+## Video is pixelated
+"Pixelation" (as seen here: https://imgur.com/oKEPOvu) is a difficult issue to troubleshoot as there are several potential upstream configurations which can ultimately lead to high packet loss which is the primary cause. Here are some potential fixes and configurations that may assist in lowering packet loss:
+
+* Change the video codec or video encoder used: h264, VP8, and VP9. Or just try Firefox vs Chrome.  Each codec fails differently when the connection becomes suddenly unstable, but you may prefer the way one fails better over another. Also, each browser does encoding differently.
+* You can lower the video bit rate to something conservative. If you are pushing the highest resolution and bitrates possible, sudden impacts to the stream will have bigger effects. Less if more if you want stability and speed.
+* You add a "delay" to the stream (this is something I would need to code in), but by having a Larger buffer, the stream is more stable. I haven't ever tried doing this before, but I can do so, and in theory, it should work in some cases.
+* You connect via TCP, instead of UDP, which is a more stable connection, but it can cause added latency and delay. This is also something I would need to code in as it currently happens automatically.
+* Normally the video should "fix itself" after a moment of so, but if it persists for long is unusual.  It might be possible to have it "fix" itself faster with adding code, but this also might be a browser-related issue.
+* Connect over ETHERNET and avoid DSL connections. This lowers the packet loss. Do so for both OBS and the video-connected device.
+* Do not watch a 4K netflix video while streaming; it will increase network congestion and can cause packet loss/bufferbloat.
+* If you have LOW QUALITY video, or low resolution or low bitrates, that perhaps can be adjusted. Please see below re: bitrates and resolutions
+
+## Video freezes mid-stream
+If the stream *freezes* mid-stream (e.g., 15 or 30 minutes) in, that seems to be an issue quite a few people have had. New code has been added in hopes it will reduce how often that happens, but will continue until an auto-reconnecting feature can be implemented.
+
+With the perma-link option, there is a basic auto-reconnect, so maybe that will be enough.
+
 ## How do I set up a persistent stream that can be disconnected and reconnected, without generating a new URL. 
 * If you connect with the "?permaid=xxxx" URL parameter set, you essentially are telling the system what you want the streamID to be.
 * As long as it is not already in use, you can publish to that streamID. If the connection fails and does not reconnect automatically, just refresh the page and it will try to connect again.
@@ -45,12 +62,14 @@ If it is important, you can also ask me and I can give your temporary access to 
 * Also there is a hack to create a reusable custom URL. If you open the the Generate Link box and then click on the Invite Link (just above the QR) to open it, you will get a link in the address bar that looks something like this: https://obs.ninja/?permaid=fH6iAk2, you can then manually change the code to something more memorable for you needs, like https://obs.ninja/?permaid=daves_obs_camera_1. Then you can use the custom link to add a camera or screenshare.
 * The best part of this is that you can put this custom link in your OBS or OBS Streamlab (the 'streamid' version, aka https://obs.ninja/?streamid=daves_obs_camera_1 and reuse it as many times as you like, providing no one else creates the same link while you are not using it. This is very nice for setting up templates in OBS.
 
-# <a name="MacOS"></a>Mac OS
+# Platform Specific Issues
+
+## <a name="MacOS"></a>Mac OS
 There are currently several known issues with MacOS and obs.ninja.  Some of these issues are beyond the scope and control of obs.ninja and require changes to be made to the Mac operating system itself.  As described below, there are specific work arounds for some issues, and recent developments in the MacOS which are helping to resolve these issues.  
 
 In the interim, a general workaround which provides the most compatibility is to use OBS v23, rather than the most recent release.  The most recent Beta release of StreamLabs OBS seems also to be addressing some of these issues.
 
-## How to capture audio on Mac?
+### How to capture audio on Mac?
 Everything is being done to provide this capability.  However,  this limitation is a function of how MacOS and Chrome cooperate and is mostly out of my control.
 
 As a workaround, I would suggest you install OBS v23 and use an audio loop back plugin to capture the audio recording.  Alternatively, you can try a screen-capture using OBS v23 with the playback happening in Chrome.
