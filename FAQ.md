@@ -211,7 +211,13 @@ Everything is being done to provide this capability.  However,  this limitation 
 
 As a workaround, I would suggest you install OBS v23 and use an audio loop back plugin to capture the audio recording.  Alternatively, you can try a screen-capture using OBS v23 with the playback happening in Chrome.
 
-You can track progress on this issue here:[https://github.com/obsproject/obs-browser/issues/209](https://github.com/obsproject/obs-browser/issues/209).  The Chrome embedded team needs to push a patch, and until they do, OBS on Mac is broken. StreamLabs Beta for MacOS will also work, but the video will be choppy on most computers, so it's not a great solution. I assume this is due to the lack of hardware acceleration.
+Audio loopback tools, that turn your audio OUTPUT into an audio INPUT for OBS, include:
+
+* Soundflower - https://rogueamoeba.com/freebies/soundflower/
+* JACK (untested)
+* Loopback - https://rogueamoeba.com/loopback/ or https://rogueamoeba.com/audiohijack/ (untested)
+
+You can track progress on this OBS for MacOS issue here:[https://github.com/obsproject/obs-browser/issues/209](https://github.com/obsproject/obs-browser/issues/209).  The Chrome embedded team needs to push a patch, and until they do, OBS on Mac is broken. StreamLabs Beta for MacOS will also work, but the video will be choppy on most computers, so it's not a great solution. I assume this is due to the lack of hardware acceleration.
 
 ## <a name="ios"></a>iOS 
 iOS users, please upgrade your iOS to v13.4 (from 13.3)
