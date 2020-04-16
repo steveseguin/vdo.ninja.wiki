@@ -199,6 +199,18 @@ The bitrate controls will be accessible initially by means of a URL parameter, a
 * Also there is a hack to create a reusable custom URL. If you open the the Generate Link box and then click on the Invite Link (just above the QR) to open it, you will get a link in the address bar that looks something like this: https://obs.ninja/?permaid=fH6iAk2, you can then manually change the code to something more memorable for you needs, like https://obs.ninja/?permaid=daves_obs_camera_1. Then you can use the custom link to add a camera or screenshare.
 * The best part of this is that you can put this custom link in your OBS or OBS Streamlab (the 'streamid' version, aka https://obs.ninja/?streamid=daves_obs_camera_1 and reuse it as many times as you like, providing no one else creates the same link while you are not using it. This is very nice for setting up templates in OBS.
 
+## <a name="blackborder"></a>There are black borders around the video in OBS.<br/>
+_original issue thread: [Reddit: Advice on adding to OBS](https://www.reddit.com/r/OBSNinja/comments/g1xyoi/advice_on_adding_to_obs/)_
+
+If a black border appears around the video, check that the custom CSS settings in the browser source has not been modified from the default setting:
+
+_body { background-color: rgba(0, 0, 0, 0); margin: 0px auto; overflow: hidden; }_
+
+If you changed the default CSS settings, then you'll need to change them back to get rid of any background.
+
+Also, ideally the width/height in OBS Browser source should be the same aspect ratio as the video. 1280x720 (not 800x600) This will fit the window to the video.
+
+
 # <a name="platform"></a>Platform Specific Issues
 
 ## <a name="MacOS"></a>Mac OS
