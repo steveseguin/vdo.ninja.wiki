@@ -19,6 +19,7 @@
 * [Is the OBS.ninja server down?](https://github.com/steveseguin/obsninja/wiki/FAQ#down)
 * [Why can't I screenshare from certain devices?](https://github.com/steveseguin/obsninja/wiki/FAQ#screenshare)
 * [I get "Overconstrained" camera error when using OBS.ninja](https://github.com/steveseguin/obsninja/wiki/FAQ#overconstrained)
+* [I am experiencing low frame rate](https://github.com/steveseguin/obsninja/wiki/FAQ#lowframerate)
 * [How do I control bitrate/quality?](https://github.com/steveseguin/obsninja/wiki/FAQ#bnr)
 * [How do I set up a persistent stream that can be disconnected and reconnected, without generating a new URL?](https://github.com/steveseguin/obsninja/wiki/FAQ#persistent)
 * [There are black borders around the video in OBS.](https://github.com/steveseguin/obsninja/wiki/FAQ#blackborder)
