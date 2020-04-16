@@ -184,7 +184,30 @@ However, my goal is to be compatible with as many devices as possible.  If you a
 * What camera, webcam, HDMI capture card, or smartphone are you using? Are there any special frame rates resolution set?
 * If a smartphone, what orientation and what camera (Front/Rear)?
 * Are you using AUDIO or NO AUDIO device? If not using an audio device, perhaps that is causing an issue.
- 
+
+## <a name="lowframerate"></a>I am experiencing low frame rates
+_original issue thread: [Reddit: Low Frame Rates](https://www.reddit.com/r/OBSNinja/comments/g0jgqf/low_frame_rates/)_
+
+There are several reasons you may be experiencing low frame rates, including:
+
+* If you are on MacOS using StreamLabs OBS, then the frame rates will be bad because of a bug in StreamLabs for Mac.
+* If you are using Cellular / 4G, then the quality of the video may be poor due to the TURN server being in the USA or overloaded.
+* If you are using Group Chat and have more than 2 or 3 people in a room than the frame rate may be low due bugs in the Group Chat.
+* Lights in your room are too dim
+* Resolution is set to high, so selecting a lower resolution might help
+* Your Internet may be very slow or unstable.
+* The video Codec may be causing issues; H264 vs VP9.
+
+Regardless, putting your own version of the HTML server up will not make it any faster.
+
+To debug what the issue is, determine if it is faster when going from Chrome tab to Chrome tab on the same computer. If not, then it is nothing to do with servers.
+
+If it is fast on your desktop, but slow on with mobile phone, then you can fix it maybe by deploying a TURN server closer to your own location.
+
+If you are using a Mac with StreamLabs, you can try OBS v23 instead, and that should be faster. Sometimes this issue occurs on StreamLabs for Windows even, and I suspect it's a hardware decoder issue. Try on a different computer in this case.
+
+You can also turn the lights on and lower the resolution of OBS Ninja; 640x360 is a 'fast' resolution.
+
 ## <a name="bnr"></a>How do I control bitrate/quality?
 You will soon be able to adjust the bitrate of the streams; to some extent at least. For those gaming, around 20-mbps on a local area network should be quite possible, or around 1080p30 for gaming.
 
