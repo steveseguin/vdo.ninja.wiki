@@ -90,7 +90,9 @@ _**Note:**_
 # <a name="common"></a>Common Errors and Known Issues
 
 ## <a name="greyspin"></a>Grey spinning window
-_If you are experiencing this issue and you are using [MacOS](#MacOS), please refer to the MacOS specific section_
+_original issue thread: [Reddit: Grey spinning Window in OBS](https://www.reddit.com/r/OBSNinja/comments/fza9io/grey_spinning_window_in_obs/)_
+
+**_If you are experiencing this issue and you are using [MacOS](#MacOS), please refer to the [MacOS](https://github.com/steveseguin/obsninja/wiki/Common-Errors-and-Known-Issues#MacOS) specific section_**
 
 If this happens, there could be numerous reasons.
  
@@ -110,6 +112,8 @@ Other problems? Check [test.webrtc.com](http://test.webrtc.com) and see if anyth
 In the meantime, [OBS.ninja/old](https://obs.ninja/old) is up, and will remain up until I can resolve all the issues with the new release.  This may solve your issue temporarily.  So if you have this problem , where you see the fullscreen video, but it is just grey and spinning, then it could be a network issue.
 
 ## <a name="browserload"></a>Browser source doesn’t load when source is a mobile phone or cellular network
+_original issue thread: [Reddit: Report: browser source dont load images from phones](https://www.reddit.com/r/OBSNinja/comments/fyw19c/report_browser_source_dont_load_images_from_phones/)_
+
 This is likely a network firewall issue related to cellular networks. A common solution to this problem is to use a TURN server, which assists in communications of multimedia applications through firewalls.  While a TURN server can sometimes fix this, its implementation is more for advanced users, and it costs money, as well as opens the system up to abuse if made public.  As a result, [OBS.ninja](https://obs.ninja) does not come with one.
 
 However, you can deploy your own TURN server.  A popular one is called Coturn, and it might solve your problems.  Since [OBS.ninja](https://obs.ninja) is open source, it’s easy to download the code, add your TURN server settings, and just host the code on a private website yourself. Perhaps on the same server as your Coturn server.  I’ve included basic instructions on how to deploy a TURN server in the following link:
@@ -130,6 +134,8 @@ Another option is to run OBS in the cloud on a virtual workstation.
 If it is important, you can also ask me and I can give your temporary access to my personal TURN server. We can debug any issues and get you setup with your own personal and private TURN server for pretty much free.
 
 ## <a name="pixelated"></a>Video is pixelated
+original issue thread: [Reddit: Pixelated Video](https://www.reddit.com/r/OBSNinja/comments/fwsro5/pixelated_video/)
+
 "Pixelation" (as seen here: https://imgur.com/oKEPOvu) is a difficult issue to troubleshoot as there are several potential upstream configurations which can ultimately lead to high packet loss which is the primary cause. Here are some potential fixes and configurations that may assist in lowering packet loss:
 
 * Change the video codec or video encoder used: h264, VP8, and VP9. Or just try Firefox vs Chrome.  Each codec fails differently when the connection becomes suddenly unstable, but you may prefer the way one fails better over another. Also, each browser does encoding differently.
