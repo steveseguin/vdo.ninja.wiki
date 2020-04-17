@@ -197,6 +197,7 @@ _original issue thread: [Reddit: Low Frame Rates](https://www.reddit.com/r/OBSNi
 There are several reasons you may be experiencing low frame rates, including:
 
 * If you are on MacOS using StreamLabs OBS, then the frame rates will be bad because of a bug in StreamLabs for Mac.
+* Try switching on "Enable Browser Source Hardware Acceleration" on in Advanced settings of OBS.
 * If you are using Cellular / 4G, then the quality of the video may be poor due to the TURN server being in the USA or overloaded.
 * If you are using Group Chat and have more than 2 or 3 people in a room than the frame rate may be low due bugs in the Group Chat.
 * Lights in your room are too dim
