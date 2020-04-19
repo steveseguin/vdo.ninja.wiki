@@ -251,7 +251,7 @@ In the interim, a general workaround which provides the most compatibility is to
 ### <a name="macaudio"></a>How to capture audio on Mac?
 Everything is being done to provide this capability.  However,  this limitation is a function of how MacOS and Chrome cooperate and is mostly out of my control.
 
-As a workaround, I would suggest you install OBS v23 and use an audio loop back plugin to capture the audio recording.  Alternatively, you can try a screen-capture using OBS v23 with the playback happening in Chrome.
+As a workaround, I would suggest you install OBS v23 and use an audio loop back plugin to capture the audio recording.  Alternatively, if OBS v23 crashes for you, you can try a screen-capture using OBS v25 with the playback happening in Chrome.
 
 Audio loopback tools, that turn your audio OUTPUT into an audio INPUT for OBS, include:
 
