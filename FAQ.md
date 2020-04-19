@@ -255,6 +255,7 @@ As a workaround, I would suggest you install OBS v23 and use an audio loop back 
 
 Audio loopback tools, that turn your audio OUTPUT into an audio INPUT for OBS, include:
 
+* iShowYou - https://obsproject.com/forum/resources/os-x-capture-audio-with-ishowu-audio-capture.505/
 * Soundflower - https://rogueamoeba.com/freebies/soundflower/
 * JACK (untested)
 * Loopback - https://rogueamoeba.com/loopback/ or https://rogueamoeba.com/audiohijack/ (untested)
