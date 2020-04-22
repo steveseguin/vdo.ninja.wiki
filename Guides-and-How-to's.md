@@ -1,6 +1,9 @@
-# 1. [How to turn your mobile phone camera into a webcam with OBS.ninja](#howto_webcam)
-# 1. [Passing parameters via the URL to achieve your desired stream settings](#url_parameters)
+# GUIDES & HOW-TO's
+* [How to turn your mobile phone camera into a webcam with OBS.ninja](#howto_webcam)
+* [Passing parameters via the URL to achieve your desired stream settings](#url_parameters)
 
+
+***
 
 ## <a name="howto_webcam"></a>How to turn your mobile phone camera into a webcam with OBS.ninja (Quick Guide)
 
@@ -27,6 +30,9 @@ It's not compatible with MacOS, but there are alternatives for mac users out the
 
 Sometimes you may need to stop/restart the VirtualCam if it starts crashing your computer.
 If you see nothing but "GREY", then you need to start it before using it. See "How to use". If you see just black, its probably because you haven't put anything into OBS yet.
+
+
+***
 
 ## <a name="urlparameters"></a> Passing parameters via the URL to achieve your desired stream settings
 
