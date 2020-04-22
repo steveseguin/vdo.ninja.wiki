@@ -40,7 +40,7 @@ Customizing the stream to be used by OBS can be directly achieved by passing par
 
 For example, https://obs.ninja/?streamid=xxxxxxx, could be amended to https://obs.ninja/?streamid=xxxxxxx&bitrate=500 to limit the bitrate to 500.
 
-Multiple parameters can be appended with the use of the separating charater "&".</br>
+Multiple parameters can be appended with the use of the separating charater "&".<br/>
 _example: http://obs.ninja/?streamid=xxxxxxx&bitrate=500**&**stereo=1_
 
 While this is happening to some degree for every stream created, most of this functionality is based on defaults and is transparent to the casual user, as it is handled by the interface.  The casual user is only exposed to the resulting link which can copied to, or dragged into OBS.  However, advanced users may find it useful to manipulate the URL directly for testing purposes or to achieve specific complex results.  
@@ -50,7 +50,7 @@ OBS.Ninja is a tool that can be seen as a mediator, negotiating a connection bet
 **Camera or Screen-share options:**
 _These options are what you'd add to the URL if pushing a stream, such as to the end of an iPhone invite URL._
 
-**streamid={value1,value2,value3}** </br>
+**streamid={value1,value2,value3}** <br/>
 _Sets the streamid_
 
 * optional if you are publishing a stream
@@ -59,14 +59,14 @@ _Sets the streamid_
 * If the streamid parameter is provided, but no values are provided, no streams will play.
 * This is useful is you wish to publish a video into a group chat room, but do not wish to load the videos from any of the participants. This is a way to reduce CPU and bandwidth load for everyone in the room.
 
-**permaid={value}** </br>
+**permaid={value}** <br/>
 
 * If set, the stream ID that you are publishing with will be the defined value.
 * If the stream ID is already in active use, things will not work.
 * If the parameter is not provided, a randomly generated stream ID will be used instead.
 * This is a useful parameter if you wish to reuse an invite link or if you refresh the page often.
 
-**height={value}** </br>
+**height={value}** <br/>
 _Sets the maximum height of the video allowed_
 
 * This assumes if in landscape aspect ratio
@@ -75,7 +75,7 @@ _Sets the maximum height of the video allowed_
 * Limiting the height can force the camera to use higher frame rates
 * Limiting the height can reduce the CPU load
 
-**width={value}** </br>
+**width={value}** <br/>
 _Sets the maximum width of the video allowed_
 
 _This assumes if in landscape aspect ratio_
@@ -84,7 +84,7 @@ _If the camera cannot support the width, it will fail._
 _Limiting the width can force the camera to use higher frame rates_
 _Limiting the width can reduce the CPU load_
 
-**framerate={frame rate}** </br>
+**framerate={frame rate}** <br/>
 _Sets the maximum frame rate of the video_
 
 * Actual frame rate could be less
@@ -93,7 +93,7 @@ _Sets the maximum frame rate of the video_
 * Limiting the frame rate can make the video look less jittery
 * Limiting the frame rate can reduce bandwidth
 
-**stereo=1** </br>
+**stereo=1** <br/>
 _Sets the audio mode to stereo_
 
 * If stereo is enabled, just by passing a 1 to it, it disables all audio enhancements and effects.
@@ -108,7 +108,7 @@ _Sets the audio mode to stereo_
 ## Viewer's (OBS Link) options
 _These options are what you'd add to the URL if pulling or viewing a stream, such as on the end of the links you are adding to an OBS Browser Source._
 
-**codec={vp8 or vp9 or h264}** </br>
+**codec={vp8 or vp9 or h264}** <br/>
 _Sets the codec to encode the video_
 
 * vp8 is the default
@@ -116,7 +116,7 @@ _Sets the codec to encode the video_
 * vp9 is the most advanced codec, but also the most CPU-intensive to use.
 * Changing codecs can help debug performance or video issues.
 
-**bitrate={bitrate in kbps}** </br>
+**bitrate={bitrate in kbps}** <br/>
 _Sets the "maximum allowed" bitrate in kbps_
 
 * value is an integer reflecting kilobits per second
@@ -125,7 +125,7 @@ _Sets the "maximum allowed" bitrate in kbps_
 * minimum is round 50
 * Lower bitrates can reduce CPU load and bandwidth issues
 
-**buffer={video and audio buffer in milliseconds}** </br>
+**buffer={video and audio buffer in milliseconds}** <br/>
 _Sets the video buffer_
 
 * This will only work if playing the video in Chrome
@@ -133,7 +133,7 @@ _Sets the video buffer_
 * Adding a buffer will add a time delay to the video
 * Adding a buffer can help reduce video problems, such as frame jitter
 
-**turn={username,password,turnserveraddress}** </br>
+**turn={username,password,turnserveraddress}** <br/>
 _passes details on related to the TURN server (if in use)_
 
 * Default TURN server address is turn:turn.obs.ninja:443
@@ -142,24 +142,24 @@ _passes details on related to the TURN server (if in use)_
 * About 1 in 10 users need a TURN server to use OBS Ninja
 * Using a TURN server can hide your IP address
 
-**roomid={value}** </br>
+**roomid={value}** <br/>
 _Sets a room id_
 
 * Useful for the auto-mixing videos in OBS
 
-**scene={value}** </br>
+**scene={value}** <br/>
 _Sets a scene, used by 'director'_
 
 * It's like a room, but the director of that scene can control what videos appear and what video gets muted.
 * This is generally used for group auto-mixing or solo views the director creates.
 
-**stereo=1** </br>
+**stereo=1** <br/>
 _Sets the audio mode to stereo_
 
 * The publisher needs to have this enabled also to enable stereo
 * Enables the option for higher audio quality (up to 256kbps)
 
-**label={somename}** </br>
+**label={somename}** <br/>
 _Sets a label_
 
 * This is not really doing anything right now, but it is designed to provide a name to invites and links generated.
@@ -167,8 +167,8 @@ _Sets a label_
 
 ## Future options that I intend to add
 
-**sync** </br>
+**sync** <br/>
 _adjust audio/video de-sync_
 
-**quality** </br>
+**quality** <br/>
 _a single easy value that is less strict than resolution and bitrates_
