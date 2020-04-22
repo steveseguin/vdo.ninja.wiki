@@ -1,6 +1,6 @@
 # GUIDES & HOW-TO's
-* [How to turn your mobile phone camera into a webcam with OBS.ninja](#howto_webcam)
-* [Passing parameters via the URL to achieve your desired stream settings](#url_parameters)
+* ## [How to turn your mobile phone camera into a webcam with OBS.ninja](#howto_webcam)
+* ## [Passing parameters via the URL to achieve your desired stream settings](#url_parameters)
 
 
 ***
