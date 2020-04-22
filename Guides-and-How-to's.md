@@ -38,7 +38,7 @@ If you see nothing but "GREY", then you need to start it before using it. See "H
 
 Customizing the stream to be used by OBS can be directly achieved by passing parameters appended onto the URL provided by OBS.Ninja. 
 
-For example, https://obs.ninja/?streamid=xxxxxxx, could be amended to https://obs.ninja/?streamid=xxxxxxx&bitrate=500 to limit the bitrate to 500.
+For example, https://obs.ninja/?streamid=xxxxxxx, could be amended to https://obs.ninja/?streamid=xxxxxxx&bitrate=500 to limit the bitrate to 500kbps.
 
 Multiple parameters can be appended with the use of the separating charater "&".<br/>
 _example: http://obs.ninja/?streamid=xxxxxxx&bitrate=500**&**stereo=1_
