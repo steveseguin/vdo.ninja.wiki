@@ -8,7 +8,7 @@
 
 ###  Community Support
 
-**Discord**: [discord.gg/6RqafB](discord.gg/6RqafB)<br/>
+**Discord**: [discord.gg/EksyhGA](https://discord.gg/EksyhGA)<br/>
 **Reddit**: [reddit.com/r/obsninja](reddit.com/r/obsninja)
 
 ## <a name="whatis"></a>What is obs.ninja?
