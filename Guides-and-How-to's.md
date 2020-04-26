@@ -66,6 +66,23 @@ _Sets the streamid_
 * If the parameter is not provided, a randomly generated stream ID will be used instead.
 * This is a useful parameter if you wish to reuse an invite link or if you refresh the page often.
 
+**secure=true** <br/>
+Adds additional security by disconnecting communication with the handshake server and providing verbose feedback.
+
+example usage: _https://obs.ninja/alpha/?permaid=xxxxxxx&secure=true_
+
+* It is currently deployed only on the /alpha version of OBS.Ninja, but it should be available on beta or production shortly.
+* The enhanced security parameter will auto-disconnects you from the handshake-server after the first peer connection is established (Publishers only are disconnected; not viewers). In effect, this makes it impossible for the server to request future handshakes from you, and hence no more future peer connections.
+* The feature also makes the connection activity verbose, letting you know when someone starts watching your stream and when that viewer disconnects.
+* The security mode also limits the max number of viewers to just one viewer, and if they do disconnect, they cannot reconnect. No one can actually; you will have to re-setup via a page refresh to let someone try connecting again.
+* Until a password based system can be implemented, this solution should be sufficient for those concerned about security. While the system is pretty secure already, enhanced security should prevent someone from destroying a live stream due to accidentally screen sharing the streamID to the public.
+
+* The technical benefits of this include:
+  * The handshake server has no way of talking to the publisher after the stream starts. Fully decentralized once initialized.
+  * The publisher cannot be spammed by "Watch Stream" requests if the invite link gets shared accidentally
+  * The publisher can clearly see when someone has joined and when someone has disconnected
+  * Increased security and privacy, with just some minor added inconveniences.
+
 **height={value}** <br/>
 _Sets the maximum height of the video allowed_
 
