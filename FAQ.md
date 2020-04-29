@@ -211,7 +211,7 @@ To debug what the issue is, determine if it is faster when going from Chrome tab
 
 If it is fast on your desktop, but slow on with mobile phone, then you can fix it maybe by deploying a TURN server closer to your own location.
 
-If you are using a Mac with StreamLabs, you can try OBS v23 instead, and that should be faster. Sometimes this issue occurs on StreamLabs for Windows even, and I suspect it's a hardware decoder issue. Try on a different computer in this case.
+If you are using a Mac with StreamLabs, you can try OBS v23 instead, and that should be faster. Sometimes this issue occurs on StreamLabs for Windows even, and I suspect it's a hardware decoder issue. Try on a different computer in this case. https://github.com/obsproject/obs-studio/releases/tag/23.2.1
 
 You can also turn the lights on and lower the resolution of OBS Ninja; 640x360 is a 'fast' resolution.
 
@@ -246,7 +246,7 @@ Also, ideally the width/height in OBS Browser source should be the same aspect r
 ## <a name="MacOS"></a>Mac OS
 There are currently several known issues with using [OBS.ninja](https://obs.ninja) on MacOS.  Some of these issues are beyond the scope and control of [OBS.ninja](https://obs.ninja) and require changes to be made to the Mac operating system itself.  As described below, there are specific work arounds for some issues, and recent developments in the MacOS which are helping to resolve these issues.  
 
-In the interim, a general workaround which provides the most compatibility is to use OBS v23, rather than the most recent release.  The most recent Beta release of StreamLabs OBS seems also to be addressing some of these issues.
+In the interim, a general workaround which provides the most compatibility is to use OBS v23, rather than the most recent release.  The most recent Beta release of StreamLabs OBS seems also to be addressing some of these issues. https://github.com/obsproject/obs-studio/releases/tag/23.2.1
 
 ### <a name="macaudio"></a>How to capture audio on Mac?
 Everything is being done to provide this capability.  However,  this limitation is a function of how MacOS and Chrome cooperate and is mostly out of my control.
