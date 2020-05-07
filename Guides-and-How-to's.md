@@ -53,6 +53,8 @@ _These options are what you'd add to the URL if pushing a stream, such as to the
 **streamid={value1,value2,value3}** <br/>
 _Sets the streamid_
 
+"view" can also be used in place of streamid; same thing.
+
 * optional if you are publishing a stream
 * if the streamid parameter is not added, the default behaviour will occur
 * if the streamid parameter is provided, it will try to play any stream listed
@@ -60,6 +62,8 @@ _Sets the streamid_
 * This is useful is you wish to publish a video into a group chat room, but do not wish to load the videos from any of the participants. This is a way to reduce CPU and bandwidth load for everyone in the room.
 
 **permaid={value}** <br/>
+
+"send" can also be used in place of permaid; same thing.
 
 * If set, the stream ID that you are publishing with will be the defined value.
 * If the stream ID is already in active use, things will not work.
