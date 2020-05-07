@@ -41,7 +41,7 @@ Customizing the stream to be used by OBS can be directly achieved by passing par
 For example, https://obs.ninja/?streamid=xxxxxxx, could be amended to https://obs.ninja/?streamid=xxxxxxx&bitrate=500 to limit the bitrate to 500kbps.
 
 Multiple parameters can be appended with the use of the separating charater "&".<br/>
-_example: http://obs.ninja/?streamid=xxxxxxx&bitrate=500**&**stereo=1_
+_example: http://obs.ninja/?streamid=xxxxxxx&bitrate=500&stereo=1_
 
 While this is happening to some degree for every stream created, most of this functionality is based on defaults and is transparent to the casual user, as it is handled by the interface.  The casual user is only exposed to the resulting link which can copied to, or dragged into OBS.  However, advanced users may find it useful to manipulate the URL directly for testing purposes or to achieve specific complex results.  
 
