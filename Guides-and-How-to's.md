@@ -38,32 +38,31 @@ If you see nothing but "GREY", then you need to start it before using it. See "H
 
 Customizing the stream to be used by OBS can be directly achieved by passing parameters appended onto the URL provided by OBS.Ninja. 
 
-For example, https://obs.ninja/?streamid=xxxxxxx, could be amended to https://obs.ninja/?streamid=xxxxxxx&bitrate=500 to limit the bitrate to 500kbps.
+For example, https://obs.ninja/?view=xxxxxxx, could be amended to https://obs.ninja/?view=xxxxxxx&bitrate=500 to limit the bitrate to 500kbps.
 
 Multiple parameters can be appended with the use of the separating charater "&".<br/>
-_example: http://obs.ninja/?streamid=xxxxxxx&bitrate=500&stereo=1_
+_example: http://obs.ninja/?view=xxxxxxx&bitrate=500&stereo=1_
 
 While this is happening to some degree for every stream created, most of this functionality is based on defaults and is transparent to the casual user, as it is handled by the interface.  The casual user is only exposed to the resulting link which can copied to, or dragged into OBS.  However, advanced users may find it useful to manipulate the URL directly for testing purposes or to achieve specific complex results.  
 
 OBS.Ninja is a tool that can be seen as a mediator, negotiating a connection between a remote device and the host device (where OBS resides) which will ultimately use the resulting link.  Each side of the equation plays a role in determining the qualities of the stream, so likewise each side has its own set of parameters available to it.  The following guide details the options, syntax, values, and general use of available and planned parameters, organized into two section based on the relevant side of the equation.
 
+### _**The url parameters 'streamid' and 'permid' have been deprecated in favour of the the terms 'view' and 'push'.**_  'streamid=' is now ''view=', and 'permid=' is now 'push'.  For the time being, both versions will continue to work.  Legacy terms may be phased out in future releases.
+
 **Camera or Screen-share options:**
 _These options are what you'd add to the URL if pushing a stream, such as to the end of an iPhone invite URL._
 
-**streamid={value1,value2,value3}** <br/>
-_Sets the streamid_
-
-"view" can also be used in place of streamid; same thing.
+**view={value1,value2,value3}** <br/>
+"streamid" is a deprecated alias of "view=" and may be phased out in future releases.
 
 * optional if you are publishing a stream
-* if the streamid parameter is not added, the default behaviour will occur
-* if the streamid parameter is provided, it will try to play any stream listed
-* If the streamid parameter is provided, but no values are provided, no streams will play.
+* if the 'view=' parameter is not added, the default behaviour will occur
+* if the 'view=' parameter is provided, it will try to play any stream listed
+* If the 'view=' parameter is provided, but no values are provided, no streams will play.
 * This is useful is you wish to publish a video into a group chat room, but do not wish to load the videos from any of the participants. This is a way to reduce CPU and bandwidth load for everyone in the room.
 
-**permaid={value}** <br/>
-
-"send" can also be used in place of permaid; same thing.
+**push={value}** <br/>
+"permid=" is a deprecated alias of "push=" and may be phased out in future releases.
 
 * If set, the stream ID that you are publishing with will be the defined value.
 * If the stream ID is already in active use, things will not work.
@@ -73,7 +72,7 @@ _Sets the streamid_
 **secure=true** <br/>
 Adds additional security by disconnecting communication with the handshake server and providing verbose feedback.
 
-example usage: _https://obs.ninja/alpha/?permaid=xxxxxxx&secure=true_
+example usage: _https://obs.ninja/alpha/?push=xxxxxxx&secure=true_
 
 * It is currently deployed only on the /alpha version of OBS.Ninja, but it should be available on beta or production shortly.
 * The enhanced security parameter will auto-disconnects you from the handshake-server after the first peer connection is established (Publishers only are disconnected; not viewers). In effect, this makes it impossible for the server to request future handshakes from you, and hence no more future peer connections.
