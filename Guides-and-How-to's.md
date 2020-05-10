@@ -47,7 +47,7 @@ While this is happening to some degree for every stream created, most of this fu
 
 OBS.Ninja is a tool that can be seen as a mediator, negotiating a connection between a remote device and the host device (where OBS resides) which will ultimately use the resulting link.  Each side of the equation plays a role in determining the qualities of the stream, so likewise each side has its own set of parameters available to it.  The following guide details the options, syntax, values, and general use of available and planned parameters, organized into two section based on the relevant side of the equation.
 
-### _**The url parameters 'streamid' and 'permid' have been deprecated in favour of the the terms 'view' and 'push'.**_  'streamid=' is now ''view=', and 'permid=' is now 'push'.  For the time being, both versions will continue to work.  Legacy terms may be phased out in future releases.
+### _**The url parameters 'streamid' and 'permid' have been deprecated in favour of the the terms 'view' and 'push'.**_  'streamid=' is now ''view=', and 'permid=' is now 'push='.  For the time being, both versions will continue to work.  Legacy terms may be phased out in future releases.
 
 **Camera or Screen-share options:**
 _These options are what you'd add to the URL if pushing a stream, such as to the end of an iPhone invite URL._
