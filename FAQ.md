@@ -84,8 +84,8 @@ Instead, it is generally advised for larger groups that you use regular chatting
 
 _**Note:**_
 * If you used OBS VirtualCam, you can broadcast back into the Google Hangouts the OBS video mixed feed, along with your Local Microphone (selected in OBS Ninja). No one will hear themselves and yet they will be able to see you and the show.
-* Guests who have joined a room will be able to refresh their browser to re-connect if disconnected, and yet will still maintain the same streamID after reloading. I felt it was important to add this behavior to guests in a room, to make it easier for the director to manage those who have to reconnect for whatever reason.
-* Outside of a room, you will need to either use the invite tool or manually add “permaid=” to create similar result.
+* Guests who have joined a room will be able to refresh their browser to re-connect if disconnected, and yet will still maintain the same 'view=' after reloading. I felt it was important to add this behavior to guests in a room, to make it easier for the director to manage those who have to reconnect for whatever reason.
+* Outside of a room, you will need to either use the invite tool or manually add “push=” to create similar result.
 
 # <a name="common"></a>Common Errors and Known Issues
 
@@ -219,15 +219,17 @@ You can also turn the lights on and lower the resolution of OBS Ninja; 640x360 i
 You will soon be able to adjust the bitrate of the streams; to some extent at least. For those gaming, around 20-mbps on a local area network should be quite possible, or around 1080p30 for gaming.
 
 I'd recommend people still use the defaults still for gaming, which is set to 720p.
-The bitrate controls will be accessible initially by means of a URL parameter, along with width/height. Something like https://obs.ninja/beta/?streamid=yyyyy&bitrate=10000 will let the viewer request different bitrates. Obviously, if you try to force it to go higher than your connection can handle, you'll just see a loss of frame rate or corrupted video.
+The bitrate controls will be accessible initially by means of a URL parameter, along with width/height. Something like https://obs.ninja/beta/?view=yyyyy&bitrate=10000 will let the viewer request different bitrates. Obviously, if you try to force it to go higher than your connection can handle, you'll just see a loss of frame rate or corrupted video.
 
 ## <a name="persistent"></a>How do I set up a persistent stream that can be disconnected and reconnected, without generating a new URL?
 
-* If you connect with the "?permaid=xxxx" URL parameter set, you essentially are telling the system what you want the streamID to be.
-* As long as it is not already in use, you can publish to that streamID. If the connection fails and does not reconnect automatically, just refresh the page and it will try to connect again.
-* A permaID can be up to around 30-characters in length, so it gives you a way to label the stream for easier reference in OBS later.
-* Also there is a hack to create a reusable custom URL. If you open the the Generate Link box and then click on the Invite Link (just above the QR) to open it, you will get a link in the address bar that looks something like this: https://obs.ninja/?permaid=fH6iAk2, you can then manually change the code to something more memorable for you needs, like https://obs.ninja/?permaid=daves_obs_camera_1. Then you can use the custom link to add a camera or screenshare.
-* The best part of this is that you can put this custom link in your OBS or OBS Streamlab (the 'streamid' version, aka https://obs.ninja/?streamid=daves_obs_camera_1 and reuse it as many times as you like, providing no one else creates the same link while you are not using it. This is very nice for setting up templates in OBS.
+### _**The url parameters 'streamid' and 'permid' have been deprecated in favour of the the terms 'view' and 'push'.**_  'streamid=' is now ''view=', and 'permid=' is now 'push'.  For the time being, both versions will continue to work.  Legacy terms may be phased out in future releases.
+
+* If you connect with the "?push=xxxx" URL parameter set, you essentially are telling the system what you want the 'view=' ID to be.
+* As long as it is not already in use, you can publish to that 'view=' ID. If the connection fails and does not reconnect automatically, just refresh the page and it will try to connect again.
+* A 'push=' ID can be up to around 30-characters in length, so it gives you a way to label the stream for easier reference in OBS later.
+* Also there is a hack to create a reusable custom URL. If you open the the Generate Link box and then click on the Invite Link (just above the QR) to open it, you will get a link in the address bar that looks something like this: https://obs.ninja/?push=fH6iAk2, you can then manually change the code to something more memorable for you needs, like https://obs.ninja/?push=daves_obs_camera_1. Then you can use the custom link to add a camera or screenshare.
+* The best part of this is that you can put this custom link in your OBS or OBS Streamlab (the 'view=' version, aka https://obs.ninja/?view=daves_obs_camera_1 and reuse it as many times as you like, providing no one else creates the same link while you are not using it. This is very nice for setting up templates in OBS.
 
 ## <a name="blackborder"></a>There are black borders around the video in OBS.<br/>
 _original issue thread: [Reddit: Advice on adding to OBS](https://www.reddit.com/r/OBSNinja/comments/g1xyoi/advice_on_adding_to_obs/)_
