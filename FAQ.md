@@ -223,7 +223,7 @@ The bitrate controls will be accessible initially by means of a URL parameter, a
 
 ## <a name="persistent"></a>How do I set up a persistent stream that can be disconnected and reconnected, without generating a new URL?
 
-### _**The url parameters 'streamid' and 'permid' have been deprecated in favour of the the terms 'view' and 'push'.**_  'streamid=' is now ''view=', and 'permid=' is now 'push'.  For the time being, both versions will continue to work.  Legacy terms may be phased out in future releases.
+### _**The url parameters 'streamid' and 'permid' have been deprecated in favour of the the terms 'view' and 'push'.**_  'streamid=' is now ''view=', and 'permid=' is now 'push='.  For the time being, both versions will continue to work.  Legacy terms may be phased out in future releases.
 
 * If you connect with the "?push=xxxx" URL parameter set, you essentially are telling the system what you want the 'view=' ID to be.
 * As long as it is not already in use, you can publish to that 'view=' ID. If the connection fails and does not reconnect automatically, just refresh the page and it will try to connect again.
