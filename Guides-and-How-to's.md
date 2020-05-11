@@ -153,7 +153,7 @@ _Sets the video buffer_
 * Adding a buffer will add a time delay to the video
 * Adding a buffer can help reduce video problems, such as frame jitter
 
-**turn={username,password,turnserveraddress}** <br/>
+**turn={username;password;turnserveraddress}** <br/>
 _passes details on related to the TURN server (if in use)_
 
 * Default TURN server address is turn:turn.obs.ninja:443
