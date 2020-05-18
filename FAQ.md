@@ -12,7 +12,7 @@
 **Reddit**: [reddit.com/r/obsninja](reddit.com/r/obsninja)
 
 ## <a name="whatis"></a>What is obs.ninja?
-In its’ simplest form, [OBS.ninja](https://OBS.ninja) brings video from a smartphone, tablet, laptop or computer, directly into your OBS video stream, over the internet.  
+In its simplest form, [OBS.ninja](https://OBS.ninja) brings video from a smartphone, tablet, laptop or computer, directly into your OBS video stream, over the internet.  
 
 ## <a name="howdoes"></a>How does it work?
 [OBS.ninja](http://obs.ninja) is currently offered as a free web service, as well as deployable open source codebase.  It relies on the browser based open standard webRTC found in most modern devices to access a devices audio and video, as well as server side technologies to facilitate a ‘handshake’ between the remote device and a local instance of OBS ([obsproject.com](http://obsproject.com)). 
