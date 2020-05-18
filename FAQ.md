@@ -280,3 +280,4 @@ Firefox is not fully supported yet, though is functional intermittently.  It is 
 
 OBS uses Chrome (CEF), so there should be fewest issues if you stick to using Chrome.
 Firefox will be supported when I have time, but it remains a low-priority considering the more critical issues that exist.
+ 
