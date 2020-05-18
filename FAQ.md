@@ -125,7 +125,7 @@ Google Cloud offers a free small server for life, so it’s possible to do this 
 
 The benefits of a turn server also include Increased security, but the downsides include likely added latency and likely lower video quality. As such, I do not recommend using a TURN server unless it is absolutely needed.
 
-If there is some demand, I can provide more support for TURN, but at present it’s an edge case.
+If there is some demand, I can provide more support for TURN, but at present it is an edge case.
 
 Another option is to bypass the NAT firewall that your OBS computer uses. You can do this in the network's router settings, normally by setting the DMZ to point to the IP address of your computer. This is dangerous, as it exposes you to the internet.
 
