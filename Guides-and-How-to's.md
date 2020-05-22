@@ -125,7 +125,7 @@ _Sets the audio mode to stereo_
 * Stereo cannot be enabled if echo-cancellation is turned on
 * The viewer of the video needs to also turn on Stereo to enable it
 
-**&ln={language code} <br/>
+**&ln={language code} **
 _Sets the language specific interface_
 
 * Languages currently available are <br/>
