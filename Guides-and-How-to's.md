@@ -69,13 +69,13 @@ _These options are what you'd add to the URL if pushing a stream, such as to the
 * If the parameter is not provided, a randomly generated stream ID will be used instead.
 * This is a useful parameter if you wish to reuse an invite link or if you refresh the page often.
 
-**&noaudio&novideo**
+**&noaudio&novideo** <br/>
 _prevents guest room member from seeing or hearing other member's audio or video feeds. Useful for audio-only group chats when network or CPU performance is proving to be limited
 
-**&noaudio**
+**&noaudio** <br/>
 _delivers a video only stream_
 
-**&novideo**
+**&novideo** <br>
 _delivers an audio only stream_
 
 **&secure=true** <br/>
