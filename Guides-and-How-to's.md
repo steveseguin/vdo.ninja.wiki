@@ -52,7 +52,7 @@ OBS.Ninja is a tool that can be seen as a mediator, negotiating a connection bet
 **Camera or Screen-share options:**
 _These options are what you'd add to the URL if pushing a stream, such as to the end of an iPhone invite URL._
 
-**view={value1,value2,value3}** <br/>
+**&view={value1,value2,value3}** <br/>
 "streamid" is a deprecated alias of "view=" and may be phased out in future releases.
 
 * optional if you are publishing a stream
@@ -61,7 +61,7 @@ _These options are what you'd add to the URL if pushing a stream, such as to the
 * If the 'view=' parameter is provided, but no values are provided, no streams will play.
 * This is useful is you wish to publish a video into a group chat room, but do not wish to load the videos from any of the participants. This is a way to reduce CPU and bandwidth load for everyone in the room.
 
-**push={value}** <br/>
+**&push={value}** <br/>
 "permid=" is a deprecated alias of "push=" and may be phased out in future releases.
 
 * If set, the stream ID that you are publishing with will be the defined value.
@@ -69,7 +69,7 @@ _These options are what you'd add to the URL if pushing a stream, such as to the
 * If the parameter is not provided, a randomly generated stream ID will be used instead.
 * This is a useful parameter if you wish to reuse an invite link or if you refresh the page often.
 
-**secure=true** <br/>
+**&secure=true** <br/>
 Adds additional security by disconnecting communication with the handshake server and providing verbose feedback.
 
 example usage: _https://obs.ninja/alpha/?push=xxxxxxx&secure=true_
@@ -86,7 +86,7 @@ example usage: _https://obs.ninja/alpha/?push=xxxxxxx&secure=true_
   * The publisher can clearly see when someone has joined and when someone has disconnected
   * Increased security and privacy, with just some minor added inconveniences.
 
-**height={value}** <br/>
+**&height={value}** <br/>
 _Sets the maximum height of the video allowed_
 
 * This assumes if in landscape aspect ratio
@@ -95,7 +95,7 @@ _Sets the maximum height of the video allowed_
 * Limiting the height can force the camera to use higher frame rates
 * Limiting the height can reduce the CPU load
 
-**width={value}** <br/>
+**&width={value}** <br/>
 _Sets the maximum width of the video allowed_
 
 _This assumes if in landscape aspect ratio_
@@ -104,7 +104,7 @@ _If the camera cannot support the width, it will fail._
 _Limiting the width can force the camera to use higher frame rates_
 _Limiting the width can reduce the CPU load_
 
-**framerate={frame rate}** <br/>
+**&framerate={frame rate}** <br/>
 _Sets the maximum frame rate of the video_
 
 * Actual frame rate could be less
@@ -113,7 +113,7 @@ _Sets the maximum frame rate of the video_
 * Limiting the frame rate can make the video look less jittery
 * Limiting the frame rate can reduce bandwidth
 
-**stereo=1** <br/>
+**&stereo=1** <br/>
 _Sets the audio mode to stereo_
 
 * If stereo is enabled, just by passing a 1 to it, it disables all audio enhancements and effects.
@@ -124,6 +124,15 @@ _Sets the audio mode to stereo_
 * Stereo audio capture is "allowed", but not enabled
 * Stereo cannot be enabled if echo-cancellation is turned on
 * The viewer of the video needs to also turn on Stereo to enable it
+
+
+**&ln={language code}
+_Sets the language specific interface_
+
+* Languages currently available are 
+** English (default) = en
+** Russian = ru
+** French = fr
 
 ## Viewer's (OBS Link) options
 _These options are what you'd add to the URL if pulling or viewing a stream, such as on the end of the links you are adding to an OBS Browser Source._
@@ -153,9 +162,10 @@ _Sets the video buffer_
 * Adding a buffer will add a time delay to the video
 * Adding a buffer can help reduce video problems, such as frame jitter
 
-**turn={username;password;turnserveraddress}** <br/>
+**turn={username;password;turnserveraddress} or {off}** <br/>
 _passes details on related to the TURN server (if in use)_
 
+* &turn=off disables the use of turn server
 * Default TURN server address is turn:turn.obs.ninja:443
 * There is a TURN server provided by default, provided by Steve for free, for now.
 * Using your own TURN server can improve video quality for some users
