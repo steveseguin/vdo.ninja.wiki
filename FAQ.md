@@ -248,12 +248,12 @@ Also, ideally the width/height in OBS Browser source should be the same aspect r
 ## <a name="MacOS"></a>Mac OS
 There are currently several known issues with using [OBS.ninja](https://obs.ninja) on MacOS.  Some of these issues are beyond the scope and control of [OBS.ninja](https://obs.ninja) and require changes to be made to the Mac operating system itself.  As described below, there are specific work arounds for some issues, and recent developments in the MacOS which are helping to resolve these issues.  
 
-In the interim, a general workaround which provides the most compatibility is to use OBS v23, rather than the most recent release.  The most recent Beta release of StreamLabs OBS seems also to be addressing some of these issues. https://github.com/obsproject/obs-studio/releases/tag/23.2.1
+In the interim, a general workaround which provides the most compatibility is to use OBS v23, rather than the most recent release. https://github.com/obsproject/obs-studio/releases/tag/23.2.1
 
 ### <a name="macaudio"></a>How to capture audio on Mac?
 Everything is being done to provide this capability.  However,  this limitation is a function of how MacOS and Chrome cooperate and is mostly out of my control.
 
-As a workaround, I would suggest you install OBS v23 and use an audio loop back plugin to capture the audio recording.  Alternatively, if OBS v23 crashes for you, you can try a screen-capture using OBS v25 with the playback happening in Chrome.
+As a workaround, I would suggest you install OBS v23 and use an audio loop back plugin to capture the audio recording.  Alternatively, if OBS v23 crashes for you, you can try a screen-capture using OBS v25 with the playback happening in Chrome. I also have provided an electron app to make screen capturing a bit easier: https://github.com/steveseguin/electroncapture
 
 Audio loopback tools, that turn your audio OUTPUT into an audio INPUT for OBS, include:
 
