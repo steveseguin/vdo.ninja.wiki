@@ -69,6 +69,15 @@ _These options are what you'd add to the URL if pushing a stream, such as to the
 * If the parameter is not provided, a randomly generated stream ID will be used instead.
 * This is a useful parameter if you wish to reuse an invite link or if you refresh the page often.
 
+**&noaudio&novideo**
+_prevents guest room member from seeing or hearing other member's audio or video feeds. Useful for audio-only group chats when network or CPU performance is proving to be limited
+
+**&noaudio**
+_delivers a video only stream_
+
+**&novideo**
+_delivers an audio only stream_
+
 **&secure=true** <br/>
 Adds additional security by disconnecting communication with the handshake server and providing verbose feedback.
 
@@ -156,6 +165,7 @@ _Sets the "maximum allowed" bitrate in kbps_
 **&buffer={video and audio buffer in milliseconds}** <br/>
 _Sets the video buffer_
 
+* &buffer=0 will force the audio to be in sync with the video
 * This will only work if playing the video in Chrome
 * OBS will support the buffer command in the future, but current does not
 * Adding a buffer will add a time delay to the video
