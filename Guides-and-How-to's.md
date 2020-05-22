@@ -125,11 +125,10 @@ _Sets the audio mode to stereo_
 * Stereo cannot be enabled if echo-cancellation is turned on
 * The viewer of the video needs to also turn on Stereo to enable it
 
-
 **&ln={language code}
 _Sets the language specific interface_
 
-* Languages currently available are 
+* Languages currently available are <br/>
 ** English (default) = en
 ** Russian = ru
 ** French = fr
@@ -137,7 +136,7 @@ _Sets the language specific interface_
 ## Viewer's (OBS Link) options
 _These options are what you'd add to the URL if pulling or viewing a stream, such as on the end of the links you are adding to an OBS Browser Source._
 
-**codec={vp8 or vp9 or h264}** <br/>
+**&codec={vp8 or vp9 or h264}** <br/>
 _Sets the codec to encode the video_
 
 * vp8 is the default
@@ -145,7 +144,7 @@ _Sets the codec to encode the video_
 * vp9 is the most advanced codec, but also the most CPU-intensive to use.
 * Changing codecs can help debug performance or video issues.
 
-**bitrate={bitrate in kbps}** <br/>
+**&bitrate={bitrate in kbps}** <br/>
 _Sets the "maximum allowed" bitrate in kbps_
 
 * value is an integer reflecting kilobits per second
@@ -154,7 +153,7 @@ _Sets the "maximum allowed" bitrate in kbps_
 * minimum is round 50
 * Lower bitrates can reduce CPU load and bandwidth issues
 
-**buffer={video and audio buffer in milliseconds}** <br/>
+**&buffer={video and audio buffer in milliseconds}** <br/>
 _Sets the video buffer_
 
 * This will only work if playing the video in Chrome
@@ -162,7 +161,7 @@ _Sets the video buffer_
 * Adding a buffer will add a time delay to the video
 * Adding a buffer can help reduce video problems, such as frame jitter
 
-**turn={username;password;turnserveraddress} or {off}** <br/>
+**&turn={username;password;turnserveraddress} or {off}** <br/>
 _passes details on related to the TURN server (if in use)_
 
 * &turn=off disables the use of turn server
@@ -172,24 +171,24 @@ _passes details on related to the TURN server (if in use)_
 * About 1 in 10 users need a TURN server to use OBS Ninja
 * Using a TURN server can hide your IP address
 
-**roomid={value}** <br/>
+**&roomid={value}** <br/>
 _Sets a room id_
 
 * Useful for the auto-mixing videos in OBS
 
-**scene={value}** <br/>
+**&scene={value}** <br/>
 _Sets a scene, used by 'director'_
 
 * It's like a room, but the director of that scene can control what videos appear and what video gets muted.
 * This is generally used for group auto-mixing or solo views the director creates.
 
-**stereo=1** <br/>
+**&stereo=1** <br/>
 _Sets the audio mode to stereo_
 
 * The publisher needs to have this enabled also to enable stereo
 * Enables the option for higher audio quality (up to 256kbps)
 
-**label={somename}** <br/>
+**&label={somename}** <br/>
 _Sets a label_
 
 * This is not really doing anything right now, but it is designed to provide a name to invites and links generated.
@@ -197,8 +196,8 @@ _Sets a label_
 
 ## Future options that I intend to add
 
-**sync** <br/>
+**&sync** <br/>
 _adjust audio/video de-sync_
 
-**quality** <br/>
+**&quality** <br/>
 _a single easy value that is less strict than resolution and bitrates_
