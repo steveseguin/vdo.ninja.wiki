@@ -125,13 +125,13 @@ _Sets the audio mode to stereo_
 * Stereo cannot be enabled if echo-cancellation is turned on
 * The viewer of the video needs to also turn on Stereo to enable it
 
-**&ln={language code}
+**&ln={language code} <br/>
 _Sets the language specific interface_
 
 * Languages currently available are <br/>
-** English (default) = en
-** Russian = ru
-** French = fr
+** English (default) = en <br/>
+** Russian = ru <br/>
+** French = fr <br/>
 
 ## Viewer's (OBS Link) options
 _These options are what you'd add to the URL if pulling or viewing a stream, such as on the end of the links you are adding to an OBS Browser Source._
