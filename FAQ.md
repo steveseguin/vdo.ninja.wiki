@@ -142,10 +142,13 @@ _original issue thread: [Reddit: Pixelated Video](https://www.reddit.com/r/OBSNi
 * You can lower the video bit rate to something conservative. If you are pushing the highest resolution and bitrates possible, sudden impacts to the stream will have bigger effects. Less if more if you want stability and speed.
 * You add a "delay" to the stream (this is something I would need to code in), but by having a Larger buffer, the stream is more stable. I haven't ever tried doing this before, but I can do so, and in theory, it should work in some cases.
 * You connect via TCP, instead of UDP, which is a more stable connection, but it can cause added latency and delay. This is also something I would need to code in as it currently happens automatically.
+* You can scale down the video while viewing with "&scale=50" to potentially reduce stutter
+* You can add "&privacy" to the view links to improve the connection quality
 * Normally the video should "fix itself" after a moment of so, but if it persists for long is unusual.  It might be possible to have it "fix" itself faster with adding code, but this also might be a browser-related issue.
 * Connect over ETHERNET and avoid DSL connections. This lowers the packet loss. Do so for both OBS and the video-connected device.
 * Do not watch a 4K netflix video while streaming; it will increase network congestion and can cause packet loss/bufferbloat.
 * If you have LOW QUALITY video, or low resolution or low bitrates, that perhaps can be adjusted. Please see below re: [bitrates and resolutions](#bnr)
+* Using the Electron Capture app or the newest release of Chrome may offer better performance than OBS, which uses a dated version of Chromium.
 
 ## <a name="freezes"></a>Video freezes mid-stream
 If the stream *freezes* mid-stream (e.g., 15 or 30 minutes) in, that seems to be an issue quite a few people have had. New code has been added in hopes it will reduce how often that happens, but will continue until an auto-reconnecting feature can be implemented.
