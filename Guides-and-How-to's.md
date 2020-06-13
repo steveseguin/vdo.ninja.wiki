@@ -122,9 +122,13 @@ _Sets the maximum frame rate of the video_
 * Limiting the frame rate can make the video look less jittery
 * Limiting the frame rate can reduce bandwidth
 
-**&stereo=1** <br/>
+**&stereo={0,1,2,3}** <br/>
 _Sets the audio mode to stereo_
 
+* **0** disables stereo,
+* **1** enables it for both push and view (if used on both links),
+* **2** enables it just for viewing requests and not publishing requests.
+* **3** enables it for just publishing requests and not viewing requests.
 * If stereo is enabled, just by passing a 1 to it, it disables all audio enhancements and effects.
 * Turns off audio normalization (default it is on)
 * Turns off cancellation (default it is on)
@@ -199,9 +203,13 @@ _Sets a scene, used by 'director'_
 * It's like a room, but the director of that scene can control what videos appear and what video gets muted.
 * This is generally used for group auto-mixing or solo views the director creates.
 
-**&stereo=1** <br/>
+**&stereo={0,1,2,3}** <br/>
 _Sets the audio mode to stereo_
 
+* **0** disables stereo,
+* **1** enables it for both push and view (if used on both links),
+* **2** enables it just for viewing requests and not publishing requests.
+* **3** enables it for just publishing requests and not viewing requests.
 * The publisher needs to have this enabled also to enable stereo
 * Enables the option for higher audio quality (up to 256kbps)
 
