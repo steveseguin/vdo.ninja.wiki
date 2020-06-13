@@ -160,11 +160,24 @@ _Sets the codec to encode the video_
 **&bitrate={bitrate in kbps}** <br/>
 _Sets the "maximum allowed" bitrate in kbps_
 
+* &videobitrate= is an alias and can be used interchangeably.
 * value is an integer reflecting kilobits per second
 * Default is around 2400 (or around 100 if in a chat room)
 * maximum is around 40000
 * minimum is round 50
 * Lower bitrates can reduce CPU load and bandwidth issues
+
+**&audiobitrate={bitrate in kbps}** <br/>
+_Manually sets the audio bitrate in kbps_
+
+* default is 256kbs.
+
+**&quality={0,1,2}** <br/>
+_a single easy value that is less strict than resolution and bitrates_
+
+* **0** is about 1080p.
+* **1** is about 720p.
+* **2** is about 360p.
 
 **&buffer={video and audio buffer in milliseconds}** <br/>
 _Sets the video buffer_
@@ -174,6 +187,27 @@ _Sets the video buffer_
 * OBS will support the buffer command in the future, but current does not
 * Adding a buffer will add a time delay to the video
 * Adding a buffer can help reduce video problems, such as frame jitter
+
+**&scale={percent value}** <br/>
+_Scales the video resolution of the inbound video_
+
+* Intended for use by the viewer of inbound video
+* Example: If the video inbound has a resolution of 1920x1080, a &scale=50 would limit it to 960x540 instead. The nice thing about this is that it doesn't matter which resolution their camera supports; the scale is software based and doesn't care about resolutions or aspect ratios. This can help a viewer reduce frame stuttering, cpu load, and improve frame rates, without having to have the guest rejoin the stream.
+
+**&mirror** <br/>
+_Flips the video so it is the mirror reflection_
+
+**&obsoff** <br/>
+_Disables tally lights for everyone
+
+* "tally lights" are added to the Solo-link video sender pages. This is based on whether OBS tells OBS.Ninja if a scene is active or not. Red = visible. Doesn't work until the first scene change, but useful for knowing when you are moved on or off air.  This parameter will turn them off.
+
+**&optimize** <br/>
+_bitrate reduced to 600kpbs when not visable/active in OBS.
+
+* set as a viewer parameter
+* this is mainly there to help with reducing computer load.
+* this does not apply to iPhone users.
 
 **&privacy** <br/>
 _Forces the TURN server into use._
@@ -185,7 +219,7 @@ _Forces the TURN server into use._
 **&turn={username;password;turnserveraddress} or {off}** <br/>
 _passes details on related to the TURN server (if in use)_
 
-* &turn=off disables the use of turn server
+* &turn=false disables the use of turn server
 * Default TURN server address is turn:turn.obs.ninja:443
 * There is a TURN server provided by default, provided by Steve for free, for now.
 * Using your own TURN server can improve video quality for some users
@@ -219,10 +253,16 @@ _Sets a label_
 * This is not really doing anything right now, but it is designed to provide a name to invites and links generated.
 * It might have a use in labelling people who join a video group chat
 
+**&remote={ourpasscode}** <br/>
+_allows remote operation of the zoom feature on Android devices_
+
+* Android devices only
+* Must be enabled by both the sender and viewer with identical passcodes in order to work.  This is security precaution
+* Use the mouse wheel over the video you wish to zoom in or out of
+* Remote focus MAY also work as well by holding CTRL (or Command) while using the mouse wheel
+
 ## Future options that I intend to add
 
 **&sync** <br/>
 _adjust audio/video de-sync_
 
-**&quality** <br/>
-_a single easy value that is less strict than resolution and bitrates_
