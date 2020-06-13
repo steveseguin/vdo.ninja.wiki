@@ -171,6 +171,13 @@ _Sets the video buffer_
 * Adding a buffer will add a time delay to the video
 * Adding a buffer can help reduce video problems, such as frame jitter
 
+**&privacy** <br/>
+_Forces the TURN server into use._
+
+* Has the advantage of hiding your IP address from peers.
+* In some cases it can greatly improve video quality and reliability.
+* Please note that I'd recommend you deploy your own TURN server onto Google's Cloud platform if you intend to make use of this feature. Instructions are [here](https://github.com/steveseguin/obsninja/blob/master/turnserver.conf). The default settings will use my publicly offered servers if &privacy is enabled.
+
 **&turn={username;password;turnserveraddress} or {off}** <br/>
 _passes details on related to the TURN server (if in use)_
 
