@@ -267,6 +267,8 @@ Audio loopback tools, that turn your audio OUTPUT into an audio INPUT for OBS, i
 
 You can track progress on this OBS for MacOS issue here:[https://github.com/obsproject/obs-browser/issues/209](https://github.com/obsproject/obs-browser/issues/209).  The Chrome embedded team needs to push a patch, and until they do, OBS on Mac is broken. StreamLabs Beta for MacOS will also work, but the video will be choppy on most computers, so it's not a great solution. I assume this is due to the lack of hardware acceleration.
 
+Another solution is to either run Bootcamp on your Apple device, or use the cloud to host OBS remotely. Here is an example of a pay-by-the-hour cloud server you can rent for a few dollars: https://console.cloud.google.com/marketplace/details/nvidia/nvidia-gaming-windows-server-2019  It works great!
+
 ## <a name="ios"></a>iOS 
 iOS users, please upgrade your iOS to v13.4 (from 13.3)
 There is a bug in 13.3 that can cause the camera to not load sometimes.
