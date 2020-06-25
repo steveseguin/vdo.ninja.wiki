@@ -270,19 +270,46 @@ You can track progress on this OBS for MacOS issue here:[https://github.com/obsp
 Another solution is to either run Bootcamp on your Apple device, or use the cloud to host OBS remotely. Here is an example of a pay-by-the-hour cloud server you can rent for a few dollars: https://console.cloud.google.com/marketplace/details/nvidia/nvidia-gaming-windows-server-2019  It works great!
 
 ## <a name="ios"></a>iOS 
-iOS users, please upgrade your iOS to v13.4 (from 13.3)
-There is a bug in 13.3 that can cause the camera to not load sometimes.
+iOS users, please upgrade your iOS to at least v13.4.  (There is a bug in 13.3 that can cause the camera to not load sometimes.)
 
 Another issue with iOS is that you need to close ALL OLD browser tabs in iOS Safari that have made use of the camera, including old [OBS.ninja](https://obs.ninja) tabs.  If not, the camera will not load/appear
 
+Only Safari works on iOS. Chrome or other browsers are NOT supported on iOS as Apple has disabled proper video support for those applications.
+
+iOS users will be able to view other guests in the Group Rooms, but they will not publish video to other guests. This is due to limitation of iOS devices.
+
+iOS users can publish video to a maximum of THREE streams, and those are reserved for the Directors control room and for OBS feeds. Beyond three streams, loaded video streams will cut to black or fail altogether.
+
+iOS versions earlier than iOS 11 have no support at all; older iPad devices as a result are not compatible and likely never will be.
+
+External microphones are supported on iOS, however iOS devices can be very finicky as to whether they work or not. A strong signal from your microphone and a proper connector (3.5mm TRRS and/or a legitimate Lightning adapter with microphone support). It should automatically work if it works; there is no drop down option for "external microphone" that you need to select in OBS.Ninja.
+
+If full-screening a video on iOS devices, sometimes that can cause the outbound video to freeze. 
+
+iOS devices support the H264 video codec primarily, but they can also support VP8 codec. H264 is preferable due to it being hardware accelerated.  VP9 is not supported by iOS devices.
+
+The MAXIMUM output resolution of an iOS devices is 1280x720 (720p).  The max frame-rate is 30-fps.  Any higher than that will result in no video.  This is a limitation of iOS devices themselves.
+
+Video out from an iOS device may initially be choppy; this usually smooths out over the course of seconds to a minute.
+
+iOS devices do not support dynamic bitrates; this means that if you wish to record HQ solo track from the control room of an iOS feed, you will need to set the bitrate manually in the control room rather than via the recording popup option window.
+
+Audio quality from an iOS generally is pretty low quality. Disabling audio enhancements, like echo-cancellation and noise-reduction, can often help improve the clarity.  It is recommended that the user be wearing headphones though to avoid any feedback issues.
+
+AirPods can create clicking or distortion if used as a microphone; please ensure they are fully-charged if you intend to use them in a live production. If they are on low-power, they will create audible problems.
+
 ## <a name="firefox"></a>Firefox
-Firefox is not fully supported yet, though is functional intermittently.  It is recommend that you use:
+Firefox is not fully supported, although we try to maintain basic support for remote guest usage. It is recommend that you use:
 
 * Chrome on PC
 * Chrome on Android (maybe Opera if issues arise with Chrome)
 * Chrome on MacOS
 * Safari on iOS
 
-OBS uses Chrome (CEF), so there should be fewest issues if you stick to using Chrome.
-Firefox will be supported when I have time, but it remains a low-priority considering the more critical issues that exist.
- 
+Firefox can sometimes work when Chrome does not. With some video camera devices, Chrome may fail to load a camera device, while Firefox will work.
+
+OBS uses Chromium (CEF v75 currently), so there should be fewest issues if you stick to using Chrome or another Chromium-based browser. Chromium v75 is quite dated, so OBS will not have support for things like video buffers (ie: &buffer=300), while if using Chrome for playback, you will. Firefox is much the same; it has support for some features, but many features that are offered in Chrome are not yet available in Firefox.
+
+Firefox does not support desktop audio sharing when using screensharing. Chrome does support desktop and tab audio sharing.
+
+Firefox may lack support for some features like remote zoom and detailed debug stats.
