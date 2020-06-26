@@ -161,7 +161,7 @@ If the stream *freezes* mid-stream (e.g., 15 or 30 minutes) in, that seems to be
 With the perma-link option, there is a basic auto-reconnect, so maybe that will be enough.
 
 ## <a name="down"></a>Is the OBS.Ninja server down?
-The "O" in [OBS.Ninja](https://OBS.Ninja),in the top left (https://imgur.com/Alox9I5), will go red as an indication that the client cannot talk to the OBS.Ninja server. It will *NOT* try to reconnect automatically, although that is a coming feature I will add eventually.
+The "O" in [OBS.Ninja](https://OBS.Ninja),in the top left, will go red as an indication that the client cannot talk to the OBS.Ninja server. It will *NOT* try to reconnect automatically, although that is a coming feature I will add eventually.
 
 If on mobile and you tab away from the site, the server connection may be lost. 
 
