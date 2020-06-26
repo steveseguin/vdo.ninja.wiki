@@ -93,7 +93,7 @@ You can contribute or update translations [here](https://github.com/steveseguin/
 **&icefilter=tcp** <br/>
 _Filters out ICE candidates that do not include the string "tcp"_
 * Added for advanced use-cases and testing purposes
-* 
+
 **&nocursor** <br/>
 _Hides the mouse cursor on a CSS level; useful for screen capturing purposes_
 
