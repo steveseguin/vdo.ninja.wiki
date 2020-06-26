@@ -2,7 +2,7 @@
 
 Customizing the stream to be used by OBS can be directly achieved by passing parameters appended onto the URL provided by OBS.Ninja. 
 
-For example, https://obs.ninja/?view=xxxxxxx, could be amended to https://obs.ninja/?view=xxxxxxx&bitrate=500 to limit the bitrate to 500kbps.
+For example, https://obs.ninja/?view=xxxxxxx, could be amended to https://obs.ninja/?view=xxxxxxx&bitrate=500 to target a video bitrate of 500-kbps.
 
 Multiple parameters can be appended with the use of the separating charater "&".<br/>
 _example: http://obs.ninja/?view=xxxxxxx&bitrate=500&stereo=1_
@@ -15,7 +15,7 @@ OBS.Ninja is a tool that can be seen as a mediator, negotiating a connection bet
 _These options are what you'd add to the URL if pushing a stream, such as to the end of an iPhone invite URL._
 
 **&view={value1,value2,value3}** <br/>
-"streamid" is a deprecated alias of "view=" and may be phased out in future releases.
+_aliases: v_
 
 * optional if you are publishing a stream
 * if the 'view=' parameter is not added, the default behaviour will occur
