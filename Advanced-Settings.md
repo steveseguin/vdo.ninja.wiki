@@ -28,6 +28,7 @@ _Sets a password to view a stream or to join a room._
 * You will want to add the password value to the URL if loading it into OBS
 * No error is provided if the password fails or is incorrect; it will just not work
 * Passwords apply to both Stream IDs and Room IDs.
+* Please use alphanumeric-characters only; spaces or other characters may cause the mechanism to fail.
 * Passwords are CASE-SENSITIVE; mobile users should watch-out for auto-capitalization when entering them.
 
 **&stereo={0,1,2,3}** <br/>
