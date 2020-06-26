@@ -9,7 +9,9 @@ Multiple parameters can be appended with the use of the separating charater "&".
 _example: http://obs.ninja/?view=xxxxxxx&bitrate=500&stereo=1_
 
 [Parameters for both Senders and Viewers](#general-options)
+
 [Parameters for just Viewers](#viewers-obs-link-options)
+
 [Parameters for just Senders](#source-side-options)
 
 While this is happening to some degree for every stream created, most of this functionality is based on defaults and is transparent to the casual user, as it is handled by the interface.  The casual user is only exposed to the resulting link which can copied to, or dragged into OBS.  However, advanced users may find it useful to manipulate the URL directly for testing purposes or to achieve specific complex results.  
