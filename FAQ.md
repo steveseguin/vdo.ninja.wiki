@@ -107,7 +107,8 @@ If you are on cellular, my TURN server may be down or overloaded. Ask me to chec
 I don't quite support this yet, but I will at some point.
 
 ### Are you using an iPhone? 
-If the resolution is not supported by both parties, no error will be thrown. Try setting the width/height to something like 640x360.
+
+There are numerous issues with iOS devices; see the [iOS help section](https://github.com/steveseguin/obsninja/wiki/FAQ#ios) for more info.
 
 ### Are you within a condo building or corporate office?
 Firewalls may be setup that block traffic of this type. Talk to your network administrator
@@ -142,15 +143,15 @@ _original issue thread: [Reddit: Pixelated Video](https://www.reddit.com/r/OBSNi
 
 "Pixelation" (as seen here: https://imgur.com/oKEPOvu) is a difficult issue to troubleshoot as there are several potential upstream configurations which can ultimately lead to high packet loss which is the primary cause. Here are some potential fixes and configurations that may assist in lowering packet loss:
 
-* Change the video codec or video encoder used: h264, VP8, and VP9. Or just try Firefox vs Chrome.  Each codec fails differently when the connection becomes suddenly unstable, but you may prefer the way one fails better over another. Also, each browser does encoding differently.
-* You can lower the video bit rate to something conservative. If you are pushing the highest resolution and bitrates possible, sudden impacts to the stream will have bigger effects. Less if more if you want stability and speed.
-* You add a "delay" to the stream (this is something I would need to code in), but by having a Larger buffer, the stream is more stable. I haven't ever tried doing this before, but I can do so, and in theory, it should work in some cases.
-* You connect via TCP, instead of UDP, which is a more stable connection, but it can cause added latency and delay. This is also something I would need to code in as it currently happens automatically.
-* You can scale down the video while viewing with "&scale=50" to potentially reduce stutter
-* You can add "&privacy" to the view links to improve the connection quality
-* Normally the video should "fix itself" after a moment of so, but if it persists for long is unusual.  It might be possible to have it "fix" itself faster with adding code, but this also might be a browser-related issue.
-* Connect over ETHERNET and avoid DSL connections. This lowers the packet loss. Do so for both OBS and the video-connected device.
-* Do not watch a 4K netflix video while streaming; it will increase network congestion and can cause packet loss/bufferbloat.
+* Change the video codec or video encoder used: h264, VP8, and VP9. Or just try Firefox vs Chrome. Each codec fails differently when the connection becomes suddenly unstable, but you may prefer the way one fails better over another. Also, each browser does decoding/encoding differently. VP9 seems to handle packet loss the best within OBS, but it also creates the most CPU load.
+* You can lower the video bit-rate to something conservative. If you are pushing the highest resolution and bit-rates possible, sudden impacts to the stream will have bigger effects. Less if more if you want stability and speed.
+* You can add a delay buffer to the stream using the "buffer" URL parameter; such as "https://obs.ninja?view=abs&buffer=100".  This only works if using Chrome/Chromium v76 or newer though; OBS v25 currently uses Chromium v75 and so is not yet compatible.
+* You connect two peers via TCP, instead of UDP, which will ensure there is no packet loss. This option is for more advanced users and requires a compatible TURN server. 
+* You can scale down the video while viewing with "&scale=50" to potentially reduce stutter and reduce the frequency of frame corruption.
+* You can add "&privacy" to the view links to improve the connection quality in some rare situations by forcing the TURN server to be used.
+* Normally the video should "fix itself" after a moment of so, but if not that is likely a bug in the browser used for decoding. If in OBS you can toggle the visibility of the element to try to trigger a resolution.
+* Connect over wired ETHERNET if possible and avoid wireless connections, including WiFi networks. DSL connections are also often quite poor. Do so for both OBS and the video-connected device for optimal results.
+* Do not watch a 4K Netflix or Youtube video while streaming; it will increase network congestion and can cause packet loss and buffer-bloat.
 * If you have LOW QUALITY video, or low resolution or low bitrates, that perhaps can be adjusted. Please see below re: [bitrates and resolutions](#bnr)
 * Using the Electron Capture app or the newest release of Chrome may offer better performance than OBS, which uses a dated version of Chromium.
 
