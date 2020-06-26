@@ -50,9 +50,8 @@ _prevents guest room member from seeing or hearing other member's audio or video
 **&secure=true** <br/>
 Adds additional security by disconnecting communication with the handshake server and providing verbose feedback.
 
-example usage: _https://obs.ninja/alpha/?push=xxxxxxx&secure=true_
+example usage: _https://obs.ninja/?push=xxxxxxx&secure=true_
 
-* It is currently deployed only on the /alpha version of OBS.Ninja, but it should be available on beta or production shortly.
 * The enhanced security parameter will auto-disconnects you from the handshake-server after the first peer connection is established (Publishers only are disconnected; not viewers). In effect, this makes it impossible for the server to request future handshakes from you, and hence no more future peer connections.
 * The feature also makes the connection activity verbose, letting you know when someone starts watching your stream and when that viewer disconnects.
 * The security mode also limits the max number of viewers to just one viewer, and if they do disconnect, they cannot reconnect. No one can actually; you will have to re-setup via a page refresh to let someone try connecting again.
