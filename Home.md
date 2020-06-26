@@ -6,7 +6,7 @@
 * [Why would you need OBS.ninja?](https://github.com/steveseguin/obsninja/wiki/FAQ#whywould)
 * [Why use OBS.ninja over other solutions?](https://github.com/steveseguin/obsninja/wiki/FAQ#benefits)
 * [Where can I get support](https://github.com/steveseguin/obsninja/wiki/FAQ#support)?
-* [Where can I report a bug?](https://github.com/steveseguin/obsninja/wiki/FAQ#reportbug)
+* [Where can I report a bug?](https://github.com/steveseguin/obsninja/wiki/Bug-Reports-and-Feature-Requests)
 * [Can I use obs.ninja with other broadcast software?](https://github.com/steveseguin/obsninja/wiki/FAQ#justobs)
 ### [Group Chat](https://github.com/steveseguin/obsninja/wiki/FAQ#groupchat)<br/>
 * [How does Group Chat work?](https://github.com/steveseguin/obsninja/wiki/FAQ#howgroup)
