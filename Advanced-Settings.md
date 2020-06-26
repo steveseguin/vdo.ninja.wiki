@@ -52,6 +52,8 @@ _Sets the audio mode to stereo and changes default audio settings_
   * Enables higher audio bitrate playback (up to 256kbps) when listening
 
 * Stereo cannot be enabled if echo-cancellation is turned on
+* If the parameter is used, but left without a value, it is assumed to be set as "1".
+* If the parameter is not used, the default is assumed to be "0"
 
 **&obsoff** <br/>
 _aliases: oo_
