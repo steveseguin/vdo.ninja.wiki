@@ -11,7 +11,7 @@ While this is happening to some degree for every stream created, most of this fu
 
 OBS.Ninja is a tool that can be seen as a mediator, negotiating a connection between a remote device and the host device (where OBS resides) which will ultimately use the resulting link.  Each side of the equation plays a role in determining the qualities of the stream, so likewise each side has its own set of parameters available to it.  The following guide details the options, syntax, values, and general use of available and planned parameters, organized into two section based on the relevant side of the equation.
 
-**Camera or Screen-share options:**
+## Camera-side options (guest/remote/screen-share)
 _These options are what you'd add to the URL if pushing a stream, such as to the end of an iPhone invite URL._
 
 **&view={value1,value2,value3}** <br/>
