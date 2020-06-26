@@ -1,3 +1,4 @@
+
 ## <a name="urlparameters"></a> Passing parameters via the URL to achieve your desired stream settings
 
 Customizing the stream to be used by OBS can be directly achieved by passing parameters appended onto the URL provided by OBS.Ninja. 
@@ -11,6 +12,88 @@ While this is happening to some degree for every stream created, most of this fu
 
 OBS.Ninja is a tool that can be seen as a mediator, negotiating a connection between a remote device and the host device (where OBS resides) which will ultimately use the resulting link.  Each side of the equation plays a role in determining the qualities of the stream, so likewise each side has its own set of parameters available to it.  The following guide details the options, syntax, values, and general use of available and planned parameters, organized into two section based on the relevant side of the equation.
 
+## General options
+_These options apply for both viewers or publishers of a stream_
+
+**&roomid={value}** <br/>
+_aliases: room, r_
+_Sets a room id_
+
+* Useful for the auto-mixing videos in OBS
+
+**&password={some-password}** <br/>
+_Sets a password to view a stream or to join a room._
+
+* If no password value is provided via the URL parameter, the system will prompt for one when connecting
+* You will want to add the password value to the URL if loading it into OBS
+* No error is provided if the password fails or is incorrect; it will just not work
+* Passwords apply to both Stream IDs and Room IDs.
+* Passwords are CASE-SENSITIVE; mobile users should watch-out for auto-capitalization when entering them.
+
+**&stereo={0,1,2,3}** <br/>
+_aliases: s_
+_Sets the audio mode to stereo and changes default audio settings_
+
+* **0** disables stereo,
+* **1** enables it for both push and view (if used on both links),
+* **2** enables it just for viewing requests and not publishing requests.
+* **3** enables it for just publishing requests and not viewing requests.
+
+* The viewer AND the listener of a stream both to enable Stereo for two-channel audio to function.
+
+* If stereo is enabled:
+  * It disables all audio enhancements and effects when publishing.
+  * Turns off audio normalization (default it is on) when publishing
+  * Turns off cancellation (default it is on) when publishing
+  * Turns off cancellation (default it is on) when publishing
+  * Enables higher audio bitrate playback (up to 256kbps) when listening
+
+* Stereo cannot be enabled if echo-cancellation is turned on
+
+**&obsoff** <br/>
+_aliases: oo_
+_Disable the tally light effects; can be applied to both viewer or pubilsher.
+
+* "tally lights" are represented as a glowing red border around videos. When the light is on, the video is considered "VISIBLE" within OBS Studio. This is based on whether OBS STudio tells OBS.Ninja if a video is active or not.
+* Videos on first-load in OBS, even if visible in OBS, don't glow red; it requires an initial visibility change to trigger it. This will be fixed in future versions.
+
+**&remote={someSharedPasscode}** <br/>
+_aliases: rem_
+_allows remote operation of the zoom feature on Android devices_
+
+* Android devices only
+* Must be enabled by both the sender and viewer with identical passcodes in order to work.  This is security precaution
+* Use the mouse wheel over the video you wish to zoom in or out of
+* Remote focus MAY also work as well by holding CTRL (or Command) while using the mouse wheel
+
+**&privacy** <br/>
+_Forces the TURN server into use._
+
+* Has the advantage of hiding your IP address from peers.
+* In some cases it can improve video quality and reliability; in others it can make things worse.
+* I would strongly advise against using this unless absolutely needed.
+* Please note that I'd recommend you deploy your own TURN server onto Google's Cloud platform if you intend to make use of this feature. Instructions are [here](https://github.com/steveseguin/obsninja/blob/master/turnserver.conf)
+
+**&ln={language code}** <br/>
+_Sets the language specific interface_
+
+* Languages currently available are <br/>
+  * English (default) = en <br/>
+  * Russian = ru <br/>
+  * French = fr <br/>
+  * Portuguese - pt <br/>
+  * Italian - it <br/> 
+  * Less Verbose - blank <br/> 
+
+You can contribute or update translations [here](https://github.com/steveseguin/obsninja/tree/master/translations)
+
+**&icefilter=tcp** <br/>
+_Filters out ICE candidates that do not include the string "tcp"_
+* Added for advanced use-cases and testing purposes
+* 
+**&nocursor** <br/>
+_Hides the mouse cursor on a CSS level; useful for screen capturing purposes_
+
 ## Source-side options
 _These options are what you'd add to the URL if **pushing** a stream, such as to the end of an iPhone invite URL._
 
@@ -22,30 +105,6 @@ _aliases: permaid_
 * If the parameter is not provided, a randomly generated stream ID will be used instead.
 * This is a useful parameter if you wish to reuse an invite link or if you refresh the page often.
 * The value needs to be 1 to 30-characters long: alphanumeric; case sensitive.
-
-**&view={value1,value2,value3}** <br/>
-_aliases: streamid, v_
-
-* optional if you are publishing a stream
-* if the 'view=' parameter is not added, the default behaviour will occur
-* if the 'view=' parameter is provided, it will try to play any stream listed
-* If the 'view=' parameter is provided, but no values are provided, no streams will play; only publishing will be allowed.
-* This is useful is you wish to publish a video into a group chat room, but only view video from specific known participants.
-* This is also useful if you wish to create ad-hoc group chat sessions without using a group room.
-* Videos will auto-load when they are available if not already.
-
-**&noaudio** <br/>
-_aliases: na_
-_delivers video only streams_
-
-**&novideo** <br>
-_aliases: nv_
-_delivers audio only streams_
-* Useful for reducing the CPU and network load on other connect peers if voice-chat is sufficient.
-
-**&noaudio&novideo** <br/>
-_prevents guest room member from seeing or hearing other member's audio or video feeds._
-* Useful for directors who may wish to only issue commands or text chat, but not need to see video or audio.
 
 **&secure=true** <br/>
 Adds additional security by disconnecting communication with the handshake server and providing verbose feedback.
@@ -65,136 +124,165 @@ example usage: _https://obs.ninja/?push=xxxxxxx&secure=true_
 
 **&height={value}** <br/>
 _aliases: h_
-_Sets the maximum height of the video allowed_
+_Sets the maximum height of the video allowed in pixels_
 
-* This assumes if in landscape aspect ratio
-* Actual height may be less based on network quality
+* Actual height may be less based on bandwidth allowances
 * If the camera cannot support the height, it will fail.
 * Limiting the height can force the camera to use higher frame rates
 * Limiting the height can reduce the CPU load
 
 **&width={value}** <br/>
 _aliases: w_
-_Sets the maximum width of the video allowed_
+_Sets the maximum width of the video allowed in pixels_
 
-_This assumes if in landscape aspect ratio_
-_Actual width may be less based on network quality_
-_If the camera cannot support the width, it will fail._
-_Limiting the width can force the camera to use higher frame rates_
-_Limiting the width can reduce the CPU load_
+* Actual width may be less based on bandwidth allowances
+* If the camera cannot support the width, it will fail
+* Limiting the width can force the camera to use higher frame rates
+* Limiting the width can reduce CPU load
 
 **&framerate={frame rate}** <br/>
 _aliases: fps, fr_
-_Sets the maximum frame rate of the video_
+_Sets the maximum frame rate of the video in frames per second_
 
 * Actual frame rate could be less
 * If the camera cannot support this frame rate, it will fail
 * Limiting the frame rate can reduce the CPU load
-* Limiting the frame rate can make the video look less jittery
 * Limiting the frame rate can reduce bandwidth
 
-**&stereo={0,1,2,3}** <br/>
-_aliases: s_
-_Sets the audio mode to stereo_
+**&quality={0 or 1 or 2}** <br/>
+_aliases: q_
+_A single easy value that is less strict than resolution and bitrates
 
-* **0** disables stereo,
-* **1** enables it for both push and view (if used on both links),
-* **2** enables it just for viewing requests and not publishing requests.
-* **3** enables it for just publishing requests and not viewing requests.
-* If stereo is enabled, just by passing a 1 to it, it disables all audio enhancements and effects.
-* Turns off audio normalization (default it is on)
-* Turns off cancellation (default it is on)
-* Turns off cancellation (default it is on)
-* Enables the option for higher audio quality (up to 256kbps)
-* Stereo audio capture is "allowed", but not enabled
-* Stereo cannot be enabled if echo-cancellation is turned on
-* The viewer of the video needs to also turn on Stereo to enable it
+* It presets the "quality" setting for a guest.
+* It is not "strict" and is less likely to give errors than explicit resolution requests.
 
-**&ln={language code}** <br/>
-_Sets the language specific interface_
+  * **0** tries to request about 1080p60, but may vary depending on hardware
+  * **1** is about 720p60, but may vary depending on hardware
+  * **2** is about 360p30, but may vary depending on hardware
 
-* Languages currently available are <br/>
-  * English (default) = en <br/>
-  * Russian = ru <br/>
-  * French = fr <br/>
-  * Portuguese - pt <br/>
-  * Italian - it <br/> 
-  * Less Verbose - blank <br/> 
+**&aec={1 or 0}** <br/>
+_aliases: ec_
+_Sets whether echo-cancellation is ON or OFF_
+* Must be disabled to use with Stereo audio
 
-You can contribute or update translations [here](https://github.com/steveseguin/obsninja/tree/master/translations).
+**&autogain={1 or 0}** <br/>
+_aliases: ag_
+_Sets whether audio auto-normalization is ON or OFF_
+
+**&denoise={1 or 0}** <br/>
+_aliases: dn_
+_Sets whether the audio noise reduction filter is ON or OFF_
+
+**&forceios** <br/>
+_Forces iOS devices to publish video to this room guest_
+* By default, iOS devices do not publish video to other guests in a group room.
+* iOS devices can only publish THREE (3) video streams at any one time, before things explode.
+
+**&webcam** <br/>
+_aliases: wc_
+_Disables Screen-sharing as an option_
+
+**&screenshare** <br/>
+_aliases: ww_
+_Disables Webcam-sharing as an option_
+
+**&maxvideobitrate={bitrate in kbps}** <br/>
+_aliases: maxbitrate, mvb_
+_Limits any viewer of this publisher's stream to pull the video stream at no more than the specified bitrate value_
+
+**&maxviewers={value}** <br/>
+_aliases: mv_
+_Limits the number of viewers allowed_
+
+* Useful for iOS devices that might explode if more than 3 video viewers connect
+* Useful to prevent publicly shared guest links from being crashed due to too many viewer requests
 
 ## Viewer's (OBS Link) options
 _These options are what you'd add to the URL if pulling or viewing a stream, such as on the end of the links you are adding to an OBS Browser Source._
 
+**&view={value1,value2,value3,...,valueN}** <br/>
+_aliases: streamid, v_
+
+* optional if you are publishing a stream
+* if the 'view=' parameter is not added, the default behaviour will occur
+* if the 'view=' parameter is provided, it will try to play any stream listed
+* If the 'view=' parameter is provided, but no values are provided, no streams will play; only publishing will be allowed.
+* This is useful is you wish to publish a video into a group chat room, but only view video from specific known participants.
+* This is also useful if you wish to create ad-hoc group chat sessions without using a group room.
+* Videos will auto-load when they are available if not already.
+
 **&codec={vp8 or vp9 or h264}** <br/>
 _Sets the codec to encode the video_
 
-* vp8 is the default
+* vp8 is the default in most cases; Apple devices may default to h264.
 * h264 may offer hardware encoding for better battery life on mobile devices
 * vp9 is the most advanced codec, but also the most CPU-intensive to use.
-* Changing codecs can help debug performance or video issues.
+* vp9 seems to reduce any "rainbow puke" video problems in OBS Studio
 
 **&bitrate={bitrate in kbps}** <br/>
 _aliases: videobitrate, vb_
-_Sets the "maximum allowed" bitrate in kbps_
+_Sets the "desired target" bitrate in kbps_
 
-* value is an integer reflecting kilobits per second
+* Value is an integer reflecting kilobits per second
 * Default is around 2400 (or around 100 if in a chat room)
-* maximum is around 40000
-* minimum is round 50
+* Maximum is around 40000
 * Lower bitrates can reduce CPU load and bandwidth issues
+
 
 **&audiobitrate={bitrate in kbps}** <br/>
 _aliases: ab_
 _Manually sets the audio bitrate in kbps_
 
-* default is 256kbs.
+* The default is around 60-kbps.
+* When stereo is on the default is 256kbs.
+* Codec is OPUS and sample rate is 48khz
 
-**&quality={0,1,2}** <br/>
-_aliases: q_
-_a single easy value that is less strict than resolution and bitrates_
+**&noaudio** <br/>
+_aliases: na_
+_delivers video only streams_
 
-* **0** is about 1080p.
-* **1** is about 720p.
-* **2** is about 360p.
+**&novideo** <br>
+_aliases: nv_
+_delivers audio only streams_
+* Useful for reducing the CPU and network load on other connect peers if voice-chat is sufficient.
+
+**&noaudio&novideo** <br/>
+_prevents guest room member from seeing or hearing other member's audio or video feeds._
+* Useful for directors who may wish to only issue commands or text chat, but not need to see video or audio.
 
 **&buffer={video and audio buffer in milliseconds}** <br/>
 _Sets the video buffer_
 
-* &buffer=0 will force the audio to be in sync with the video
-* This will only work if playing the video in Chrome
-* OBS will support the buffer command in the future, but current does not
-* Adding a buffer will add a time delay to the video
-* Adding a buffer can help reduce video problems, such as frame jitter
+* &buffer=0 will force the audio to be in sync with the video, with the video playing back with minimal delay.
+* This will only work if playing the video in Chrome/Chromium v76 or newer
+* OBS will support the buffer command in the future, but it currently does not
+* Adding a buffer > ~ 100 will add a time delay to the video
+* Adding a buffer > ~ 100 can help reduce video problems, such as frame jitter
 
 **&scale={percent value}** <br/>
 _Scales the video resolution of the inbound video_
 
 * Intended for use by the viewer of inbound video
-* Example: If the video inbound has a resolution of 1920x1080, a &scale=50 would limit it to 960x540 instead. The nice thing about this is that it doesn't matter which resolution their camera supports; the scale is software based and doesn't care about resolutions or aspect ratios. This can help a viewer reduce frame stuttering, cpu load, and improve frame rates, without having to have the guest rejoin the stream.
+* Example: If the video inbound has a resolution of 1920x1080, a &scale=50 would limit it to 960x540 instead.
+* The nice thing about this is that it doesn't matter which resolution their camera supports; the scale is software based and doesn't care about resolutions or aspect ratios.
+* This can help a viewer reduce frame stuttering, cpu load, and improve frame rates, without having to have the guest rejoin the stream.
 
 **&mirror** <br/>
-_Flips the video so it is the mirror reflection_
+_ Inverts the video so it is the mirror reflection_
 
-**&obsoff** <br/>
-_aliases: oo_
-_Disables tally lights for everyone
-
-* "tally lights" are added to the Solo-link video sender pages. This is based on whether OBS tells OBS.Ninja if a scene is active or not. Red = visible. Doesn't work until the first scene change, but useful for knowing when you are moved on or off air.  This parameter will turn them off.
+**&flip** <br/>
+_Inverts the video so it is upside down _
 
 **&optimize** <br/>
-_bitrate reduced to 600kpbs when not visable/active in OBS.
+_Video bitrates reduced to 600-kpbs when the video is not visable in OBS.
 
-* set as a viewer parameter
-* this is mainly there to help with reducing computer load.
-* this does not apply to iPhone users.
+* this is mainly there to help with reducing load for OBS and for guests.
+* this does not work with iPhone-sourced video streams.
 
-**&privacy** <br/>
-_Forces the TURN server into use._
+**&director={room name}** <br/>
+_ Enters a room as the director, instead of a guest_
+* First director to join a room claims the room
 
-* Has the advantage of hiding your IP address from peers.
-* In some cases it can greatly improve video quality and reliability.
-* Please note that I'd recommend you deploy your own TURN server onto Google's Cloud platform if you intend to make use of this feature. Instructions are [here](https://github.com/steveseguin/obsninja/blob/master/turnserver.conf). The default settings will use my publicly offered servers if &privacy is enabled.
 
 **&turn={username;password;turnserveraddress} or {off}** <br/>
 _passes details on related to the TURN server (if in use)_
@@ -206,40 +294,29 @@ _passes details on related to the TURN server (if in use)_
 * About 1 in 10 users need a TURN server to use OBS Ninja
 * Using a TURN server can hide your IP address
 
-**&roomid={value}** <br/>
-_aliases: room, r_
-_Sets a room id_
-
-* Useful for the auto-mixing videos in OBS
-
 **&scene={value}** <br/>
 _Sets a scene, used by 'director'_
 
 * It's like a room, but the director of that scene can control what videos appear and what video gets muted.
 * This is generally used for group auto-mixing or solo views the director creates.
-
-**&stereo={0,1,2,3}** <br/>
-_aliases: s_
-_Sets the audio mode to stereo_
-
-* **0** disables stereo,
-* **1** enables it for both push and view (if used on both links),
-* **2** enables it just for viewing requests and not publishing requests.
-* **3** enables it for just publishing requests and not viewing requests.
-* The publisher needs to have this enabled also to enable stereo
-* Enables the option for higher audio quality (up to 256kbps)
+* Must be used in conjunction with a room
+* The only scene value currently support is "1", but this will be expanded on in future versions
 
 **&label={somename}** <br/>
 _Sets a label_
 
-* This is not really doing anything right now, but it is designed to provide a name to invites and links generated.
-* It might have a use in labelling people who join a video group chat
+* Uses the label in OBS Studio if dragging the link into OBS Studio
+* It might have a use in labeling people who join a video group chat in the future
 
-**&remote={ourpasscode}** <br/>
-_aliases: rem_
-_allows remote operation of the zoom feature on Android devices_
+**&sink={sink device ID}** <br/>
+_Outputs the audio to the specified audio output device, rather than the default_
+* Designed to be used in conjunction with [https://obs.ninja/electron](https://obs.ninja/electron)
 
-* Android devices only
-* Must be enabled by both the sender and viewer with identical passcodes in order to work.  This is security precaution
-* Use the mouse wheel over the video you wish to zoom in or out of
-* Remote focus MAY also work as well by holding CTRL (or Command) while using the mouse wheel
+**&channels={value}** <br/>
+_Specifies the number of output audio channels you wish to mix up or down to_
+* designed to be used with &channeloffset
+
+**&channeloffset={value}** <br/>
+_Shifts audio channels 0 and 1 up channels, based on the offset value_
+* Total channels is assumed to be 8 if this is used and not otherwise specified
+* Does not work with all audio output devices and may require experimentation
