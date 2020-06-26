@@ -30,3 +30,7 @@ It's not compatible with MacOS, but there are alternatives for mac users out the
 
 Sometimes you may need to stop/restart the VirtualCam if it starts crashing your computer.
 If you see nothing but "GREY", then you need to start it before using it. See "How to use". If you see just black, its probably because you haven't put anything into OBS yet.
+
+## <a name="urlparameters"></a> Passing parameters via the URL to achieve your desired stream settings
+
+This section has been moved to: [https://github.com/steveseguin/obsninja/wiki/Advanced-Settings](https://github.com/steveseguin/obsninja/wiki/Advanced-Settings)
