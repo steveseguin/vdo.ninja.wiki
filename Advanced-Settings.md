@@ -107,10 +107,10 @@ _aliases: permaid_
 * This is a useful parameter if you wish to reuse an invite link or if you refresh the page often.
 * The value needs to be 1 to 30-characters long: alphanumeric; case sensitive.
 
-**&secure=true** <br/>
+**&secure** <br/>
 Adds additional security by disconnecting communication with the handshake server and providing verbose feedback.
 
-example usage: _https://obs.ninja/?push=xxxxxxx&secure=true_
+example usage: _https://obs.ninja/?push=xxxxxxx&secure
 
 * The enhanced security parameter will auto-disconnects you from the handshake-server after the first peer connection is established (Publishers only are disconnected; not viewers). In effect, this makes it impossible for the server to request future handshakes from you, and hence no more future peer connections.
 * The feature also makes the connection activity verbose, letting you know when someone starts watching your stream and when that viewer disconnects.
