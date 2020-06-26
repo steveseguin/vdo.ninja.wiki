@@ -1,4 +1,4 @@
-[Parameters for both Senders and Viewers](#general-options) , [Parameters for just Viewers](#viewers-obs-link-options) , [Parameters for just Senders](#source-side-options)
+Jump to: [Parameters for both Senders and Viewers](#general-options) -- [Parameters for just Viewers](#viewers-obs-link-options) -- [Parameters for just Senders](#source-side-options)
 
 
 ## <a name="urlparameters"></a> Passing parameters via the URL to achieve your desired stream settings
