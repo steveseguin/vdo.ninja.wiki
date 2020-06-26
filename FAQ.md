@@ -5,7 +5,6 @@
 **web service URL**: [https://obs.ninja](https://obs.ninja)<br/>
 **project development URL**: [https://github.com/steveseguin/obsninja](https://github.com/steveseguin/obsninja)<br/>
 **developer/maintainer**: [steve@seguin.email](mailto:steve@seguin.email)<br/>
-**donations** via [Github Sponsors](https://github.com/sponsors/steveseguin)<br/>
 
 ###  Community Support
 
@@ -13,12 +12,16 @@
 **Reddit**: [reddit.com/r/obsninja](reddit.com/r/obsninja)
 
 ## <a name="whatis"></a>What is obs.ninja?
-In its simplest form, [OBS.ninja](https://OBS.ninja) brings video from a smartphone, tablet, laptop or computer, directly into your OBS video stream, over the internet.  
+In its simplest form, [OBS.ninja](https://OBS.ninja) brings live video from a smartphone, tablet, or remote computer, directly into OBS Studio or other compatible broadcasting software. You can use it to turn a smartphone into desktop webcam or use the built-in video chat room to produce a video podcast with friends.
 
 ## <a name="howdoes"></a>How does it work?
-[OBS.ninja](http://obs.ninja) is currently offered as a free web service, as well as deployable open source codebase.  It relies on the browser based open standard webRTC found in most modern devices to access a devices audio and video, as well as server side technologies to facilitate a ‘handshake’ between the remote device and a local instance of OBS ([obsproject.com](http://obsproject.com)). 
+[OBS.ninja](http://obs.ninja) is offered as a free web service, but is also available as customizable open-source code. OBS.Ninja relies heavily on webRTC, a secure peer-to-peer streaming technology that exists in most modern browsers. Most of the OBS.Ninja code runs completely within your browser, although some server-side components are hosted to help facilitate a initial ‘handshake’ between connecting peers. As video data is streamed directly from one peer to the other, server-based alternatives simply cannot offer the same low-latency and video quality.
 
-Essentially, there are two URLs.  An input and an output. The input URL is visited by the remote device, which requests the use of the devices camera/audio/screen capture*.  The resulting output of [OBS.ninja](https://obs.ninja) is a URL which carries the video feed and can be dropped directly into an OBS scene as a browser source. 
+When using the built-in browser plugin of ([OBS Studio](http://obsproject.com)), OBS.Nijna makes it possible for you to bring this low-latency video directly into OBS Studio without any downloads or user accounts. It's possible to start streaming within seconds.
+
+Essentially, there are two URLs. An input and an output. The input URL is visited on the remote device, which obtains the user's permission to use the device's camera and microphone. The resulting output of [OBS.ninja](https://obs.ninja) is another URL, which carries access to the video feed; that URL can be dropped directly into an OBS scene as a browser source element. The video plays automatically once the URL is added to OBS.
+
+Links are reusable and customizable to allow for different video quality, etc. Screen-share and group-chat are also available options.
 
 ## <a name="whywould"></a>Why would you need obs.ninja? (use cases)
 
