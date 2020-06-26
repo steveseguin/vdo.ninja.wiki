@@ -2,7 +2,7 @@
 
 ## <a name="info"></a>Project Information and Support Links
 
-**web service URL**: [https://obs.ninja](https://obs.ninja)<br/>
+**web service URL**: [https://OBS.Ninja](https://OBS.Ninja)<br/>
 **project development URL**: [https://github.com/steveseguin/obsninja](https://github.com/steveseguin/obsninja)<br/>
 **developer/maintainer**: [steve@seguin.email](mailto:steve@seguin.email)<br/>
 
@@ -11,19 +11,19 @@
 **Discord**: [discord.gg/EksyhGA](https://discord.gg/EksyhGA)<br/>
 **Reddit**: [reddit.com/r/obsninja](reddit.com/r/obsninja)
 
-## <a name="whatis"></a>What is obs.ninja?
-In its simplest form, [OBS.ninja](https://OBS.ninja) brings live video from a smartphone, tablet, or remote computer, directly into OBS Studio or other compatible broadcasting software. You can use it to turn a smartphone into desktop webcam or use the built-in video chat room to produce a video podcast with friends.
+## <a name="whatis"></a>What is OBS.Ninja?
+In its simplest form, [OBS.Ninja](https://OBS.Ninja) brings live video from a smartphone, tablet, or remote computer, directly into OBS Studio or other compatible broadcasting software. You can use it to turn a smartphone into desktop webcam or use the built-in video chat room to produce a video podcast with friends.
 
 OBS.Ninja is offered as a free web service, but it's also available as customizable and deployable open-source code. 
 
 ## <a name="howdoes"></a>How does it work?
-[OBS.ninja](http://obs.ninja) relies heavily on webRTC, a secure peer-to-peer streaming technology that exists in most modern browsers. Most of the OBS.Ninja code runs completely within your browser, although some server-side components are hosted to help facilitate an initial ‘handshake’ between connecting peers. As video data is streamed directly from one peer to the other, server-based alternatives simply cannot offer the same low-latency and video quality.
+[OBS.Ninja](http://OBS.Ninja) relies heavily on webRTC, a secure peer-to-peer streaming technology that exists in most modern browsers. Most of the OBS.Ninja code runs completely within your browser, although some server-side components are hosted to help facilitate an initial ‘handshake’ between connecting peers. As video data is streamed directly from one peer to the other, server-based alternatives simply cannot offer the same low-latency and video quality.
 
 When using the built-in browser plugin of ([OBS Studio](http://obsproject.com)), OBS.Nijna makes it possible for you to bring this low-latency video directly into OBS Studio without any downloads or user accounts. It's possible to start streaming within seconds.
 
-Essentially, there are two URLs. An input and an output. The input URL is visited on the remote device, which obtains the user's permission to use the device's camera and microphone. The resulting output of [OBS.ninja](https://obs.ninja) is another URL, which carries access to the video feed; that URL can be dropped directly into an OBS scene as a browser source element. The video plays automatically once the URL is added to OBS.
+Essentially, there are two URLs. An input and an output. The input URL is visited on the remote device, which obtains the user's permission to use the device's camera and microphone. The resulting output of [OBS.Ninja](https://OBS.Ninja) is another URL, which carries access to the video feed; that URL can be dropped directly into an OBS scene as a browser source element. The video plays automatically once the URL is added to OBS.
 
-## <a name="whywould"></a>Why would you need obs.ninja? (use cases)
+## <a name="whywould"></a>Why would you need OBS.Ninja? (use cases)
 
 * To easily allow your mobile device to be used as a wireless remote camera.
 * To pull in other peoples video and audio for podcasting/broadcast (guest appearances)
@@ -33,8 +33,8 @@ Essentially, there are two URLs. An input and an output. The input URL is visite
 * To watch movies with friends, via screen sharing, privately, and with low-enough latency to talk on the phone together while watching it.
 * For whatever other reason you might come up with.
 
-## <a name="benefits"></a>Why use obs.ninja over other solutions?
-In some cases, the functionality of [OBS.ninja](https://obs.ninja) may overlap with existing solutions. However, in its primary function as an ultra-low latency peer-to-peer video bridge to OBS, it has many benefits and advantages over other methods:
+## <a name="benefits"></a>Why use OBS.Ninja over other solutions?
+In some cases, the functionality of [OBS.Ninja](https://OBS.Ninja) may overlap with existing solutions. However, in its primary function as an ultra-low latency peer-to-peer video bridge to OBS, it has many benefits and advantages over other methods:
 
 * 100% free. no downloads; no personal data collection; no sign-in
 * Open-sourced, so you can theme it however you want and ensure no personal data is being captured.
@@ -48,12 +48,12 @@ In some cases, the functionality of [OBS.ninja](https://obs.ninja) may overlap w
 * Adjustable resolutions and bitrates (1920x1080 @ 30mbps -- or whatever you want to try) I've hit 4K @ 15fps in some testing.
 * Browser Source in OBS v25 has its own audio source, so you have better audio routing vs just desktop audio
 * The OBS user can mute different audio streams remotely, via a web dashboard in the group chat mode.
-* There are no overlays and no windows to crop -- OBS.ninja auto-fills the window an if there is a black border, it becomes a transparent layer.
+* There are no overlays and no windows to crop -- OBS.Ninja auto-fills the window an if there is a black border, it becomes a transparent layer.
 * Noise, Echo, Auto-gain auto controls are available, and the OBS user can specify what the settings are for their REMOTE guests.
 * In group chat there is an "auto-mix" mode, for many guests, designed to for OBS.
 * Those in a group-chat can also be split up into individual streams, so the OBS director has control to treat them like different sources in OBS ,switching and mixing as they want.
 * Each guest in an OBS Ninja stream can be 1080p, and not 360p or less
-* The protocol I'm using is open-source, and my own API is very simple, so in theory you can push even from a security camera directly to obs.ninja. I have a raspberry pi streaming to it also.
+* The protocol I'm using is open-source, and my own API is very simple, so in theory you can push even from a security camera directly to OBS.Ninja. I have a raspberry pi streaming to it also.
 
 ## <a name="support"></a>Where can I get support?
 The preferred support mechanism is via [Reddit](https://www.reddit.com/r/obsninja), and development issues get tracked on [Github](https://github.com/steveseguin/obsninja), but there is a [Discord](discord.gg/6RqafB) server as well where community members can assist and learn from each other.
@@ -61,8 +61,8 @@ The preferred support mechanism is via [Reddit](https://www.reddit.com/r/obsninj
 ## <a name="reportbug"></a>Where can I report a bug?
 It is most helpful to report bugs via the official [Github](https://github.com/steveseguin/obsninja).  While we monitor the [Reddit](https://www.reddit.com/r/obsninja) and [Discord](discord.gg/6RqafB) channels, it is easy to miss issues/details which occur in comments and older threads.
 
-## <a name="justobs"></a>Can I use obs.ninja with other broadcast software?
-The technologies used in the creation of [OBS.ninja](https://obs.ninja) are application agnostic.  It doesn’t know how the output URL is being used.  To that end, any software that can use a browser based source should be capable of using the output URL provided by obs.ninja.  However, [OBS.ninja](https://obs.ninja) is only officially tested using OBS ([obsproject.com](http://obsproject.com)), and functionality developed to address the needs of that user base.
+## <a name="justobs"></a>Can I use OBS.Ninja with other broadcast software?
+The technologies used in the creation of [OBS.Ninja](https://OBS.Ninja) are application agnostic.  It doesn’t know how the output URL is being used.  To that end, any software that can use a browser based source should be capable of using the output URL provided by OBS.Ninja.  However, [OBS.Ninja](https://OBS.Ninja) is only officially tested using OBS ([obsproject.com](http://obsproject.com)), and functionality developed to address the needs of that user base.
 
 # <a name="groupchat"></a>Group Chat
 
@@ -73,7 +73,7 @@ Group chat is a work in progress, and features are actively being added/updated.
 
 * Guests have their own link to join the chat room. They will be able to see all of those in the chatroom, including themselves.
 * The "director" will be able to view the chat room, without joining it themselves, and they will have controls provided that will let them modify aspects of how the room shows up in their OBS. For example, they will be able to mute certain people so they can't be heard or seen in OBS.
-* The director will be provided normal direct links to each of those video streams in the chat room, if they wish to manage stream mixing themselves instead of letting obs.ninja auto-mix it.
+* The director will be provided normal direct links to each of those video streams in the chat room, if they wish to manage stream mixing themselves instead of letting OBS.Ninja auto-mix it.
 * Can Group Chat guests talk to one another?
 * Guest devices present in the Group Chat room will see and hear all other present device video/audio streams.
 
@@ -84,7 +84,7 @@ There is no technical limit restricting the number of ‘people’ in a group ch
 
 Currently it is designed to accommodate up to 4 people; it might be able to do more, but the weakest link in the group would likely cause it to fail before then.  If you want a group chat that can handle, (lets say 20 people even), it can be done, but no one has asked for it yet.
 
-Instead, it is generally advised for larger groups that you use regular chatting services, like Google hangouts, and send an [OBS.ninja](https://obs.ninja) invite link to each person individually. This way, you can record the individual streams at a high resolution, manage them in OBS as separate tracks, and if they get disconnected they can just re-use the invite link.
+Instead, it is generally advised for larger groups that you use regular chatting services, like Google hangouts, and send an [OBS.Ninja](https://OBS.Ninja) invite link to each person individually. This way, you can record the individual streams at a high resolution, manage them in OBS as separate tracks, and if they get disconnected they can just re-use the invite link.
 
 _**Note:**_
 * If you used OBS VirtualCam, you can broadcast back into the Google Hangouts the OBS video mixed feed, along with your Local Microphone (selected in OBS Ninja). No one will hear themselves and yet they will be able to see you and the show.
@@ -113,14 +113,14 @@ If the resolution is not supported by both parties, no error will be thrown. Try
 Firewalls may be setup that block traffic of this type. Talk to your network administrator
 Other problems? Check [test.webrtc.org](https://test.webrtc.org/) and see if anything is marked as "RED". You can also try different networks and see if that helps.
 
-In the meantime, [OBS.ninja/old](https://obs.ninja/old) is up, and will remain up until I can resolve all the issues with the new release.  This may solve your issue temporarily.  So if you have this problem , where you see the fullscreen video, but it is just grey and spinning, then it could be a network issue.
+In the meantime, [OBS.Ninja/old](https://OBS.Ninja/old) is up, and will remain up until I can resolve all the issues with the new release.  This may solve your issue temporarily.  So if you have this problem , where you see the fullscreen video, but it is just grey and spinning, then it could be a network issue.
 
 ## <a name="browserload"></a>Browser source doesn’t load when source is a mobile phone or cellular network
 _original issue thread: [Reddit: Report: browser source dont load images from phones](https://www.reddit.com/r/OBSNinja/comments/fyw19c/report_browser_source_dont_load_images_from_phones/)_
 
-This is likely a network firewall issue related to cellular networks. A common solution to this problem is to use a TURN server, which assists in communications of multimedia applications through firewalls.  While a TURN server can sometimes fix this, its implementation is more for advanced users, and it costs money, as well as opens the system up to abuse if made public.  As a result, [OBS.ninja](https://obs.ninja) does not come with one.
+This is likely a network firewall issue related to cellular networks. A common solution to this problem is to use a TURN server, which assists in communications of multimedia applications through firewalls.  While a TURN server can sometimes fix this, its implementation is more for advanced users, and it costs money, as well as opens the system up to abuse if made public.  As a result, [OBS.Ninja](https://OBS.Ninja) does not come with one.
 
-However, you can deploy your own TURN server.  A popular one is called Coturn, and it might solve your problems.  Since [OBS.ninja](https://obs.ninja) is open source, it’s easy to download the code, add your TURN server settings, and just host the code on a private website yourself. Perhaps on the same server as your Coturn server.  I’ve included basic instructions on how to deploy a TURN server in the following link:
+However, you can deploy your own TURN server.  A popular one is called Coturn, and it might solve your problems.  Since [OBS.Ninja](https://OBS.Ninja) is open source, it’s easy to download the code, add your TURN server settings, and just host the code on a private website yourself. Perhaps on the same server as your Coturn server.  I’ve included basic instructions on how to deploy a TURN server in the following link:
 
 **Host your own TURN server**<br/>
 [https://github.com/steveseguin/obsninja/blob/master/turnserver.conf](https://github.com/steveseguin/obsninja/blob/master/turnserver.conf)
@@ -159,8 +159,8 @@ If the stream *freezes* mid-stream (e.g., 15 or 30 minutes) in, that seems to be
 
 With the perma-link option, there is a basic auto-reconnect, so maybe that will be enough.
 
-## <a name="down"></a>Is the OBS.ninja server down?
-The "O" in [OBS.ninja](https://obs.ninja),in the top left (https://imgur.com/Alox9I5), will go red as an indication that the client cannot talk to the OBS.ninja server. It will *NOT* try to reconnect automatically, although that is a coming feature I will add eventually.
+## <a name="down"></a>Is the OBS.Ninja server down?
+The "O" in [OBS.Ninja](https://OBS.Ninja),in the top left (https://imgur.com/Alox9I5), will go red as an indication that the client cannot talk to the OBS.Ninja server. It will *NOT* try to reconnect automatically, although that is a coming feature I will add eventually.
 
 If on mobile and you tab away from the site, the server connection may be lost. 
 
@@ -185,11 +185,11 @@ In either case, you can use Native mobile apps to solve this problem, but I have
 There are existing platform specific solutions solution available which provide this functionality using alternative protocols, (such RTMP), but they come with their own headaches, often with high latency and heavy processing overhead, and are outside the scope of this project.
 
 ## <a name="overconstrained"></a>I get “Overconstrained" Camera Error when using OBS.Ninja
-If you get an Overconstrained error, it typically means the webcam or camera device has settings that are not compatible with obs.ninja code. With every camera being different, and everyone wanting high-quality video, it's a game of whack-a-mole to address each specific instance.  
+If you get an Overconstrained error, it typically means the webcam or camera device has settings that are not compatible with OBS.Ninja code. With every camera being different, and everyone wanting high-quality video, it's a game of whack-a-mole to address each specific instance.  
 
 However, my goal is to be compatible with as many devices as possible.  If you are encountering this error, and would like for it to be addressed, you can help me debug by providing the following information on one the community platforms.
 
-* Does [obs.ninja/old](https://obs.ninja/old) work for your device?
+* Does [OBS.Ninja/old](https://OBS.Ninja/old) work for your device?
 * Does  work?
 * Please go to the following website, run it's test, and share the results with me. https://test.webrtc.org/ 
 * I'm interested in the detailed camera results as shown like: [https://imgur.com/POYazSI](https://imgur.com/POYazSI) You will notice that some resolutions are not supported. (Please select the camera you are having problems with from the menu there before running the test. You can also export the results, vs screen capping, but either works)
@@ -226,7 +226,7 @@ You can also turn the lights on and lower the resolution of OBS Ninja; 640x360 i
 You will soon be able to adjust the bitrate of the streams; to some extent at least. For those gaming, around 20-mbps on a local area network should be quite possible, or around 1080p30 for gaming.
 
 I'd recommend people still use the defaults still for gaming, which is set to 720p.
-The bitrate controls will be accessible initially by means of a URL parameter, along with width/height. Something like https://obs.ninja/beta/?view=yyyyy&bitrate=10000 will let the viewer request different bitrates. Obviously, if you try to force it to go higher than your connection can handle, you'll just see a loss of frame rate or corrupted video.
+The bitrate controls will be accessible initially by means of a URL parameter, along with width/height. Something like https://OBS.Ninja/beta/?view=yyyyy&bitrate=10000 will let the viewer request different bitrates. Obviously, if you try to force it to go higher than your connection can handle, you'll just see a loss of frame rate or corrupted video.
 
 ## <a name="persistent"></a>How do I set up a persistent stream that can be disconnected and reconnected, without generating a new URL?
 
@@ -235,8 +235,8 @@ The bitrate controls will be accessible initially by means of a URL parameter, a
 * If you connect with the "?push=xxxx" URL parameter set, you essentially are telling the system what you want the 'view=' ID to be.
 * As long as it is not already in use, you can publish to that 'view=' ID. If the connection fails and does not reconnect automatically, just refresh the page and it will try to connect again.
 * A 'push=' ID can be up to around 30-characters in length, so it gives you a way to label the stream for easier reference in OBS later.
-* Also there is a hack to create a reusable custom URL. If you open the the Generate Link box and then click on the Invite Link (just above the QR) to open it, you will get a link in the address bar that looks something like this: https://obs.ninja/?push=fH6iAk2, you can then manually change the code to something more memorable for you needs, like https://obs.ninja/?push=daves_obs_camera_1. Then you can use the custom link to add a camera or screenshare.
-* The best part of this is that you can put this custom link in your OBS or OBS Streamlab (the 'view=' version, aka https://obs.ninja/?view=daves_obs_camera_1 and reuse it as many times as you like, providing no one else creates the same link while you are not using it. This is very nice for setting up templates in OBS.
+* Also there is a hack to create a reusable custom URL. If you open the the Generate Link box and then click on the Invite Link (just above the QR) to open it, you will get a link in the address bar that looks something like this: https://OBS.Ninja/?push=fH6iAk2, you can then manually change the code to something more memorable for you needs, like https://OBS.Ninja/?push=daves_obs_camera_1. Then you can use the custom link to add a camera or screenshare.
+* The best part of this is that you can put this custom link in your OBS or OBS Streamlab (the 'view=' version, aka https://OBS.Ninja/?view=daves_obs_camera_1 and reuse it as many times as you like, providing no one else creates the same link while you are not using it. This is very nice for setting up templates in OBS.
 
 ## <a name="blackborder"></a>There are black borders around the video in OBS.<br/>
 _original issue thread: [Reddit: Advice on adding to OBS](https://www.reddit.com/r/OBSNinja/comments/g1xyoi/advice_on_adding_to_obs/)_
@@ -253,7 +253,7 @@ Also, ideally the width/height in OBS Browser source should be the same aspect r
 # <a name="platform"></a>Platform Specific Issues
 
 ## <a name="MacOS"></a>Mac OS
-There are currently several known issues with using [OBS.ninja](https://obs.ninja) on MacOS.  Some of these issues are beyond the scope and control of [OBS.ninja](https://obs.ninja) and require changes to be made to the Mac operating system itself.  As described below, there are specific work arounds for some issues, and recent developments in the MacOS which are helping to resolve these issues.  
+There are currently several known issues with using [OBS.Ninja](https://OBS.Ninja) on MacOS.  Some of these issues are beyond the scope and control of [OBS.Ninja](https://OBS.Ninja) and require changes to be made to the Mac operating system itself.  As described below, there are specific work arounds for some issues, and recent developments in the MacOS which are helping to resolve these issues.  
 
 In the interim, a general workaround which provides the most compatibility is to use OBS v23, rather than the most recent release. https://github.com/obsproject/obs-studio/releases/tag/23.2.1
 
@@ -276,7 +276,7 @@ Another solution is to either run Bootcamp on your Apple device, or use the clou
 ## <a name="ios"></a>iOS 
 iOS users, please upgrade your iOS to at least v13.4.  (There is a bug in 13.3 that can cause the camera to not load sometimes.)
 
-Another issue with iOS is that you need to close ALL OLD browser tabs in iOS Safari that have made use of the camera, including old [OBS.ninja](https://obs.ninja) tabs.  If not, the camera will not load/appear
+Another issue with iOS is that you need to close ALL OLD browser tabs in iOS Safari that have made use of the camera, including old [OBS.Ninja](https://OBS.Ninja) tabs.  If not, the camera will not load/appear
 
 Only Safari works on iOS. Chrome or other browsers are NOT supported on iOS as Apple has disabled proper video support for those applications.
 
