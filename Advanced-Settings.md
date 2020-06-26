@@ -271,7 +271,7 @@ _Scales the video resolution of the inbound video_
 * This can help a viewer reduce frame stuttering, cpu load, and improve frame rates, without having to have the guest rejoin the stream.
 
 **&mirror** <br/>
-_ Inverts the video so it is the mirror reflection_
+_Inverts the video so it is the mirror reflection_
 
 **&flip** <br/>
 _Inverts the video so it is upside down _
@@ -283,7 +283,7 @@ _Video bitrates reduced to 600-kpbs when the video is not visable in OBS.
 * this does not work with iPhone-sourced video streams.
 
 **&director={room name}** <br/>
-_ Enters a room as the director, instead of a guest_
+_Enters a room as the director, instead of a guest_
 * First director to join a room claims the room
 
 
