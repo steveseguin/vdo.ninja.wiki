@@ -15,7 +15,7 @@ OBS.Ninja is a tool that can be seen as a mediator, negotiating a connection bet
 _These options are what you'd add to the URL if pushing a stream, such as to the end of an iPhone invite URL._
 
 **&view={value1,value2,value3}** <br/>
-_aliases: v_
+_aliases: streamid, v_
 
 * optional if you are publishing a stream
 * if the 'view=' parameter is not added, the default behaviour will occur
@@ -24,7 +24,7 @@ _aliases: v_
 * This is useful is you wish to publish a video into a group chat room, but do not wish to load the videos from any of the participants. This is a way to reduce CPU and bandwidth load for everyone in the room.
 
 **&push={value}** <br/>
-"permid=" is a deprecated alias of "push=" and may be phased out in future releases.
+_aliases: permaid_
 
 * If set, the stream ID that you are publishing with will be the defined value.
 * If the stream ID is already in active use, things will not work.
@@ -35,9 +35,11 @@ _aliases: v_
 _prevents guest room member from seeing or hearing other member's audio or video feeds. Useful for audio-only group chats when network or CPU performance is proving to be limited
 
 **&noaudio** <br/>
+_aliases: na_
 _delivers a video only stream_
 
 **&novideo** <br>
+_aliases: nv_
 _delivers an audio only stream_
 
 **&secure=true** <br/>
@@ -58,6 +60,7 @@ example usage: _https://obs.ninja/alpha/?push=xxxxxxx&secure=true_
   * Increased security and privacy, with just some minor added inconveniences.
 
 **&height={value}** <br/>
+_aliases: h_
 _Sets the maximum height of the video allowed_
 
 * This assumes if in landscape aspect ratio
@@ -67,6 +70,7 @@ _Sets the maximum height of the video allowed_
 * Limiting the height can reduce the CPU load
 
 **&width={value}** <br/>
+_aliases: w_
 _Sets the maximum width of the video allowed_
 
 _This assumes if in landscape aspect ratio_
@@ -76,6 +80,7 @@ _Limiting the width can force the camera to use higher frame rates_
 _Limiting the width can reduce the CPU load_
 
 **&framerate={frame rate}** <br/>
+_aliases: fps, fr_
 _Sets the maximum frame rate of the video_
 
 * Actual frame rate could be less
@@ -85,6 +90,7 @@ _Sets the maximum frame rate of the video_
 * Limiting the frame rate can reduce bandwidth
 
 **&stereo={0,1,2,3}** <br/>
+_aliases: s_
 _Sets the audio mode to stereo_
 
 * **0** disables stereo,
@@ -120,9 +126,9 @@ _Sets the codec to encode the video_
 * Changing codecs can help debug performance or video issues.
 
 **&bitrate={bitrate in kbps}** <br/>
+_aliases: videobitrate, vb_
 _Sets the "maximum allowed" bitrate in kbps_
 
-* &videobitrate= is an alias and can be used interchangeably.
 * value is an integer reflecting kilobits per second
 * Default is around 2400 (or around 100 if in a chat room)
 * maximum is around 40000
@@ -130,11 +136,13 @@ _Sets the "maximum allowed" bitrate in kbps_
 * Lower bitrates can reduce CPU load and bandwidth issues
 
 **&audiobitrate={bitrate in kbps}** <br/>
+_aliases: ab_
 _Manually sets the audio bitrate in kbps_
 
 * default is 256kbs.
 
 **&quality={0,1,2}** <br/>
+_aliases: q_
 _a single easy value that is less strict than resolution and bitrates_
 
 * **0** is about 1080p.
@@ -160,6 +168,7 @@ _Scales the video resolution of the inbound video_
 _Flips the video so it is the mirror reflection_
 
 **&obsoff** <br/>
+_aliases: oo_
 _Disables tally lights for everyone
 
 * "tally lights" are added to the Solo-link video sender pages. This is based on whether OBS tells OBS.Ninja if a scene is active or not. Red = visible. Doesn't work until the first scene change, but useful for knowing when you are moved on or off air.  This parameter will turn them off.
@@ -189,6 +198,7 @@ _passes details on related to the TURN server (if in use)_
 * Using a TURN server can hide your IP address
 
 **&roomid={value}** <br/>
+_aliases: room, r_
 _Sets a room id_
 
 * Useful for the auto-mixing videos in OBS
@@ -200,6 +210,7 @@ _Sets a scene, used by 'director'_
 * This is generally used for group auto-mixing or solo views the director creates.
 
 **&stereo={0,1,2,3}** <br/>
+_aliases: s_
 _Sets the audio mode to stereo_
 
 * **0** disables stereo,
@@ -216,15 +227,10 @@ _Sets a label_
 * It might have a use in labelling people who join a video group chat
 
 **&remote={ourpasscode}** <br/>
+_aliases: rem_
 _allows remote operation of the zoom feature on Android devices_
 
 * Android devices only
 * Must be enabled by both the sender and viewer with identical passcodes in order to work.  This is security precaution
 * Use the mouse wheel over the video you wish to zoom in or out of
 * Remote focus MAY also work as well by holding CTRL (or Command) while using the mouse wheel
-
-## Future options that I intend to add
-
-**&sync** <br/>
-_adjust audio/video de-sync_
-
