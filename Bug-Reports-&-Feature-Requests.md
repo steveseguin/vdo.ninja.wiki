@@ -7,5 +7,3 @@ You can also submit bug reports or feature requests also to the follow:
 **developer/maintainer**: [steve@seguin.email](mailto:steve@seguin.email)<br/>
 **Discord**: [discord.gg/EksyhGA](https://discord.gg/EksyhGA)<br/>
 **Reddit**: [reddit.com/r/obsninja](reddit.com/r/obsninja)
-
-If you would like to contribute in other ways, you can do so via [Github Sponsors](https://github.com/sponsors/steveseguin)<br/>
