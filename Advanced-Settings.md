@@ -18,7 +18,7 @@ OBS.Ninja is a tool that can be seen as a mediator, negotiating a connection bet
 _These options apply for both viewers or publishers of a stream_
 
 **&roomid={value}** <br/>
-_aliases: room, r_
+_aliases: room, r_<br />
 _Sets a room id_
 
 * Useful for the auto-mixing videos in OBS
@@ -34,7 +34,7 @@ _Sets a password to view a stream or to join a room._
 * Passwords are CASE-SENSITIVE; mobile users should watch-out for auto-capitalization when entering them.
 
 **&stereo={0,1,2,3}** <br/>
-_aliases: s_
+_aliases: s_<br />
 _Sets the audio mode to stereo and changes default audio settings_
 
 * **0** disables stereo,
@@ -54,14 +54,14 @@ _Sets the audio mode to stereo and changes default audio settings_
 * If the parameter is not used, the default is assumed to be "0"
 
 **&obsoff** <br/>
-_aliases: oo_
+_aliases: oo_<br />
 _Disable the tally light effects; can be applied to both viewer or pubilsher.
 
 * "tally lights" are represented as a glowing red border around videos. When the light is on, the video is considered "VISIBLE" within OBS Studio. This is based on whether OBS STudio tells OBS.Ninja if a video is active or not.
 * Videos on first-load in OBS, even if visible in OBS, don't glow red; it requires an initial visibility change to trigger it. This will be fixed in future versions.
 
 **&remote={someSharedPasscode}** <br/>
-_aliases: rem_
+_aliases: rem_<br />
 _allows remote operation of the zoom feature on Android devices_
 
 * Android devices only
@@ -126,7 +126,7 @@ example usage: _https://obs.ninja/?push=xxxxxxx&secure
   * Increased security and privacy, with just some minor added inconveniences.
 
 **&height={value}** <br/>
-_aliases: h_
+_aliases: h_<br />
 _Sets the maximum height of the video allowed in pixels_
 
 * Actual height may be less based on bandwidth allowances
@@ -135,7 +135,7 @@ _Sets the maximum height of the video allowed in pixels_
 * Limiting the height can reduce the CPU load
 
 **&width={value}** <br/>
-_aliases: w_
+_aliases: w_<br />
 _Sets the maximum width of the video allowed in pixels_
 
 * Actual width may be less based on bandwidth allowances
@@ -144,7 +144,7 @@ _Sets the maximum width of the video allowed in pixels_
 * Limiting the width can reduce CPU load
 
 **&framerate={frame rate}** <br/>
-_aliases: fps, fr_
+_aliases: fps, fr_<br />
 _Sets the maximum frame rate of the video in frames per second_
 
 * Actual frame rate could be less
@@ -153,7 +153,7 @@ _Sets the maximum frame rate of the video in frames per second_
 * Limiting the frame rate can reduce bandwidth
 
 **&quality={0 or 1 or 2}** <br/>
-_aliases: q_
+_aliases: q_<br />
 _A single easy value that is less strict than resolution and bitrates
 
 * It presets the "quality" setting for a guest.
@@ -164,16 +164,16 @@ _A single easy value that is less strict than resolution and bitrates
   * **2** is about 360p30, but may vary depending on hardware
 
 **&aec={1 or 0}** <br/>
-_aliases: ec_
+_aliases: ec_<br />
 _Sets whether echo-cancellation is ON or OFF_
 * Must be disabled to use with Stereo audio
 
 **&autogain={1 or 0}** <br/>
-_aliases: ag_
+_aliases: ag_<br />
 _Sets whether audio auto-normalization is ON or OFF_
 
 **&denoise={1 or 0}** <br/>
-_aliases: dn_
+_aliases: dn_<br />
 _Sets whether the audio noise reduction filter is ON or OFF_
 
 **&forceios** <br/>
@@ -182,19 +182,19 @@ _Forces iOS devices to publish video to this room guest_
 * iOS devices can only publish THREE (3) video streams at any one time, before things explode.
 
 **&webcam** <br/>
-_aliases: wc_
+_aliases: wc_<br />
 _Disables Screen-sharing as an option_
 
 **&screenshare** <br/>
-_aliases: ww_
+_aliases: ww_<br />
 _Disables Webcam-sharing as an option_
 
 **&maxvideobitrate={bitrate in kbps}** <br/>
-_aliases: maxbitrate, mvb_
+_aliases: maxbitrate, mvb_<br />
 _Limits any viewer of this publisher's stream to pull the video stream at no more than the specified bitrate value_
 
 **&maxviewers={value}** <br/>
-_aliases: mv_
+_aliases: mv_<br />
 _Limits the number of viewers allowed_
 
 * Useful for iOS devices that might explode if more than 3 video viewers connect
@@ -223,7 +223,7 @@ _Sets the codec to encode the video_
 * vp9 seems to reduce any "rainbow puke" video problems in OBS Studio
 
 **&bitrate={bitrate in kbps}** <br/>
-_aliases: videobitrate, vb_
+_aliases: videobitrate, vb_<br />
 _Sets the "desired target" bitrate in kbps_
 
 * Value is an integer reflecting kilobits per second
@@ -233,7 +233,7 @@ _Sets the "desired target" bitrate in kbps_
 
 
 **&audiobitrate={bitrate in kbps}** <br/>
-_aliases: ab_
+_aliases: ab_<br />
 _Manually sets the audio bitrate in kbps_
 
 * The default is around 60-kbps.
@@ -241,11 +241,11 @@ _Manually sets the audio bitrate in kbps_
 * Codec is OPUS and sample rate is 48khz
 
 **&noaudio** <br/>
-_aliases: na_
+_aliases: na_<br />
 _delivers video only streams_
 
 **&novideo** <br>
-_aliases: nv_
+_aliases: nv_<br />
 _delivers audio only streams_
 * Useful for reducing the CPU and network load on other connect peers if voice-chat is sufficient.
 
