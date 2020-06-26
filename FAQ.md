@@ -23,6 +23,7 @@ Essentially, there are two URLs. An input and an output. The input URL is visite
 
 ## <a name="whywould"></a>Why would you need OBS.Ninja? (use cases)
 
+
 * To easily allow your mobile device to be used as a wireless remote camera.
 * To pull in other peoples video and audio for podcasting/broadcast (guest appearances)
 * To stream your gameplay footage from a gaming computer to your OBS broadcast computer (frees up a lot of resources).
@@ -51,6 +52,7 @@ In some cases, the functionality of [OBS.Ninja](https://OBS.Ninja) may overlap w
 * In group chat there is an "auto-mix" mode, for many guests, designed to for OBS.
 * Those in a group-chat can also be split up into individual streams, so the OBS director has control to treat them like different sources in OBS ,switching and mixing as they want.
 * Each guest in an OBS Ninja stream can be 1080p, and not 360p or less
+* With little dependence on video servers, at peak usage hours video quality does not suffer.
 * The protocol I'm using is open-source, and my own API is very simple, so in theory you can push even from a security camera directly to OBS.Ninja. I have a raspberry pi streaming to it also.
 
 ## <a name="support"></a>Where can I get support?
