@@ -115,11 +115,11 @@ _Sets the audio mode to stereo_
 _Sets the language specific interface_
 
 * Languages currently available are <br/>
-** English (default) = en <br/>
-** Russian = ru <br/>
-** French = fr <br/>
-** Portuguese - pt <br/>
-** Italian - it <br/> 
+  * English (default) = en <br/>
+  * Russian = ru <br/>
+  * French = fr <br/>
+  * Portuguese - pt <br/>
+  * Italian - it <br/> 
 
 You can contribute or update translations [here](https://github.com/steveseguin/obsninja/tree/master/translations).
 
