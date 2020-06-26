@@ -119,6 +119,7 @@ _Sets the language specific interface_
   * French = fr <br/>
   * Portuguese - pt <br/>
   * Italian - it <br/> 
+  * Less Verbose - blank <br/> 
 
 You can contribute or update translations [here](https://github.com/steveseguin/obsninja/tree/master/translations).
 
