@@ -14,33 +14,38 @@ OBS.Ninja is a tool that can be seen as a mediator, negotiating a connection bet
 ## Source-side options
 _These options are what you'd add to the URL if **pushing** a stream, such as to the end of an iPhone invite URL._
 
+**&push={value}** <br/>
+_aliases: permaid_
+
+* If set, the stream ID that you are publishing with will be the defined value.
+* If the stream ID is already in active use, an error will be shown and the stream will not publish.
+* If the parameter is not provided, a randomly generated stream ID will be used instead.
+* This is a useful parameter if you wish to reuse an invite link or if you refresh the page often.
+* The value needs to be 1 to 30-characters long: alphanumeric; case sensitive.
+
 **&view={value1,value2,value3}** <br/>
 _aliases: streamid, v_
 
 * optional if you are publishing a stream
 * if the 'view=' parameter is not added, the default behaviour will occur
 * if the 'view=' parameter is provided, it will try to play any stream listed
-* If the 'view=' parameter is provided, but no values are provided, no streams will play.
-* This is useful is you wish to publish a video into a group chat room, but do not wish to load the videos from any of the participants. This is a way to reduce CPU and bandwidth load for everyone in the room.
-
-**&push={value}** <br/>
-_aliases: permaid_
-
-* If set, the stream ID that you are publishing with will be the defined value.
-* If the stream ID is already in active use, things will not work.
-* If the parameter is not provided, a randomly generated stream ID will be used instead.
-* This is a useful parameter if you wish to reuse an invite link or if you refresh the page often.
-
-**&noaudio&novideo** <br/>
-_prevents guest room member from seeing or hearing other member's audio or video feeds. Useful for audio-only group chats when network or CPU performance is proving to be limited
+* If the 'view=' parameter is provided, but no values are provided, no streams will play; only publishing will be allowed.
+* This is useful is you wish to publish a video into a group chat room, but only view video from specific known participants.
+* This is also useful if you wish to create ad-hoc group chat sessions without using a group room.
+* Videos will auto-load when they are available if not already.
 
 **&noaudio** <br/>
 _aliases: na_
-_delivers a video only stream_
+_delivers video only streams_
 
 **&novideo** <br>
 _aliases: nv_
-_delivers an audio only stream_
+_delivers audio only streams_
+* Useful for reducing the CPU and network load on other connect peers if voice-chat is sufficient.
+
+**&noaudio&novideo** <br/>
+_prevents guest room member from seeing or hearing other member's audio or video feeds._
+* Useful for directors who may wish to only issue commands or text chat, but not need to see video or audio.
 
 **&secure=true** <br/>
 Adds additional security by disconnecting communication with the handshake server and providing verbose feedback.
@@ -113,6 +118,10 @@ _Sets the language specific interface_
 ** English (default) = en <br/>
 ** Russian = ru <br/>
 ** French = fr <br/>
+** Portuguese - pt <br/>
+** Italian - it <br/> 
+
+You can contribute or update translations [here](https://github.com/steveseguin/obsninja/tree/master/translations).
 
 ## Viewer's (OBS Link) options
 _These options are what you'd add to the URL if pulling or viewing a stream, such as on the end of the links you are adding to an OBS Browser Source._
