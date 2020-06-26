@@ -21,8 +21,6 @@ When using the built-in browser plugin of ([OBS Studio](http://obsproject.com)),
 
 Essentially, there are two URLs. An input and an output. The input URL is visited on the remote device, which obtains the user's permission to use the device's camera and microphone. The resulting output of [OBS.ninja](https://obs.ninja) is another URL, which carries access to the video feed; that URL can be dropped directly into an OBS scene as a browser source element. The video plays automatically once the URL is added to OBS.
 
-Links are reusable and customizable to allow for different video quality, etc. Screen-share and group-chat are also available options.
-
 ## <a name="whywould"></a>Why would you need obs.ninja? (use cases)
 
 * To easily allow your mobile device to be used as a wireless remote camera.
