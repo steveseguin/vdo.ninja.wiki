@@ -1,4 +1,6 @@
-While OBS.Ninja is a passion project and is free to use, there are some costs involved in providing it. Sponsoring the maintainer/developer of OBS.Ninja helps directly with subsidizing those costs and is one way to help contribute to the project. To do so, please visit Steve Seguin's [GitHub Sponsors](https://github.com/sponsors/steveseguin) page. If you do sponsor Steve, be sure to let him know on Discord so he can thank you personally; you will be provided access to a Sponsors-only Discord channel if so.
+While OBS.Ninja is a passion project and is free to use, there are some costs involved in providing it. Sponsoring the maintainer/developer of OBS.Ninja helps directly with subsidizing those costs.
+
+To do so, please visit Steve Seguin's [GitHub Sponsors](https://github.com/sponsors/steveseguin) page. If you do sponsor Steve, be sure to let him know on Discord so he can thank you personally; you will be provided access to a Sponsors-only Discord channel if so.
 
 If you wish to contribute financially in other ways, please contact Steve directly: [steve@seguin.email](mailto:steve@seguin.email)
 
