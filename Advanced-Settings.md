@@ -1,4 +1,4 @@
-(#general-options)
+[#general-options](#general-options)
 ## <a name="urlparameters"></a> Passing parameters via the URL to achieve your desired stream settings
 
 Customizing the stream to be used by OBS can be directly achieved by passing parameters appended onto the URL provided by OBS.Ninja. 
