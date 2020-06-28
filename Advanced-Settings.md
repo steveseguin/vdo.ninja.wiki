@@ -210,7 +210,7 @@ _Limits the number of viewers allowed_
 _These options are what you'd add to the URL if pulling or viewing a stream, such as on the end of the links you are adding to an OBS Browser Source._
 
 **&view={value1,value2,value3,...,valueN}** <br/>
-_aliases: streamid, v_
+_aliases: streamid, v, pull_
 
 * optional if you are publishing a stream
 * if the 'view=' parameter is not added, the default behaviour will occur
