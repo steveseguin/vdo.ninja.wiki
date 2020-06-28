@@ -97,6 +97,12 @@ _Filters out ICE candidates that do not include the string "tcp"_
 **&nocursor** <br/>
 _Hides the mouse cursor on a CSS level; useful for screen capturing purposes_
 
+**&streamlabs** <br/>
+_Does not block OBS.Ninja from attempting to run with Streamlabs OBS for macOS_
+
+**&sticky** <br/>
+_Allows a user to save and then later restore their streaming session settings via the use of web Cookies_
+
 ## Source-side options
 _These options are what you'd add to the URL if **pushing** a stream, such as to the end of an iPhone invite URL._
 
@@ -184,12 +190,6 @@ _Forces iOS devices to publish video to this room guest_
 **&webcam** <br/>
 _aliases: wc_<br />
 _Disables Screen-sharing as an option_
-
-**&streamlabs** <br/>
-_Does not block OBS.Ninja from attempting to run with Streamlabs OBS for macOS_
-
-**&sticky** <br/>
-_Allows a user to save and then later restore their streaming session settings via the use of web Cookies_
 
 **&screenshare** <br/>
 _aliases: ww_<br />
