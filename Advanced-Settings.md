@@ -185,6 +185,12 @@ _Forces iOS devices to publish video to this room guest_
 _aliases: wc_<br />
 _Disables Screen-sharing as an option_
 
+**&streamlabs** <br/>
+_Does not block OBS.Ninja from attempting to run with Streamlabs OBS for macOS_
+
+**&sticky** <br/>
+_Allows a user to save and then later restore their streaming session settings via the use of web Cookies_
+
 **&screenshare** <br/>
 _aliases: ww_<br />
 _Disables Webcam-sharing as an option_
