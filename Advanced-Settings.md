@@ -97,6 +97,10 @@ _Filters out ICE candidates that do not include the string "tcp"_
 **&nocursor** <br/>
 _Hides the mouse cursor on a CSS level; useful for screen capturing purposes_
 
+**&cleanoutput ** <br/>
+_aliases: clean_
+_Hides many of the UI elements and pop-ups that may cause unwanted visual elements not desired in a high-stakes live stream_
+
 **&streamlabs** <br/>
 _Does not block OBS.Ninja from attempting to run with Streamlabs OBS for macOS_
 
