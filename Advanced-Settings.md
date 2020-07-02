@@ -97,7 +97,7 @@ _Filters out ICE candidates that do not include the string "tcp"_
 **&nocursor** <br/>
 _Hides the mouse cursor on a CSS level; useful for screen capturing purposes_
 
-**&cleanoutput ** <br/>
+**&cleanoutput** <br/>
 _aliases: clean_
 _Hides many of the UI elements and pop-ups that may cause unwanted visual elements not desired in a high-stakes live stream_
 
