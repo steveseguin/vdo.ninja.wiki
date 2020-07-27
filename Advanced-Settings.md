@@ -329,7 +329,11 @@ _Outputs the audio to the specified audio output device, rather than the default
 _Specifies the number of output audio channels you wish to mix up or down to_
 * designed to be used with &channeloffset
 
+Please see here for detailed testing results with different audio devices: https://docs.google.com/spreadsheets/d/1R-y7xZ2BCn-GzTlwqq63H8lorXecO02DU9Hu4twuhuA/
+
 **&channeloffset={value}** <br/>
 _Shifts audio channels 0 and 1 up channels, based on the offset value_
 * Total channels is assumed to be 8 if this is used and not otherwise specified
 * Does not work with all audio output devices and may require experimentation
+
+Please see here for detailed testing results with different audio devices: https://docs.google.com/spreadsheets/d/1R-y7xZ2BCn-GzTlwqq63H8lorXecO02DU9Hu4twuhuA/
