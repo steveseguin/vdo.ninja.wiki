@@ -5,6 +5,7 @@
 **web service URL**: [https://OBS.Ninja](https://OBS.Ninja)<br/>
 **project development URL**: [https://github.com/steveseguin/obsninja](https://github.com/steveseguin/obsninja)<br/>
 **developer/maintainer**: [steve@seguin.email](mailto:steve@seguin.email)<br/>
+**donations**: [via GitHub Sponsors](https://github.com/steveseguin/obsninja/wiki/Sponsor-%E2%9D%A4)
 
 ###  Community Support
 
