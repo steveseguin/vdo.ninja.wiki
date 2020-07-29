@@ -1,5 +1,5 @@
 
-### [FAQ](https://github.com/steveseguin/obsninja/wiki/FAQ)<br/>
+### [General FAQ](https://github.com/steveseguin/obsninja/wiki/FAQ)<br/>
 * [Project Information and Support Links](https://github.com/steveseguin/obsninja/wiki/FAQ#info)<br/>
 * [What is OBS.ninja?](https://github.com/steveseguin/obsninja/wiki/FAQ#whatis)
 * [How does it work?](https://github.com/steveseguin/obsninja/wiki/FAQ#howdoes)
