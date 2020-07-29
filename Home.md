@@ -10,7 +10,7 @@
 * [Can I use obs.ninja with other broadcast software?](https://github.com/steveseguin/obsninja/wiki/FAQ#justobs)
 ### [Advanced URL Parameters](https://github.com/steveseguin/obsninja/wiki/Advanced-Settings)
 * [How to Use](https://github.com/steveseguin/obsninja/wiki/Advanced-Settings#-passing-parameters-via-the-url-to-achieve-your-desired-stream-settings)
-* [General](https://github.com/steveseguin/obsninja/wiki/Advanced-Settings#general-options)
+* [General Options](https://github.com/steveseguin/obsninja/wiki/Advanced-Settings#general-options)
 * [Push-side Options](https://github.com/steveseguin/obsninja/wiki/Advanced-Settings#source-side-options)
 * [View-side Options](https://github.com/steveseguin/obsninja/wiki/Advanced-Settings#viewers-obs-link-options)
 ### [Group Chat](https://github.com/steveseguin/obsninja/wiki/FAQ#groupchat)<br/>
