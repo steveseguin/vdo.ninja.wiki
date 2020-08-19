@@ -16,6 +16,7 @@
 ### [Group Chat](https://github.com/steveseguin/obsninja/wiki/FAQ#groupchat)<br/>
 * [How does Group Chat work?](https://github.com/steveseguin/obsninja/wiki/FAQ#howgroup)
 * [How many people does the Group Chat support?](https://github.com/steveseguin/obsninja/wiki/FAQ#howmanygroup)
+* Known limitation: iOS devices will output audio only to others in group chat.
 ### [Common Errors and Known Issues](https://github.com/steveseguin/obsninja/wiki/FAQ#common)<br/>
 * [Grey spinning window](https://github.com/steveseguin/obsninja/wiki/FAQ#greyspin)
 * [Browser source doesn't load when source is a mobile phon or on a cellular network](https://github.com/steveseguin/obsninja/wiki/FAQ#browserload)
