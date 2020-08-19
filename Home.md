@@ -38,3 +38,5 @@
 * [How to turn your mobile phone camera into a webcam with OBS.ninja (Quick Guide)](https://github.com/steveseguin/obsninja/wiki/Guides-and-How-to's#howto_webcam")
 * [Passing parameters via the URL to achieve your desired stream settings](https://github.com/steveseguin/obsninja/wiki/Guides-and-How-to's#urlparameters)
 * [Add custom backgrounds and live video effects](https://snapcamera.snapchat.com/)
+
+### [How can I donate to OBS.Ninja](https://github.com/steveseguin/obsninja/wiki/Sponsor-%E2%9D%A4)
