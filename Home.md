@@ -8,6 +8,7 @@
 * [Where can I get support](https://github.com/steveseguin/obsninja/wiki/FAQ#support)?
 * [Where can I report a bug?](https://github.com/steveseguin/obsninja/wiki/FAQ#where-can-i-report-a-bug)
 * [Can I use obs.ninja with other broadcast software?](https://github.com/steveseguin/obsninja/wiki/FAQ#justobs)
+* [How can I donate to OBS.Ninja ❤](https://github.com/steveseguin/obsninja/wiki/Sponsor-%E2%9D%A4)
 ### [Advanced URL Parameters](https://github.com/steveseguin/obsninja/wiki/Advanced-Settings)
 * [How to Use](https://github.com/steveseguin/obsninja/wiki/Advanced-Settings#-passing-parameters-via-the-url-to-achieve-your-desired-stream-settings)
 * [General Options](https://github.com/steveseguin/obsninja/wiki/Advanced-Settings#general-options)
@@ -32,7 +33,6 @@
 * [How do I control bitrate/quality?](https://github.com/steveseguin/obsninja/wiki/FAQ#bnr)
 * [How do I set up a persistent stream that can be disconnected and reconnected, without generating a new URL?](https://github.com/steveseguin/obsninja/wiki/FAQ#persistent)
 * [There are black borders around the video in OBS.](https://github.com/steveseguin/obsninja/wiki/FAQ#blackborder)
-### [How can I donate to OBS.Ninja ❤](https://github.com/steveseguin/obsninja/wiki/Sponsor-%E2%9D%A4)
 ### [Platform Specific Issues](https://github.com/steveseguin/obsninja/wiki/FAQ#platform)<br/>
 ##### * [MacOS](https://github.com/steveseguin/obsninja/wiki/FAQ#MacOS)
 * * [How to capture audio on Mac?](https://github.com/steveseguin/obsninja/wiki/FAQ#macaudio)
