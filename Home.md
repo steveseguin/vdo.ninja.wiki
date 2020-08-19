@@ -33,6 +33,7 @@
 * [How do I control bitrate/quality?](https://github.com/steveseguin/obsninja/wiki/FAQ#bnr)
 * [How do I set up a persistent stream that can be disconnected and reconnected, without generating a new URL?](https://github.com/steveseguin/obsninja/wiki/FAQ#persistent)
 * [There are black borders around the video in OBS.](https://github.com/steveseguin/obsninja/wiki/FAQ#blackborder)
+### [When-things-don't-work---Fail-safes-and-backups](https://github.com/steveseguin/obsninja/wiki/When-things-don't-work---Fail-safes-and-backups)
 ### [Platform Specific Issues](https://github.com/steveseguin/obsninja/wiki/FAQ#platform)<br/>
 ##### * [MacOS](https://github.com/steveseguin/obsninja/wiki/FAQ#MacOS)
 * * [How to capture audio on Mac?](https://github.com/steveseguin/obsninja/wiki/FAQ#macaudio)
