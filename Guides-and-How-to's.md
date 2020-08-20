@@ -11,7 +11,7 @@
 * [Steve's personal top 3 mic recommendations for podcasting](https://docs.google.com/document/d/e/2PACX-1vSNcKW88bFYg2kNl-3ufrvidhp9z139jH7nR7FC9rsaBRwCStvTJtE9rMa8RrzgTBw8WkAqbaN7o4fb/pub)
 * [Slightly out of date guide to Troubleshooting Audio](https://docs.google.com/document/d/e/2PACX-1vSoNdCLYCuJylojEdEAkcMO9r5_c-RUBMl7eMl_dUtvc0-xet4KKD9AB7CcZbd7ISMIhIB3MxqOm9LT/pub)
 * [How to let the Director of a room talk to the group](https://github.com/steveseguin/obsninja/wiki/Giving-the-Director-of-a-group-room-a-way-to-speak)
-
+* [How to share a Screen AND a webcam at the SAME time](https://github.com/steveseguin/obsninja/wiki/How-to-share-a-Screen-AND-a-webcam-at-the-SAME-time)
 
 ***
 
