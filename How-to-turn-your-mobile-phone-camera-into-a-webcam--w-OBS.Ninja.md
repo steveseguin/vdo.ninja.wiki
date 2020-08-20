@@ -25,7 +25,5 @@ OBS VirtualCam is fully compatible with OBS.Ninja and is useful for connecting M
 
 _**Notes:**_
 
-It's not compatible with MacOS, but there are alternatives for mac users out there. I just haven't been able to figure them out yet. (I'm not a mac user really).
-
 Sometimes you may need to stop/restart the VirtualCam if it starts crashing your computer.
 If you see nothing but "GREY", then you need to start it before using it. See "How to use". If you see just black, its probably because you haven't put anything into OBS yet.
