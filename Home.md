@@ -47,6 +47,7 @@
 * [Add custom backgrounds and live video effects](https://snapcamera.snapchat.com/)
 * [How to capture Game or other App audio](https://docs.google.com/document/d/e/2PACX-1vQWAXQ-xHqU6vSdmavXPmnexZKArlA2RBGWrkfShhZeMyXGSZpxPjbRp9kIXk4nLElPE8uWeyxSQy_g/pub)
 * [How to make StageTen.tv act like OBS.Ninja](https://docs.google.com/document/d/e/2PACX-1vS3ol8Tpnu4NrqRrGjzzmcOXxocsQ7pWj3Jrb1x_essbmcC5mxRp1QFCY1LUCoVglIgF0tb2UykbFTO/pub)
+* [How to Output from OBS into Stage Ten](https://docs.google.com/document/d/e/2PACX-1vSALGzwYiMqRe1aQ61PClxQSDQFDwW2P_bP2ZWVPwn_1NvJuIDu6Xs08BKSEy9fQB1xUQGNBSh2ezKp/pub)
 * [How to send the audio/video output of one OBS to another OBS](https://docs.google.com/document/d/e/2PACX-1vSkVuByTr3mre52L69WEAyH_a76WCmZolyzEAHvA6-yz_U5ToxwEp5r1A0jxdhmz93ptUOrNQqcTs0Z/pub)
 * [How to use OBS.Ninja to output to Google Hangouts, Zoom, and more](https://docs.google.com/document/d/e/2PACX-1vSDPs--Oxjc7Omu2gPTrMzmZDrduaYs18kMtvB_HAXRaEBPtlGjVgMXMzvOoLMCtldfFtJzHAZVYHXS/pub)
 * [Improving your video quality with some better lighting tricks](https://docs.google.com/document/d/e/2PACX-1vTs0So9I7Gx33IKLgxBlMPBTpvhc5JzLi3iFLxSeHEcGRJeSePkzyrStojFN3lEmlVmuPY9MID5DFbJ/pub)
