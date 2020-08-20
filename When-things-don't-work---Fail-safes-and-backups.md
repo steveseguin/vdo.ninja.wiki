@@ -14,4 +14,6 @@ OBS.Ninja acknowledges these risks and attempts to mitigate them when possible. 
 
 * On the main website, known issues will be listed, often with links to solutions.
 
-* As a side note, most issues are the fault of guests being connected over WiFi, instead of being connected via wired Ethernet. WiFi has horrible packet loss issues, and Packet Loss can kill the quality of live streams.  Considering switching to Ethernet if possible, and if using OBS, perhaps consider VP9 as a codec. 
+As a side note, most issues are the fault of guests being connected over WiFi, instead of being connected via wired Ethernet. WiFi has horrible packet loss issues, and Packet Loss can kill the quality of live streams. Considering switching to Ethernet if possible, and if using OBS, perhaps consider VP9 as a codec.
+
+Always prep and practice ahead of live-streams, and make sure to game plans and backup solutions for every possible outcome. It will reduce stress and ensure a calm and collected response to issues that inevitably happen.
