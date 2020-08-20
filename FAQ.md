@@ -317,3 +317,7 @@ OBS uses Chromium (CEF v75 currently), so there should be fewest issues if you s
 Firefox does not support desktop audio sharing when using screensharing. Chrome does support desktop and tab audio sharing.
 
 Firefox may lack support for some features like remote zoom and detailed debug stats.
+
+Firefox supports up to around 2.5-mbps for 720p video and up to around 6-mbps for 1080p.  It offers little control over video bitrates.
+
+Firefox is not treat Stereo audio in the same way that Chrome does. Results using Stereo and Firefox may vary.
