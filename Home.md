@@ -55,4 +55,4 @@
 * [Slightly out of date guide to Troubleshooting Audio](https://docs.google.com/document/d/e/2PACX-1vSoNdCLYCuJylojEdEAkcMO9r5_c-RUBMl7eMl_dUtvc0-xet4KKD9AB7CcZbd7ISMIhIB3MxqOm9LT/pub)
 * [Giving the Director of a group room a way to speak](https://docs.google.com/document/d/e/2PACX-1vQsR24UNvfMRDgJkAN1B4QenIEAO8A2rkJlE0f2m-eXSPfOmNfNKQyY1KpFls84wWj93Yng_0hNQK2O/pub)
 * [How to share a Screen AND a webcam at the SAME time](https://docs.google.com/document/d/e/2PACX-1vTBBGShOJFdzcvRmcu0fxgzJYytfsjyQ5kTopJaNGH2r7wJp3qAtAFexdTYAEzWnqiRsaGUIVO4i0py/pub)
-* [How to Improve Streaming performance and reliability](https://support.speedify.com/article/725-how-to-improve-streaming-via-obs-with-speedify)
+* [How to Improve Streaming performance and reliability with a Speedify](https://support.speedify.com/article/725-how-to-improve-streaming-via-obs-with-speedify)
