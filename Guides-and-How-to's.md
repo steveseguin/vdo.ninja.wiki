@@ -16,6 +16,8 @@
 
 ## <a name="howto_webcam"></a>How to turn your mobile phone camera into a webcam with OBS.ninja (Quick Guide)
 
+https://www.youtube.com/watch?v=6R_sQKxFAhg&t=1s (old video demo)
+
 _These instructions are for Windows PC users.  Linux users can utilize the [v4l2loopback plugin](https://github.com/CatxFish/obs-v4l2sink).  Detailed install and usage instructions can be found at [https://github.com/CatxFish/obs-v4l2sink](https://github.com/CatxFish/obs-v4l2sink).There is currently no MacOS version of this plugin._
 
 To use your smartphone as a PC webcam with obs.ninja you'll first need to install and download a plugin for OBS call VirtualCam. 
@@ -39,7 +41,3 @@ It's not compatible with MacOS, but there are alternatives for mac users out the
 
 Sometimes you may need to stop/restart the VirtualCam if it starts crashing your computer.
 If you see nothing but "GREY", then you need to start it before using it. See "How to use". If you see just black, its probably because you haven't put anything into OBS yet.
-
-## <a name="urlparameters"></a> Passing parameters via the URL to achieve your desired stream settings
-
-This section has been moved to: [https://github.com/steveseguin/obsninja/wiki/Advanced-Settings](https://github.com/steveseguin/obsninja/wiki/Advanced-Settings)
