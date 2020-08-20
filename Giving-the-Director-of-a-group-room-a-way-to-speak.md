@@ -10,5 +10,4 @@ You can use the links
 
 and **https://obs.ninja/?director=room123&noaudio**
 
-I shared a screen shot of what that could look like
-If you select_ "disable video"_ when selecting your microphone, you won't share your video with others in the group room, saving bandwidth
+If you select_ "disable video"_ when selecting your microphone, you won't share your video with others in the group room, saving bandwidth for everyone.  You could also press the "Mute Video" button, which turns your video black and lowers it's bitrate to do nearly zero. The same goes for muting audio.
