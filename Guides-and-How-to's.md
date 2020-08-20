@@ -19,7 +19,7 @@
 
  
 
-_These instructions are for Windows PC users.  Linux users can utilize the [v4l2loopback plugin](https://github.com/CatxFish/obs-v4l2sink).  Detailed install and usage instructions can be found at [https://github.com/CatxFish/obs-v4l2sink](https://github.com/CatxFish/obs-v4l2sink).  A macOS version is also available now, but it remains in beta.
+_These instructions are for Windows PC users.  Linux users can utilize the [v4l2loopback plugin](https://github.com/CatxFish/obs-v4l2sink).  Detailed install and usage instructions can be found at [https://github.com/CatxFish/obs-v4l2sink](https://github.com/CatxFish/obs-v4l2sink).  A macOS version is also available now, but it remains in beta: https://github.com/johnboiles/obs-mac-virtualcam
 
 For a video walk thru, please see: https://www.youtube.com/watch?v=6R_sQKxFAhg&t=1s
 
