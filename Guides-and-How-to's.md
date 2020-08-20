@@ -1,5 +1,5 @@
 ## GUIDES & HOW-TO's
-* [How to turn your mobile phone camera into a webcam with OBS.ninja (Quick Guide)](https://github.com/steveseguin/obsninja/wiki/Guides-and-How-to's#howto_webcam")
+* [How to turn your mobile phone camera into a webcam with OBS.ninja (Quick Guide)](https://github.com/steveseguin/obsninja/wiki/How-to-turn-your-mobile-phone-camera-into-a-webcam--w-OBS.Ninja)
 * [Passing parameters via the URL to achieve your desired stream settings](https://github.com/steveseguin/obsninja/wiki/Advanced-Settings)
 * [Add custom backgrounds and live video effects](https://snapcamera.snapchat.com/)
 * [How to capture Game or other App audio](https://docs.google.com/document/d/e/2PACX-1vQWAXQ-xHqU6vSdmavXPmnexZKArlA2RBGWrkfShhZeMyXGSZpxPjbRp9kIXk4nLElPE8uWeyxSQy_g/pub)
