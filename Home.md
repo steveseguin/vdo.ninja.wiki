@@ -38,6 +38,7 @@
 * [July's version of OBS.Ninja](https://obs.ninja/v9)
 * [Diagnostic Speedtest hosted by OBS.Ninja](https://obs.ninja/speedtest)
 * [Live Support via Discord Chat](https://discord.gg/sk4caKg)
+* [Alternative Domain Name of OBS.Ninja](https://rtc.ninja)
 ### [Platform Specific Issues](https://github.com/steveseguin/obsninja/wiki/FAQ#platform)<br/>
 ##### * [MacOS](https://github.com/steveseguin/obsninja/wiki/FAQ#MacOS)
 * * [How to capture audio on Mac?](https://github.com/steveseguin/obsninja/wiki/FAQ#macaudio)
