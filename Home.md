@@ -42,8 +42,8 @@
 ##### * [Firefox](https://github.com/steveseguin/obsninja/wiki/FAQ#firefox)
 
 # [Guide's and How-to's](https://github.com/steveseguin/obsninja/wiki/Guides-and-How-to's)
-* [How to turn your mobile phone camera into a webcam with OBS.ninja (Quick Guide)](https://github.com/steveseguin/obsninja/wiki/Guides-and-How-to's#howto_webcam")
-* [Passing parameters via the URL to achieve your desired stream settings](https://github.com/steveseguin/obsninja/wiki/Guides-and-How-to's#urlparameters)
+* [How to turn your mobile phone camera into a webcam with OBS.ninja (Quick Guide)](https://github.com/steveseguin/obsninja/wiki/How-to-turn-your-mobile-phone-camera-into-a-webcam--w-OBS.Ninja)
+* [Passing parameters via the URL to achieve your desired stream settings](https://github.com/steveseguin/obsninja/wiki/Advanced-Settings)
 * [Add custom backgrounds and live video effects](https://snapcamera.snapchat.com/)
 * [How to capture Game or other App audio](https://docs.google.com/document/d/e/2PACX-1vQWAXQ-xHqU6vSdmavXPmnexZKArlA2RBGWrkfShhZeMyXGSZpxPjbRp9kIXk4nLElPE8uWeyxSQy_g/pub)
 * [How to make StageTen.tv act like OBS.Ninja](https://docs.google.com/document/d/e/2PACX-1vS3ol8Tpnu4NrqRrGjzzmcOXxocsQ7pWj3Jrb1x_essbmcC5mxRp1QFCY1LUCoVglIgF0tb2UykbFTO/pub)
