@@ -10,7 +10,5 @@ When you have two tabs open, it is best to have the audio out and microphone inp
 
 3. You can switch between webcam and screensharing using the built-in settings options, which let you change video sources dynamically
 
-4. You can use OBS to grab your Camera feed and mix it in with a Screen Capture scene. From there, you can use OBS Virtualcam to share the OBS mixed output with OBS.Ninja. Check the other guides on the OBS.Ninja wiki for information on how to use OBS Virtualcam.
-
-This approach supports SMOOTH screen sharing at 1080p at 60fps, which performs better than the built-in Browser screen capture. It's definitely worth considering.
+4. You can use OBS to grab your Camera feed and mix it in with a Screen Capture scene. From there, you can use OBS Virtualcam to share the OBS mixed output with OBS.Ninja. Check the other guides on the OBS.Ninja wiki for information on how to use OBS Virtualcam. This approach supports SMOOTH screen sharing at 1080p at 60fps, which performs better than the built-in Browser screen capture. It's definitely worth considering.
 
