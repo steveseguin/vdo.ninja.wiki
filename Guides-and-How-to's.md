@@ -16,4 +16,5 @@
 * [How to Improve Streaming performance and reliability with a Speedify](https://support.speedify.com/article/725-how-to-improve-streaming-via-obs-with-speedify)
 * [How do I obfuscate (hide) the URL parameters for guest links?](http://invite.cam/)
 * [How do I add automatic Closed-Captioning to OBS?](https://obs.ninja/speechin)
+* [How to deploy your own TURN (relay) server](https://github.com/steveseguin/obsninja/blob/master/turnserver.conf)
 
