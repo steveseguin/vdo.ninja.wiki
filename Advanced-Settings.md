@@ -95,7 +95,10 @@ _Filters out ICE candidates that do not include the string "tcp"_
 * Added for advanced use-cases and testing purposes
 
 **&nocursor** <br/>
-_Hides the mouse cursor on a CSS level; useful for screen capturing purposes_
+_Hides the mouse cursor over videos at a CSS level; useful for Electron Capture window capturing purposes_
+* This is does not hide the mouse cursor for Chrome-based screen capture, as Chrome does not yet support that
+* This feature is designed for hiding the mouse when using the Electron Capture app, to avoid mousing over the capture area by accident.
+* Works better in Window than on macOS, due to OS-level limitations
 
 **&cleanoutput** <br/>
 _aliases: clean_
