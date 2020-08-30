@@ -68,6 +68,7 @@ _allows remote operation of the zoom feature on Android devices_
 * Must be enabled by both the sender and viewer with identical passcodes in order to work.  This is security precaution
 * Use the mouse wheel over the video you wish to zoom in or out of
 * Remote focus MAY also work as well by holding CTRL (or Command) while using the mouse wheel
+* https://obs.ninja/supports will show whether your browser and default camera supports focus/zoom.
 
 **&privacy** <br/>
 _Forces the TURN server into use._
@@ -146,6 +147,7 @@ _Sets the maximum height of the video allowed in pixels_
 * If the camera cannot support the height, it will fail.
 * Limiting the height can force the camera to use higher frame rates
 * Limiting the height can reduce the CPU load
+* https://obs.ninja/supports will list the support resolutions of your default camera.
 
 **&width={value}** <br/>
 _aliases: w_<br />
