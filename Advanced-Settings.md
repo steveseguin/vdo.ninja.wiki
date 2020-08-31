@@ -325,8 +325,12 @@ _Scales the video resolution of the inbound video_
 * The nice thing about this is that it doesn't matter which resolution their camera supports; the scale is software based and doesn't care about resolutions or aspect ratios.
 * This can help a viewer reduce frame stuttering, cpu load, and improve frame rates, without having to have the guest rejoin the stream.
 
-**&mirror** <br/>
+**&mirror={0,1,2}** <br/>
 _Inverts the video so it is the mirror reflection_
+* If 0, then no mirroring takes place.
+* If no parameter is added, preview video is mirrored only (excluding rear cameras and OBS Virtualcam/NDI)
+* If 1, then mirroring is forced for all videos.
+* If 2, then the entire screen is mirrored, including text/UI.
 
 **&flip** <br/>
 _Inverts the video so it is upside down _
