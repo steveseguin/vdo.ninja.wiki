@@ -108,15 +108,6 @@ _Hides many of the UI elements and pop-ups that may cause unwanted visual elemen
 **&hideheader** <br/>
 _Hides just the top header-bar. This could be useful for hiding OBSN branding or for IFRAME use-case applications_
 
-**&streamlabs** <br/>
-_Does not block OBS.Ninja from attempting to run with Streamlabs OBS for macOS_
-
-**&obsfix=off** <br/>
-_Disables the VP8 Codec packet loss 'fix' for OBS_
-* It's on by default if using OBS, and using VP8, and if there is packet loss detected.
-* When on, it will trigger a keyframe request to combat pixel smearing caused by packet loss and poor network conditions
-* May lower video quality, or may not be desirable, so this flag lets you disable it.
-
 **&sticky** <br/>
 _Allows a user to save and then later restore their streaming session settings via the use of web Cookies_
 
@@ -340,6 +331,15 @@ _Video bitrates reduced to 600-kpbs when the video is not visable in OBS.
 
 * this is mainly there to help with reducing load for OBS and for guests.
 * this does not work with iPhone-sourced video streams.
+
+**&streamlabs** <br/>
+_Does not block OBS.Ninja from attempting to run with Streamlabs OBS for macOS_
+
+**&obsfix=off** <br/>
+_Disables the VP8 Codec packet loss 'fix' for OBS_
+* It's on by default if using OBS, and using VP8, and if there is packet loss detected.
+* When on, it will trigger a keyframe request to combat pixel smearing caused by packet loss and poor network conditions
+* May lower video quality, or may not be desirable, so this flag lets you disable it.
 
 **&director={room name}** <br/>
 _Enters a room as the director, instead of a guest_
