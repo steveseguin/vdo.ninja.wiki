@@ -34,7 +34,7 @@ _Sets a password to view a stream or to join a room._
 * Passwords are CASE-SENSITIVE; mobile users should watch-out for auto-capitalization when entering them.
 
 **&stereo={0,1,2,3}** <br/>
-_aliases: s_<br />
+_aliases: s, proaudio_<br />
 _Sets the audio mode to stereo and changes default audio settings_
 
 * **0** disables stereo,
@@ -105,8 +105,17 @@ _Hides the mouse cursor over videos at a CSS level; useful for Electron Capture 
 _aliases: clean_
 _Hides many of the UI elements and pop-ups that may cause unwanted visual elements not desired in a high-stakes live stream_
 
+**&hideheader ** <br/>
+_Hides just the top header-bar. This could be useful for hiding OBSN branding or for IFRAME use-case applications_
+
 **&streamlabs** <br/>
 _Does not block OBS.Ninja from attempting to run with Streamlabs OBS for macOS_
+
+**&obsfix=off** <br/>
+_Disables the VP8 Codec packet loss 'fix' for OBS_
+* It's on by default if using OBS, and using VP8, and if there is packet loss detected.
+* When on, it will trigger a keyframe request to combat pixel smearing caused by packet loss and poor network conditions
+* May lower video quality, or may not be desirable, so this flag lets you disable it.
 
 **&sticky** <br/>
 _Allows a user to save and then later restore their streaming session settings via the use of web Cookies_
@@ -178,6 +187,24 @@ _A single easy value that is less strict than resolution and bitrates
   * **1** is about 720p60, but may vary depending on hardware
   * **2** is about 360p30, but may vary depending on hardware
 
+**&videodevice={0 or 1}** <br/>
+_Pre-configures the selected video device_
+* 1 will auto-select the default video camera. No option to change it will be allowed.
+* 0 will disable the video camera automatically. No option to change it during setup is provided.
+* It can be changed after the connection has been established though
+* Useful for helping a remote guest skip-past the complex setup of their camera/audio.
+
+**&audiodevice={0 or 1}** <br/>
+_Pre-configures the selected audio device_
+* 1 will auto-select the default audio. No option to change it will be allowed.
+* 0 will disable audio source automatically. No option to change it during setup is provided.
+* It can be changed after the connection has been established though
+* Useful for helping a remote guest skip-past the complex setup of their camera/audio.
+
+**&autostart** <br/>
+_Auto starts when the camera/audio device is ready_
+* Useful for helping a remote guest skip-past the complex setup of their camera/audio.
+
 **&aec={1 or 0}** <br/>
 _aliases: ec_<br />
 _Sets whether echo-cancellation is ON or OFF_
@@ -203,6 +230,13 @@ _Disables Screen-sharing as an option_
 **&screenshare** <br/>
 _aliases: ww_<br />
 _Disables Webcam-sharing as an option_
+
+**&roombitrate={bitrate in kbps}** <br/>
+_Limits any guest viewer in the group chat room from pulling the video stream at more than the specified bitrate value_
+* Default is already 1200kbps
+* Does not impact what the director links or the OBS/Scene links can pull.
+* If set to 0, then it disables access to your video for other guests in a group room.
+* This is like _maxvideobitrate_, but _roombitrate _only applies to fellow group room guests.
 
 **&maxvideobitrate={bitrate in kbps}** <br/>
 _aliases: maxbitrate, mvb_<br />
@@ -246,7 +280,6 @@ _Sets the "desired target" bitrate in kbps_
 * Maximum is around 40000
 * Lower bitrates can reduce CPU load and bandwidth issues
 
-
 **&audiobitrate={bitrate in kbps}** <br/>
 _aliases: ab_<br />
 _Manually sets the audio bitrate in kbps_
@@ -255,18 +288,24 @@ _Manually sets the audio bitrate in kbps_
 * When stereo is on the default is 256kbs.
 * Codec is OPUS and sample rate is 48khz
 
-**&noaudio** <br/>
+**&noaudio={xxx,yyy}** <br/>
 _aliases: na_<br />
-_delivers video only streams_
+_delivers video only streams; audio playback is disabled_
 
-**&novideo** <br>
+**&novideo={xxx,yyy}** <br>
 _aliases: nv_<br />
-_delivers audio only streams_
+_Disables all video playback on the local computer, except for any stream ID that is listed_
 * Useful for reducing the CPU and network load on other connect peers if voice-chat is sufficient.
+* Join a group-room as audio-only, to limit load on the guests
+* Useful for a large group room where you want everyone in the room to -just- see the OBS Virtualcam output.
 
 **&noaudio&novideo** <br/>
 _prevents guest room member from seeing or hearing other member's audio or video feeds._
 * Useful for directors who may wish to only issue commands or text chat, but not need to see video or audio.
+
+**&nopreview** <br/>
+_disables the local self video preview_
+* If you don't want to see yourself when in a group chat, this will hide your video.
 
 **&buffer={video and audio buffer in milliseconds}** <br/>
 _Sets the video buffer_
@@ -276,6 +315,7 @@ _Sets the video buffer_
 * OBS will support the buffer command in the future, but it currently does not
 * Adding a buffer > ~ 100 will add a time delay to the video
 * Adding a buffer > ~ 100 can help reduce video problems, such as frame jitter
+* Works well with the Electron Capture app (https://github.com/steveseguin/electroncapture)
 
 **&scale={percent value}** <br/>
 _Scales the video resolution of the inbound video_
@@ -301,7 +341,6 @@ _Video bitrates reduced to 600-kpbs when the video is not visable in OBS.
 _Enters a room as the director, instead of a guest_
 * First director to join a room claims the room
 
-
 **&turn={username;password;turnserveraddress} or {off}** <br/>
 _passes details on related to the TURN server (if in use)_
 
@@ -317,8 +356,11 @@ _Sets a scene, used by 'director'_
 
 * It's like a room, but the director of that scene can control what videos appear and what video gets muted.
 * This is generally used for group auto-mixing or solo views the director creates.
-* Must be used in conjunction with a room
-* The only scene value currently support is "1", but this will be expanded on in future versions
+* Must be used in conjunction with a room parameter. 
+* scene=1 by default has no videos added to the scene. Videos need to be added manually be the director.
+* scene=0 by default has all videos in the room automatically added to the scene. They cannot be removed.
+* When using a scene, if you manually specify a video via the &view parameter, it automatically is also added on load.
+* Audio of videos in scenes can be controlled by the director: volume and mute are options.
 
 **&label={somename}** <br/>
 _Sets a label_
