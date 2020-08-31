@@ -105,7 +105,7 @@ _Hides the mouse cursor over videos at a CSS level; useful for Electron Capture 
 _aliases: clean_
 _Hides many of the UI elements and pop-ups that may cause unwanted visual elements not desired in a high-stakes live stream_
 
-**&hideheader ** <br/>
+**&hideheader** <br/>
 _Hides just the top header-bar. This could be useful for hiding OBSN branding or for IFRAME use-case applications_
 
 **&streamlabs** <br/>
