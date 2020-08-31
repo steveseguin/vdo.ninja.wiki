@@ -202,6 +202,10 @@ _Pre-configures the selected audio device_
 * It can be changed after the connection has been established though
 * Useful for helping a remote guest skip-past the complex setup of their camera/audio.
 
+**&nopreview** <br/>
+_disables the local self video preview_
+* If you don't want to see yourself when in a group chat, this will hide your video.
+
 **&autostart** <br/>
 _Auto starts when the camera/audio device is ready_
 * Useful for helping a remote guest skip-past the complex setup of their camera/audio.
@@ -303,10 +307,6 @@ _Disables all video playback on the local computer, except for any stream ID tha
 **&noaudio&novideo** <br/>
 _prevents guest room member from seeing or hearing other member's audio or video feeds._
 * Useful for directors who may wish to only issue commands or text chat, but not need to see video or audio.
-
-**&nopreview** <br/>
-_disables the local self video preview_
-* If you don't want to see yourself when in a group chat, this will hide your video.
 
 **&buffer={video and audio buffer in milliseconds}** <br/>
 _Sets the video buffer_
