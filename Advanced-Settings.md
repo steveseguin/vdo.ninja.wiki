@@ -108,6 +108,16 @@ _Hides many of the UI elements and pop-ups that may cause unwanted visual elemen
 **&hideheader** <br/>
 _Hides just the top header-bar. This could be useful for hiding OBSN branding or for IFRAME use-case applications_
 
+**&mirror={0,1,2}** <br/>
+_Inverts the video so it is the mirror reflection_
+* If 0, then no mirroring takes place.
+* If no parameter is added, preview video is mirrored only (excluding rear cameras and OBS Virtualcam/NDI)
+* If 1, then mirroring is forced for all videos.
+* If 2, then the entire screen is mirrored, including text/UI.
+
+**&flip** <br/>
+_Inverts the video so it is upside down _
+
 **&sticky** <br/>
 _Allows a user to save and then later restore their streaming session settings via the use of web Cookies_
 
@@ -315,16 +325,6 @@ _Scales the video resolution of the inbound video_
 * Example: If the video inbound has a resolution of 1920x1080, a &scale=50 would limit it to 960x540 instead.
 * The nice thing about this is that it doesn't matter which resolution their camera supports; the scale is software based and doesn't care about resolutions or aspect ratios.
 * This can help a viewer reduce frame stuttering, cpu load, and improve frame rates, without having to have the guest rejoin the stream.
-
-**&mirror={0,1,2}** <br/>
-_Inverts the video so it is the mirror reflection_
-* If 0, then no mirroring takes place.
-* If no parameter is added, preview video is mirrored only (excluding rear cameras and OBS Virtualcam/NDI)
-* If 1, then mirroring is forced for all videos.
-* If 2, then the entire screen is mirrored, including text/UI.
-
-**&flip** <br/>
-_Inverts the video so it is upside down _
 
 **&optimize** <br/>
 _Video bitrates reduced to 600-kpbs when the video is not visable in OBS.
