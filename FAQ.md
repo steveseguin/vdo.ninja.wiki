@@ -255,7 +255,11 @@ Also, ideally the width/height in OBS Browser source should be the same aspect r
 ## <a name="MacOS"></a>Mac OS
 There are currently several known issues with using [OBS.Ninja](https://OBS.Ninja) on MacOS.  Some of these issues are beyond the scope and control of [OBS.Ninja](https://OBS.Ninja) and require changes to be made to the Mac operating system itself.  As described below, there are specific work arounds for some issues, and recent developments in the MacOS which are helping to resolve these issues.  
 
-In the interim, a general workaround which provides the most compatibility is to use OBS v23, rather than the most recent release. https://github.com/obsproject/obs-studio/releases/tag/23.2.1
+In the interim, a general workaround for *some* macOS users is to use OBS v23, rather than the most recent release. https://github.com/obsproject/obs-studio/releases/tag/23.2.1
+V23 doesn't support sound capture though, and crashes on newer macOS versions, but you can see the following comment on how to use it still:
+(<a href="https://github.com/steveseguin/electroncapture/issues/21"> How to use OBS v23 on macOS /w OBSN </a>)
+
+For the vast majority of macOS users, I do recommend using the Electron Capture app instead: https://github.com/steveseguin/electroncapture
 
 ### <a name="macaudio"></a>How to capture audio on Mac?
 Everything is being done to provide this capability.  However,  this limitation is a function of how MacOS and Chrome cooperate and is mostly out of my control.
@@ -264,10 +268,10 @@ As a workaround, I would suggest you install OBS v23 and use an audio loop back 
 
 Audio loopback tools, that turn your audio OUTPUT into an audio INPUT for OBS, include:
 
+* Blackhole (Free) - https://existential.audio/blackhole/
 * iShowYou - https://obsproject.com/forum/resources/os-x-capture-audio-with-ishowu-audio-capture.505/
-* Soundflower - https://rogueamoeba.com/freebies/soundflower/
-* JACK (untested)
-* Loopback - https://rogueamoeba.com/loopback/ or https://rogueamoeba.com/audiohijack/ (untested)
+* Soundflower (old) - https://rogueamoeba.com/freebies/soundflower/
+* Loopback (fantastic, but $$) - https://rogueamoeba.com/loopback/ or https://rogueamoeba.com/audiohijack/ (untested)
 
 You can track progress on this OBS for MacOS issue here:[https://github.com/obsproject/obs-browser/issues/209](https://github.com/obsproject/obs-browser/issues/209).  The Chrome embedded team needs to push a patch, and until they do, OBS on Mac is broken. StreamLabs Beta for MacOS will also work, but the video will be choppy on most computers, so it's not a great solution. I assume this is due to the lack of hardware acceleration.
 
