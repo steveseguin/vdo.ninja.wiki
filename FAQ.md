@@ -1,3 +1,4 @@
+
 # <a name="general"></a>General 
 
 ## <a name="info"></a>Project Information and Support Links
@@ -20,77 +21,88 @@ In its simplest form, [OBS.Ninja](https://OBS.Ninja) brings live video from a sm
 
 When using the built-in browser plugin of ([OBS Studio](http://obsproject.com)), OBS.Nijna makes it possible for you to bring this low-latency video directly into OBS Studio without any downloads or user accounts. It's possible to start streaming within seconds.
 
-Essentially, there are two URLs. An input and an output. The input URL is visited on the remote device, which obtains the user's permission to use the device's camera and microphone. The resulting output of [OBS.Ninja](https://OBS.Ninja) is another URL, which carries access to the video feed; that URL can be dropped directly into an OBS scene as a browser source element. The video plays automatically once the URL is added to OBS.
+Essentially, there are two URLs; an input and an output. The input URL is loaded onto the remote device, which obtains the user's permission to use the device's camera and microphone. The resulting output of this is another URL, which can be used to access the stream remotely. That URL can also be dropped directly into an OBS scene as a browser source element. The video will play automatically once the URL is added to OBS.
+
+*Please note: macOS users currently need to generally use the provided [Electron Capture](https://github.com/steveseguin/electroncapture) application, rather than the OBS Browser Source plugin, to capture the video stream. This is due to an issue currently with macOS and Chromium (CEF).*
 
 ## <a name="whywould"></a>Why would you need OBS.Ninja? (use cases)
 
 
-* To easily allow your mobile device to be used as a wireless remote camera.
-* To pull in other peoples video and audio for podcasting/broadcast (guest appearances)
-* To stream your gameplay footage from a gaming computer to your OBS broadcast computer (frees up a lot of resources).
-* Bring a friend's game stream into OBS, and do side-by-side gaming together, along with their webcam. 
+* To allow your mobile device to be used as a wireless remote camera.
+* To pull in other people's video and audio for podcasting/broadcast (guest appearances)
+* For sharing high-quality and low-latency audio and video across the Internet and within LANs.
+* Bring a friend's remote game stream into your OBS and do side-by-side gaming together.
 * To allow you to publish to YouTube with your smartphone even though you don't yet have enough followers to broadcast to Youtube with the YT mobile yet.
 * To watch movies with friends, via screen sharing, privately, and with low-enough latency to talk on the phone together while watching it.
+* Use as a remote low-latency teleprompter feed
 * For whatever other reason you might come up with.
 
 ## <a name="benefits"></a>Why use OBS.Ninja over other solutions?
 In some cases, the functionality of [OBS.Ninja](https://OBS.Ninja) may overlap with existing solutions. However, in its primary function as an ultra-low latency peer-to-peer video bridge to OBS, it has many benefits and advantages over other methods:
 
-* 100% free. no downloads; no personal data collection; no sign-in
-* Open-sourced, so you can theme it however you want and ensure no personal data is being captured.
+* 100% free. There's no downloads required, no personal data collected, and no sign-in needed.
+* Works without the need of downloads and is compatible with most browsers and mobile devices.
+* Open-sourced, so you can theme and deploy the website code however you want.
+* Free support offered via email, discord, reddit, and numerous written guides. 
 * Video data is peer-to-peer, so unlike Skype, your video data does not go thru the NSA's spying servers
 * Video can be transferred over a LAN directly, so if using your phone as a webcam, you can crank the bitrates up to 40mbps if you want, and your Internet upload bandwidth won't be affected at all.
-* Video does not go thru a server, so there is less latency as there is less distance to travel. I'm talking as low as 40ms, and normally never higher than 500ms.
-* There are no downloads -- send the link to a guest and they can run it on any device pretty much, just in a compatible browser. (chrome/safari)
-* No plugin needed for OBS -- just drag the selected link into OBS (v25) and it auto generates the Browser Source with the correct resolution.
-* QR Code support, for easy ingestion of mobile devices and auto-setup
-* Reusable invite links, so OBS Browser sources don't need to be changed once you create on. Just turn your phone on, go to the bookedmark link, and the stream will appear in your OBS.
-* Adjustable resolutions and bitrates (1920x1080 @ 30mbps -- or whatever you want to try) I've hit 4K @ 15fps in some testing.
-* Browser Source in OBS v25 has its own audio source, so you have better audio routing vs just desktop audio
-* The OBS user can mute different audio streams remotely, via a web dashboard in the group chat mode.
+* Video does not go thru a server, so there is less latency as there is less distance to travel. I'm talking as low as 30ms, and normally it never goes higher than 200ms.
+* There are no downloads required for sharing video -- just send the web link to a guest and they can access the service on nearly any device.
+* Playback of video has been tested to even work on LG's CX OLED displays using Amazon Silk browser
+* No plugin additional plugins are needed for OBS -- just drag the selected link into OBS (v25 or newer on PC) and it auto generates the OBS Browser source with the correct resolution.  (* macOS users may need to use the Electron Capture app)
+* QR Code support for invite links, which allows for easy ingestion of mobile devices without needing to use the keyboard.
+* Reusable invite links, so OBS Browser sources don't need to be re-created or changed once created and shared.
+* Adjustable resolutions and bitrates (1920x1080p60 @ 30-mbps -- or even custom resolutions).  I've hit 4K @ 30fps in some testing, although it does require a fast computer in that case.
+* There is a browser-based video control room for managing feeds and control videos within scenes of OBS.
 * There are no overlays and no windows to crop -- OBS.Ninja auto-fills the window an if there is a black border, it becomes a transparent layer.
-* Noise, Echo, Auto-gain auto controls are available, and the OBS user can specify what the settings are for their REMOTE guests.
-* In group chat there is an "auto-mix" mode, for many guests, designed to for OBS.
+* Control over audio denoise, echo-cancellation, and auto-gain is available, along with custom audio bitrates, and stereo-sound. It is an exceptional tool for podcasters and live streaming DJs.
+* In group chat there is an "auto-mix" mode, making for easy management of dynamic group chat sessions.
+* Free TURN servers are hosted for OBS.Ninja users, which normally are quite costly, but are kindly subsidized by community sponsors and by Steve, the developer of the application.
+* Group rooms and streams can be password protected and given extra security.
+* Tally-light support is offered when OBS.Ninja is used in conjunction with OBS.
+* The group-room director has a "push to talk" capability, along with text-chat being available.
+* Support for ISO feed recording via the director's control room.
 * Those in a group-chat can also be split up into individual streams, so the OBS director has control to treat them like different sources in OBS ,switching and mixing as they want.
-* Each guest in an OBS Ninja stream can be 1080p, and not 360p or less
 * With little dependence on video servers, at peak usage hours video quality does not suffer.
-* The protocol I'm using is open-source, and my own API is very simple, so in theory you can push even from a security camera directly to OBS.Ninja. I have a raspberry pi streaming to it also.
+* OBS.Ninja is a project of passion, built by creators for creators, and we like to think it shows.
 
 ## <a name="support"></a>Where can I get support?
-The preferred support mechanism is via [Reddit](https://www.reddit.com/r/obsninja), and development issues get tracked on [Github](https://github.com/steveseguin/obsninja), but there is a [Discord](discord.gg/6RqafB) server as well where community members can assist and learn from each other.
+The preferred support mechanism is via [Reddit](https://www.reddit.com/r/obsninja) or [Discord](discord.gg/6RqafB), which offer community-assisted support.  Development issues, feature requests, and bugs are tracked on [Github](https://github.com/steveseguin/obsninja). For mission critical support issues, or business-related inquiries, you can contact Steve directly.
 
 ## <a name="reportbug"></a>Where can I report a bug?
-It is most helpful to report bugs via the official [Github](https://github.com/steveseguin/obsninja).  While we monitor the [Reddit](https://www.reddit.com/r/obsninja) and [Discord](discord.gg/6RqafB) channels, it is easy to miss issues/details which occur in comments and older threads.
+It is most helpful to report bugs via the official [Github](https://github.com/steveseguin/obsninja).  While we monitor the [Reddit](https://www.reddit.com/r/obsninja) and [Discord](discord.gg/6RqafB) channels, it is easy to miss issues/details that occur in comments and older threads. 
 
 ## <a name="justobs"></a>Can I use OBS.Ninja with other broadcast software?
-The technologies used in the creation of [OBS.Ninja](https://OBS.Ninja) are application agnostic.  It doesn’t know how the output URL is being used.  To that end, any software that can use a browser based source should be capable of using the output URL provided by OBS.Ninja.  However, [OBS.Ninja](https://OBS.Ninja) is only officially tested using OBS ([obsproject.com](http://obsproject.com)), and functionality developed to address the needs of that user base.
+The technologies used in the creation of [OBS.Ninja](https://OBS.Ninja) are application agnostic.  It doesn’t know how the output URL is being used.  To that end, any software that can use a browser-based source or has window-capture capabilities should be compatible with OBS.Ninja.
+
+Please note though, [OBS.Ninja](https://OBS.Ninja) is only officially tested using OBS ([obsproject.com](http://obsproject.com)), and there are some OBS-specific features included with OBS.Ninja that may not work elsewhere. (tally-lights, for example)
 
 # <a name="groupchat"></a>Group Chat
 
-The ‘Group Chat’ feature creates a virtual room where multiple devices can direct their video, and where a ‘director’ can manage those multiple sources for ultimate use in OBS either as individual sources or as a singular pre-mixed source containing all selected videos. 
+The ‘Group Chat’ feature creates a virtual room where multiple devices can connect to share audio and video. It offers echo-cancellation and text-chat support as well. A room ‘director’ can manage the group rooms as well, easily accessing individual sources for integration into OBS.
 
 ## <a name="howgroup"></a>How does Group Chat work?
 Group chat is a work in progress, and features are actively being added/updated.  Currently, this is how it is implemented: 
 
-* Guests have their own link to join the chat room. They will be able to see all of those in the chatroom, including themselves.
+* Guests have their own link to join the chat room. They will be able to see all of those in the chatroom, including themselves. Settings to restrict what sources each group member can see or hear are also available. 
 * The "director" will be able to view the chat room, without joining it themselves, and they will have controls provided that will let them modify aspects of how the room shows up in their OBS. For example, they will be able to mute certain people so they can't be heard or seen in OBS.
-* The director will be provided normal direct links to each of those video streams in the chat room, if they wish to manage stream mixing themselves instead of letting OBS.Ninja auto-mix it.
-* Can Group Chat guests talk to one another?
+* The director will be provided isolated direct links to each of those video streams in the group room, allowing for fine-grain mixing control in OBS.
+* Text-chat is available to those in the group chat
+* Passwords are available to keep rooms secure, but are optional
 * Guest devices present in the Group Chat room will see and hear all other present device video/audio streams.
+* The video quality of those in a group room will appear low to guests, but this is to ensure more bandwidth and CPU resources are made available for the OBS's access to the stream. 
+* Group rooms are not restricted in size, although more than 10 guests can start to be challenging.
 
-Using OBS Virtualcam (or the Mac equivalent), you can even let your guests view the live stream with sub-100ms of latency. Ideally, they would want to watch it muted though,as otherwise they would hear themselves.
+Using OBS Virtualcam (or the Mac equivalent), you can even let your guests view the OBS live stream with sub-100ms of latency. In this case, each guest only needs to view one video stream, the main mixed OBS stream, freeing up group resources to allow for even larger group rooms.
 
 ## <a name="howmanygroup"></a>How many people does the Group chat support?
 There is no technical limit restricting the number of ‘people’ in a group chat.  The limitation is more a function of video decoding processor power on the host computer and (to a lesser degree) network bandwidth. 
 
-Currently it is designed to accommodate up to 4 people; it might be able to do more, but the weakest link in the group would likely cause it to fail before then.  If you want a group chat that can handle, (lets say 20 people even), it can be done, but no one has asked for it yet.
+Currently it is designed to accommodate at least four (4) people; it might be able to do more, but the weakest link in the group will likely cause it to fail before then.  If you want a group chat that can handle, (lets say 30 people even), it can be done, but everyone in the group needs good internet, a fast computer, or the room needs video previews disabled for guests.
 
-Instead, it is generally advised for larger groups that you use regular chatting services, like Google hangouts, and send an [OBS.Ninja](https://OBS.Ninja) invite link to each person individually. This way, you can record the individual streams at a high resolution, manage them in OBS as separate tracks, and if they get disconnected they can just re-use the invite link.
+For very large groups, >40, it is generally advised that you use regular server-based chatting service, like Google Meets, and send an [OBS.Ninja](https://OBS.Ninja) invite links to each person individually. This way, you can record the individual streams of those in the Google Meet at a high resolution, but still have all the guests be able to see and hear each other.
 
-_**Note:**_
-* If you used OBS VirtualCam, you can broadcast back into the Google Hangouts the OBS video mixed feed, along with your Local Microphone (selected in OBS Ninja). No one will hear themselves and yet they will be able to see you and the show.
-* Guests who have joined a room will be able to refresh their browser to re-connect if disconnected, and yet will still maintain the same 'view=' after reloading. I felt it was important to add this behavior to guests in a room, to make it easier for the director to manage those who have to reconnect for whatever reason.
-* Outside of a room, you will need to either use the invite tool or manually add “push=” to create similar result.
+If you use OBS VirtualCam, now included with OBS v26,  you can broadcast from OBS direclty into the Google Hangouts or other conferencing software. To avoid audio feedback/echo issues, having the guests wear headphones is suggested.
 
 # <a name="common"></a>Common Errors and Known Issues
 
@@ -99,17 +111,28 @@ _original issue thread: [Reddit: Grey spinning Window in OBS](https://www.reddit
 
 **_If you are experiencing this issue and you are using [MacOS](#MacOS), please refer to the [MacOS](https://github.com/steveseguin/obsninja/wiki/Common-Errors-and-Known-Issues#MacOS) specific section_**
 
-If this happens, there could be numerous reasons.
+If this happens, there could be numerous reasons. 
+
+ - Check that you have hardware-acceleration turned on, within OBS, and have updated your graphic drivers
+ - Ensure that you are not behind a VPN or firewall. Symmetrical firewalls may block OBS.Ninja traffic
+ - If on macOS, use the Electron Capture application instead of the Browser source used by OBS
+ - Try using a VPN, such as Speedify, to bypass any networking firewalls that your ISP may have enabled.
+ - Check [test.webrtc.org](https://test.webrtc.org/) 
  
 ### Are you using cellular?
-If you are on cellular, my TURN server may be down or overloaded. Ask me to check if you suspect so. Or, if you are an advanced user, setting up your own is ideal. I'm working on a better guide, but I have a basic guide out already. See more information below.
+ - If you are on cellular, try connecting to Wi-Fi instead. 
+ - Ensure your are using a compatible browser (Safari on iOS or Chrome on Android)
+ - Older iOS devices do not work
+ - Check [test.webrtc.org](https://test.webrtc.org/) 
 
 ### Are you on IPv6? 
-I don't quite support this yet, but I will at some point.
+Check to make sure your TURN server supports IPv6. The ones I provide *should* support it though.
+Check [test.webrtc.org](https://test.webrtc.org/) 
 
 ### Are you using an iPhone? 
 
 There are numerous issues with iOS devices; see the [iOS help section](https://github.com/steveseguin/obsninja/wiki/FAQ#ios) for more info.
+Check [test.webrtc.org](https://test.webrtc.org/) 
 
 ### Are you within a condo building or corporate office?
 Firewalls may be setup that block traffic of this type. Talk to your network administrator
@@ -117,49 +140,52 @@ Other problems? Check [test.webrtc.org](https://test.webrtc.org/) and see if any
 
 In the meantime, [OBS.Ninja/old](https://OBS.Ninja/old) is up, and will remain up until I can resolve all the issues with the new release.  This may solve your issue temporarily.  So if you have this problem , where you see the fullscreen video, but it is just grey and spinning, then it could be a network issue.
 
-## <a name="browserload"></a>Browser source doesn’t load when source is a mobile phone or cellular network
-_original issue thread: [Reddit: Report: browser source dont load images from phones](https://www.reddit.com/r/OBSNinja/comments/fyw19c/report_browser_source_dont_load_images_from_phones/)_
+# Hosted your own TURN server? <br/>
 
-This is likely a network firewall issue related to cellular networks. A common solution to this problem is to use a TURN server, which assists in communications of multimedia applications through firewalls.  While a TURN server can sometimes fix this, its implementation is more for advanced users, and it costs money, as well as opens the system up to abuse if made public.  As a result, [OBS.Ninja](https://OBS.Ninja) does not come with one.
+For a guide on deploying your own TURN server on a Ubuntu server, see the below link:
+[https://github.com/steveseguin/obsninja/blob/master/turnserver.md](https://github.com/steveseguin/obsninja/blob/master/turnserver.md)
 
-However, you can deploy your own TURN server.  A popular one is called Coturn, and it might solve your problems.  Since [OBS.Ninja](https://OBS.Ninja) is open source, it’s easy to download the code, add your TURN server settings, and just host the code on a private website yourself. Perhaps on the same server as your Coturn server.  I’ve included basic instructions on how to deploy a TURN server in the following link:
 
-**Host your own TURN server**<br/>
-[https://github.com/steveseguin/obsninja/blob/master/turnserver.conf](https://github.com/steveseguin/obsninja/blob/master/turnserver.conf)
+The benefits of a turn server include Increased security (no IP leaking if forced with the &privacy flag) and better network compatibility. Without a TURN server, about 10% of remote guests will not be able to connect with each other. In some cases, at the cost of added latency, a TURN server can also provide better video quality by means of forcing TCP data transfer.  
 
-Google Cloud offers a free small server for life, so it’s possible to do this for free, so long as you keep it all private.
+I do offer a basic TURN server for OBS.Ninja users, but it is quite costly to operate and maintain. Deploying your own can offer better reliability and it frees up potential resources for other OBS.Ninja users. Please do not abuse it.
 
-The benefits of a turn server also include Increased security, but the downsides include likely added latency and likely lower video quality. As such, I do not recommend using a TURN server unless it is absolutely needed.
+Google Cloud offers a free small server for life, so it’s possible to do this for free, so long as you keep it all private. GCP  also often comes with a $300 free credit tier, even though GCP is a bit expensive for heavy usage in the long-run. It doesn't support IPv6 either, but it does have a good network backbone. (~20-cents per gig)
 
-If there is some demand, I can provide more support for TURN, but at present it is an edge case.
+Twilio offers a paid TURN server service, which works well, but it's hard to setup for non-coders and it is twice the cost of Google to operating. (40-cents per gig). 
 
-Another option is to bypass the NAT firewall that your OBS computer uses. You can do this in the network's router settings, normally by setting the DMZ to point to the IP address of your computer. This is dangerous, as it exposes you to the internet.
+Another alternative to a TURN server is to bypass the NAT firewall that your OBS computer uses. You can do this in the network's router settings, normally by setting the DMZ to point to the IP address of your computer. This is dangerous, as it exposes you to the internet, but without a firewall you are less likely to need a STUN or TURN server.
 
-Another option is to run OBS in the cloud on a virtual workstation.
+Another option is to run OBS in the cloud on a virtual workstation, where you can open specific ports without the concern of a personal-computer hack. Some guests will still need a TURN server, but the likelihood is dramatically reduced.
 
-If it is important, you can also ask me and I can give your temporary access to my personal TURN server. We can debug any issues and get you setup with your own personal and private TURN server for pretty much free.
+You can also have remote guests who are needing a TURN server to install a VPN, like Speedify, which can bypass firewalls and other issues that might otherwise require a TURN server.  Enabling TCP-mode within Speedify or other VPN service can also help combat packet loss, at the cost of added latency. 
+
 
 ## <a name="pixelated"></a>Video is pixelated
 _original issue thread: [Reddit: Pixelated Video](https://www.reddit.com/r/OBSNinja/comments/fwsro5/pixelated_video/)_
 
 "Pixelation" (as seen here: https://imgur.com/oKEPOvu) is a difficult issue to troubleshoot as there are several potential upstream configurations which can ultimately lead to high packet loss which is the primary cause. Here are some potential fixes and configurations that may assist in lowering packet loss:
 
-* Change the video codec or video encoder used: h264, VP8, and VP9. Or just try Firefox vs Chrome. Each codec fails differently when the connection becomes suddenly unstable, but you may prefer the way one fails better over another. Also, each browser does decoding/encoding differently. VP9 seems to handle packet loss the best within OBS, but it also creates the most CPU load.
-* You can lower the video bit-rate to something conservative. If you are pushing the highest resolution and bit-rates possible, sudden impacts to the stream will have bigger effects. Less if more if you want stability and speed.
-* You can add a delay buffer to the stream using the "buffer" URL parameter; such as "https://obs.ninja?view=abs&buffer=100".  This only works if using Chrome/Chromium v76 or newer though; OBS v25 currently uses Chromium v75 and so is not yet compatible.
-* You connect two peers via TCP, instead of UDP, which will ensure there is no packet loss. This option is for more advanced users and requires a compatible TURN server. 
+* Change the video codec or video encoder used: h264, VP8, and VP9 are options. VP9 seems to handle packet loss the best within OBS, but it also creates the most CPU load. VP8 handles packet loss the worst in OBS.
+* DO NOT USE WIFI. Have everyone connect to stable wired Internet whenever possible. 
+* Use Speedify.com (in AUTO or TCP mode)
+
+* Use the Electron Capture app instead of OBS to capture video. The Electron Capture app uses a newer version of Chromium, which works far better than OBS when dealing with packet loss related issues.
+* Lowering the framerate or resolution, especially for those using H264, can provide smoother video, and perhaps with less distortion
+
+* You can increase the jitter buffer size by using the "&buffer" URL parameter; such as "https://obs.ninja?view=abs&buffer=300".  This only works if using Chrome/Chromium v76 or newer though; OBS v25 currently uses Chromium v75 and so is not yet compatible.
+* You connect two peers via TCP, instead of UDP, which will ensure there is no packet loss. This option is for more advanced users and requires a compatible TURN server (or VPN).  Please use your own TURN servers for this option if so, as the bandwidth costs can be quite high for me.
 * You can scale down the video while viewing with "&scale=50" to potentially reduce stutter and reduce the frequency of frame corruption.
-* You can add "&privacy" to the view links to improve the connection quality in some rare situations by forcing the TURN server to be used.
-* Normally the video should "fix itself" after a moment of so, but if not that is likely a bug in the browser used for decoding. If in OBS you can toggle the visibility of the element to try to trigger a resolution.
-* Connect over wired ETHERNET if possible and avoid wireless connections, including WiFi networks. DSL connections are also often quite poor. Do so for both OBS and the video-connected device for optimal results.
+* Normally the video should "fix itself" after a moment of so, but if not that is likely a bug in the browser used for decoding. If in OBS you can toggle the visibility of the element to try to trigger a resolution. I've also provided a "SEND KEYFRAME" button in the hidden stats menu that lets the publish do this from their end.
+* Mentioning this again, but connect over wired ETHERNET if possible and avoid wireless connections, including WiFi networks. DSL connections are also often quite poor. Do so for both OBS and the video-connected device for optimal results. Even 4G LTE is better than Wi-Fi in many cases.
 * Do not watch a 4K Netflix or Youtube video while streaming; it will increase network congestion and can cause packet loss and buffer-bloat.
 * If you have LOW QUALITY video, or low resolution or low bitrates, that perhaps can be adjusted. Please see below re: [bitrates and resolutions](#bnr)
-* Using the Electron Capture app or the newest release of Chrome may offer better performance than OBS, which uses a dated version of Chromium.
+* Ensure your computer and remote computer are not maxing out their CPU power. If they are, have them lower the resolution and bitrate.
 
 ## <a name="freezes"></a>Video freezes mid-stream
-If the stream *freezes* mid-stream (e.g., 15 or 30 minutes) in, that seems to be an issue quite a few people have had. New code has been added in hopes it will reduce how often that happens, but will continue until an auto-reconnecting feature can be implemented.
+If the stream *freezes* mid-stream (e.g., 15 or 30 minutes) in, that seems to be an issue quite a few people have had when on bad connections. New code has been added in hopes it will reduce how often that happens, but just refresh if this happens. OBS.Ninja should auto-refresh frozen streams on its own in most cases after a few second.
 
-With the perma-link option, there is a basic auto-reconnect, so maybe that will be enough.
+iOS users can only send video to 3 viewers at a time. After that, videos will start freezing or turning black.
 
 ## <a name="down"></a>Is the OBS.Ninja server down?
 The "O" in [OBS.Ninja](https://OBS.Ninja),in the top left, will go red as an indication that the client cannot talk to the OBS.Ninja server. It will *NOT* try to reconnect automatically, although that is a coming feature I will add eventually.
@@ -174,7 +200,9 @@ The video stream happens over a direct peer connection. This connection can be p
 
 Auto-reconnecting does depend on the server though.  When connected over a high quality LAN , two devices really shouldn't see their connection fail though, but if it happens often, please let me know.
 
-## <a name="screenshare"></a>Why can’t I screenshare from certain devices?
+There is a **backup** **server** at https://backup.obs.ninja  if the main OBS.Ninja does ever go down. 
+
+## <a name="screenshare"></a>Why can’t I screen-share from certain devices?
 The Screen sharing feature is highly dependent on the operating system of the device whose screen you are trying to capture.
 
 * Chrome browser used on a PC is most compatible, fully supporting screen sharing with audio.
@@ -182,23 +210,27 @@ The Screen sharing feature is highly dependent on the operating system of the de
 * Safari on iOS does not yet support it officially, although it does support it with the "technical builds" designed for developers. Until Apple officially supports, there isn't much I can do there easily.
 * Android does not support it and it is doubtful that it will in the near future.
 
-In either case, you can use Native mobile apps to solve this problem, but I have not made one yet to do so.  If I do, it won't be anytime soon.
+In either case, you can use Native mobile apps to solve this problem, but I have not made one yet to do so. 
 
-There are existing platform specific solutions solution available which provide this functionality using alternative protocols, (such RTMP), but they come with their own headaches, often with high latency and heavy processing overhead, and are outside the scope of this project.
+## <a name="screenshare-audio"></a>Why can't I capture an application's audio when screen-sharing?
+Chrome only supports audio capture from a TAB or from the DESKTOP.  If you would like to capture the audio from a desktop application, use VB Virtual Cable for Windows or Loopback for macOS.
+
+With VB Cable (Free), you can use Windows built-in "mixer" app to push the audio from the application to the virtual cable, and capture that into OBS or OBS.Ninja as needed.
+
+With macOS, Loopback makes capturing audio from an application easy, but it is a paid app.
+
+There are other methods and software alternatives out there to solving this problem.
 
 ## <a name="overconstrained"></a>I get “Overconstrained" Camera Error when using OBS.Ninja
 If you get an Overconstrained error, it typically means the webcam or camera device has settings that are not compatible with OBS.Ninja code. With every camera being different, and everyone wanting high-quality video, it's a game of whack-a-mole to address each specific instance.  
 
-However, my goal is to be compatible with as many devices as possible.  If you are encountering this error, and would like for it to be addressed, you can help me debug by providing the following information on one the community platforms.
-
-* Does [OBS.Ninja/old](https://OBS.Ninja/old) work for your device?
-* Does  work?
-* Please go to the following website, run it's test, and share the results with me. https://test.webrtc.org/ 
-* I'm interested in the detailed camera results as shown like: [https://imgur.com/POYazSI](https://imgur.com/POYazSI) You will notice that some resolutions are not supported. (Please select the camera you are having problems with from the menu there before running the test. You can also export the results, vs screen capping, but either works)
-* What browser are you using? Mobile, MacOS, or PC? What version?
-* What camera, webcam, HDMI capture card, or smartphone are you using? Are there any special frame rates resolution set?
-* If a smartphone, what orientation and what camera (Front/Rear)?
-* Are you using AUDIO or NO AUDIO device? If not using an audio device, perhaps that is causing an issue.
+Some ideas though:
+* You can  try unplugging and reconnecting the device, and then trying again
+* You can use a different browser: Chrome, Firefox, Opera, etc.
+* Do not try to specific a manual resolution; perhaps try the defaults
+* Do not use the camera in other applications at the same time
+* Try installing SnapCam or OBS virtual cam and try to select that; use it as an intermediary device.
+* Uninstall NDI Tools, as it sometimes can cause issues or conflicts
 
 ## <a name="lowframerate"></a>I am experiencing low frame rates
 _original issue thread: [Reddit: Low Frame Rates](https://www.reddit.com/r/OBSNinja/comments/g0jgqf/low_frame_rates/)_
@@ -208,42 +240,44 @@ There are several reasons you may be experiencing low frame rates, including:
 * If you are on MacOS using StreamLabs OBS, then the frame rates will be bad because of a bug in StreamLabs for Mac.
 * Try switching on "Enable Browser Source Hardware Acceleration" on in Advanced settings of OBS.
 * If you are using Cellular / 4G, then the quality of the video may be poor due to the TURN server being in the USA or overloaded.
-* If you are using Group Chat and have more than 2 or 3 people in a room than the frame rate may be low due bugs in the Group Chat.
-* Lights in your room are too dim
-* Resolution is set to high, so selecting a lower resolution might help
-* Your Internet may be very slow or unstable.
-* The video Codec may be causing issues; H264 vs VP9.
+* Lights in your room are too dim maybe; try to make your room much brighter
+* Resolution is set to high, so selecting a lower resolution might help. This is especially true for H264 streams.
+* Your Internet may be very slow or unstable. Try maybe Speedify.com and DO NOT use Wi-Fi.
+* Make sure your CPU is not running near 100%.  An overloaded computer or network will lag.
+* Lower the resolution of OBS Ninja; select "Smooth and Cool" or 640x360 during camera selection.
 
 Regardless, putting your own version of the HTML server up will not make it any faster.
 
 To debug what the issue is, determine if it is faster when going from Chrome tab to Chrome tab on the same computer. If not, then it is nothing to do with servers.
 
-If it is fast on your desktop, but slow on with mobile phone, then you can fix it maybe by deploying a TURN server closer to your own location.
 
-If you are using a Mac with StreamLabs, you might be better off using the <a href="https://github.com/steveseguin/electroncapture">Electron Capture app</a> instead. You can also try OBS v23 on macOS, but it is buggy and doesn't support audio capture. https://github.com/obsproject/obs-studio/releases/tag/23.2.1
+If you are using a Mac with StreamLabs, you might be better off using the <a href="https://github.com/steveseguin/electroncapture">Electron Capture app</a> instead. 
 
-You can also turn the lights on and lower the resolution of OBS Ninja; 640x360 is a 'fast' resolution.
 
 ## <a name="bnr"></a>How do I control bitrate/quality?
-You will soon be able to adjust the bitrate of the streams; to some extent at least. For those gaming, around 20-mbps on a local area network should be quite possible, or around 1080p30 for gaming.
 
-I'd recommend people still use the defaults still for gaming, which is set to 720p.
-The bitrate controls will be accessible initially by means of a URL parameter, along with width/height. Something like https://OBS.Ninja/beta/?view=yyyyy&bitrate=10000 will let the viewer request different bitrates. Obviously, if you try to force it to go higher than your connection can handle, you'll just see a loss of frame rate or corrupted video.
+The bitrate controls are accessible via a URL parameter, along with width/height. Something like https://OBS.Ninja/?view=yyyyy&bitrate=10000 will let the viewer request different bitrates. The value is in kilobits per second and the default bitrate is 2500.
+
+The viewer sets the bitrates generally, although you can set maximum allowed bitrates as the publisher of a stream. See the advanced settings in the wiki for more help here.
+
+Bitrate controls work best in Chromium-based browsers. Firefox and Safari have limited support.
+
+You can improve audio quality in the same way, by increasing the &audiobitrate, but you can get better results by just disabling noise and echo cancellation instead.
 
 ## <a name="persistent"></a>How do I set up a persistent stream that can be disconnected and reconnected, without generating a new URL?
 
 * If you connect with the "?push=xxxx" URL parameter set, you essentially are telling the system what you want the 'view=' ID to be.
 * As long as it is not already in use, you can publish to that 'view=' ID. If the connection fails and does not reconnect automatically, just refresh the page and it will try to connect again.
 * A 'push=' ID can be up to around 30-characters in length, so it gives you a way to label the stream for easier reference in OBS later.
-* Also there is a hack to create a reusable custom URL. If you open the the Generate Link box and then click on the Invite Link (just above the QR) to open it, you will get a link in the address bar that looks something like this: https://OBS.Ninja/?push=fH6iAk2, you can then manually change the code to something more memorable for you needs, like https://OBS.Ninja/?push=daves_obs_camera_1. Then you can use the custom link to add a camera or screenshare.
-* The best part of this is that you can put this custom link in your OBS or OBS Streamlab (the 'view=' version, aka https://OBS.Ninja/?view=daves_obs_camera_1 and reuse it as many times as you like, providing no one else creates the same link while you are not using it. This is very nice for setting up templates in OBS.
+* Also there is a hack to create a reusable custom URL. If you open the the Generate Link box and then click on the Invite Link (just above the QR) to open it, you will get a link in the address bar that looks something like this: https://OBS.Ninja/?push=fH6iAk2, you can then manually change the code to something more memorable for you needs, like https://OBS.Ninja/?push=davesOBScamear. Then you can use the custom link to add a camera or screenshare.
+* The best part of this is that you can put this custom link in your OBS or OBS Streamlab (the 'view=' version, aka https://OBS.Ninja/?view=davesOBScamear and reuse it as many times as you like, providing no one else creates the same link while you are not using it. This is very nice for setting up templates in OBS.
 
 ## <a name="blackborder"></a>There are black borders around the video in OBS.<br/>
 _original issue thread: [Reddit: Advice on adding to OBS](https://www.reddit.com/r/OBSNinja/comments/g1xyoi/advice_on_adding_to_obs/)_
 
 If a black border appears around the video, check that the custom CSS settings in the browser source has not been modified from the default setting:
 
-_body { background-color: rgba(0, 0, 0, 0); margin: 0px auto; overflow: hidden; }_
+    body { background-color: rgba(0, 0, 0, 0); margin: 0px auto; overflow: hidden; }
 
 If you changed the default CSS settings, then you'll need to change them back to get rid of any background.
 
