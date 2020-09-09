@@ -17,4 +17,7 @@
 * [How do I obfuscate (hide) the URL parameters for guest links?](http://invite.cam/)
 * [How do I add automatic Closed-Captioning to OBS?](https://caption.ninja)
 * [How to deploy your own TURN (relay) server](https://github.com/steveseguin/obsninja/blob/master/turnserver.md)
+* [See your camera's max resolution limit, and if it supports manual focus/zoom](https://obs.ninja/supports)
+* [Test your Internet connection quality with a video-echo test, here](https://obs.ninja/speedtest)
+
 
