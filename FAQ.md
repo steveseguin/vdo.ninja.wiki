@@ -220,7 +220,7 @@ To debug what the issue is, determine if it is faster when going from Chrome tab
 
 If it is fast on your desktop, but slow on with mobile phone, then you can fix it maybe by deploying a TURN server closer to your own location.
 
-If you are using a Mac with StreamLabs, you can try OBS v23 instead, and that should be faster. Sometimes this issue occurs on StreamLabs for Windows even, and I suspect it's a hardware decoder issue. Try on a different computer in this case. https://github.com/obsproject/obs-studio/releases/tag/23.2.1
+If you are using a Mac with StreamLabs, you might be better off using the <a href="https://github.com/steveseguin/electroncapture">Electron Capture app</a> instead. You can also try OBS v23 on macOS, but it is buggy and doesn't support audio capture. https://github.com/obsproject/obs-studio/releases/tag/23.2.1
 
 You can also turn the lights on and lower the resolution of OBS Ninja; 640x360 is a 'fast' resolution.
 
@@ -253,34 +253,27 @@ Also, ideally the width/height in OBS Browser source should be the same aspect r
 # <a name="platform"></a>Platform Specific Issues
 
 ## <a name="MacOS"></a>Mac OS
-There are currently several known issues with using [OBS.Ninja](https://OBS.Ninja) on macOS.  Some of these issues are beyond the scope and control of [OBS.Ninja](https://OBS.Ninja) and require changes to be made to macOS or Chromium (CEF) itself.  As described below, there are specific work arounds for some issues, and recent developments in the MacOS which are helping to resolve these issues.  
+There are currently several known issues with using [OBS.Ninja](https://OBS.Ninja) on macOS.  Some of these issues are beyond the scope and control of [OBS.Ninja](https://OBS.Ninja) and require changes to be made to macOS or Chromium (CEF) itself. These issues are well-known and are being tracked by the community, but they are not within the control of OBS.Ninja to fix at this time.
 
-In the interim, a possible workaround for *some* macOS users is to use OBS v23, rather than the most recent release. 
-https://github.com/obsproject/obs-studio/releases/tag/23.2.1
+You can track progress on this macOS issue here:[https://github.com/obsproject/obs-browser/issues/209](https://github.com/obsproject/obs-browser/issues/209).  The Chrome embedded team needs to push a patch, and until they do, OBS on Mac is broken.
 
-V23 doesn't support native sound capture though, and crashes on newer macOS versions, but you can see the following comment on how to use it still:
+In the interim, a possible workaround for *some* macOS users is to use <a href="https://github.com/obsproject/obs-studio/releases/tag/23.2.1">OBS v23 for macOS</a>, rather than the most recent release. I can't recommend it any more though, as it doesn't support native sound capture and crashes on newer macOS systems. (<a href="https://github.com/steveseguin/electroncapture/issues/21"> How to use OBS v23 on macOS /w OBSN </a>)
 
-(<a href="https://github.com/steveseguin/electroncapture/issues/21"> How to use OBS v23 on macOS /w OBSN </a>)
-
-For the vast majority of macOS users, I do recommend using the Electron Capture app instead: https://github.com/steveseguin/electroncapture
+As such, for the vast majority of macOS users, I recommend instead using the Electron Capture app instead: <a href="https://github.com/steveseguin/electroncapture">https://github.com/steveseguin/electroncapture</a>. Follow the link for instructions and files. This is the solution most macOS users go with while the bug within OBS for macOS exists.
 
 ### <a name="macaudio"></a>How to capture audio on Mac?
-Everything is being done to provide this capability.  However,  this limitation is a function of how macOS and Chrome cooperate; it is mostly out of my control at this time.
 
-As a workaround, I would suggest macOS users install and use the provided Window-capturing app for this purpose: https://github.com/steveseguin/electroncapture
-
-You can try to use OBS v23, with an audio loop back plugin to capture the audio recording, but it isn't ideal. 
-
-Regardless, you'll still need virtual audio loopback tools, that turn your audio OUTPUT into an audio INPUT for OBS.  Some options include:
+To capture audio on macOS at present you'll need a virtual audio cable; something to loopback the audio-output back into the system as an input source. Some software options include:
 
 * Blackhole (Free) - https://existential.audio/blackhole/
-* iShowYou - https://obsproject.com/forum/resources/os-x-capture-audio-with-ishowu-audio-capture.505/
-* Soundflower (old) - https://rogueamoeba.com/freebies/soundflower/
 * Loopback (fantastic, but $$) - https://rogueamoeba.com/loopback/ or https://rogueamoeba.com/audiohijack/ (untested)
+* iShowYou - https://obsproject.com/forum/resources/os-x-capture-audio-with-ishowu-audio-capture.505/
+* Soundflower (old, but supports multi-channel) - https://rogueamoeba.com/freebies/soundflower/
 
-You can track progress on this OBS for macOS issue here:[https://github.com/obsproject/obs-browser/issues/209](https://github.com/obsproject/obs-browser/issues/209).  The Chrome embedded team needs to push a patch, and until they do, OBS on Mac is broken. StreamLabs Beta for MacOS *may* also work, but the video will be choppy on most computers, so it's not a great solution. I assume this is due to the lack of hardware acceleration.
 
-Another solution is to either run Bootcamp on your Apple device, or use the cloud to host OBS remotely. Here is an example of a pay-by-the-hour cloud server you can rent for a few dollars: https://console.cloud.google.com/marketplace/details/nvidia/nvidia-gaming-windows-server-2019  It works great, but takes some time to setup.  You can also use Paperspace or AWS Workstations as a remote Windows options. You'll want a machine with a dozen or more vCPU cores, or a system with an Nvidia GPU.
+Another solution is to either run Bootcamp on your Apple device, or use the cloud to host OBS remotely.
+
+Here is an example of a pay-by-the-hour cloud server you can rent for a few dollars: https://console.cloud.google.com/marketplace/details/nvidia/nvidia-gaming-windows-server-2019  It works great, but takes some time to setup for novices. You can also use Paperspace or AWS Workstations as a remote Windows options; Paperspace is easier to get going with. When picking a VM to use, you'll want a machine with a dozen or more vCPU cores, and/or a system with an Nvidia GPU.  A GPU works quite well to accelerate RTMP video encoding and OBS.Ninja video decoding.
 
 ## <a name="ios"></a>iOS 
 iOS users, please upgrade your iOS to at least v13.4.  (There is a bug in 13.3 that can cause the camera to not load sometimes.)
