@@ -15,6 +15,6 @@
 * [How to share a Screen AND a webcam at the SAME time](https://docs.google.com/document/d/e/2PACX-1vTBBGShOJFdzcvRmcu0fxgzJYytfsjyQ5kTopJaNGH2r7wJp3qAtAFexdTYAEzWnqiRsaGUIVO4i0py/pub)
 * [How to Improve Streaming performance and reliability with a Speedify](https://support.speedify.com/article/725-how-to-improve-streaming-via-obs-with-speedify)
 * [How do I obfuscate (hide) the URL parameters for guest links?](http://invite.cam/)
-* [How do I add automatic Closed-Captioning to OBS?](https://obs.ninja/speechin)
+* [How do I add automatic Closed-Captioning to OBS?](https://caption.ninja)
 * [How to deploy your own TURN (relay) server](https://github.com/steveseguin/obsninja/blob/master/turnserver.conf)
 
