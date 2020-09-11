@@ -67,3 +67,4 @@
 * [How to deploy your own TURN (relay) server](https://github.com/steveseguin/obsninja/blob/master/turnserver.md)
 * [See your camera's max resolution limit, and if it supports manual focus/zoom](https://obs.ninja/supports)
 * [Test your Internet connection quality with a video-echo test, here](https://obs.ninja/speedtest)
+* [How to stream 4K video using OBS.Ninja](https://docs.google.com/document/d/e/2PACX-1vSx8NGDDOEnsOJPwvFneq2O1vVe5xNOFbwPbsYFkz3v_TisoBeZ57siYgmcQGLti1mCsByqSsmmmkHY/pub)
