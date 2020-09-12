@@ -32,7 +32,7 @@
 * [I get "Overconstrained" camera error when using OBS.ninja](https://github.com/steveseguin/obsninja/wiki/FAQ#overconstrained)
 * [I am experiencing low frame rate](https://github.com/steveseguin/obsninja/wiki/FAQ#lowframerate)
 * [How do I control bitrate/quality?](https://github.com/steveseguin/obsninja/wiki/FAQ#bnr)
-* [Autoplay Doesn't work in Chrome or VMix v77](https://github.com/steveseguin/obsninja/wiki/FAQ#auto-play-doesnt-work-in-chrome-or-vmix-v77)
+* [Autoplay Doesn't work in Chrome or VMix v77](https://github.com/steveseguin/obsninja/wiki/FAQ#autoplay-doesnt-work-in-chrome-or-vmix-v77)
 * [How do I set up a persistent stream that can be disconnected and reconnected, without generating a new URL?](https://github.com/steveseguin/obsninja/wiki/FAQ#persistent)
 * [There are black borders around the video in OBS.](https://github.com/steveseguin/obsninja/wiki/FAQ#blackborder)
 ### [Fail-Safes and Backup options offered by OBS.Ninja](https://github.com/steveseguin/obsninja/wiki/When-things-don't-work---Fail-safes-and-backups)
