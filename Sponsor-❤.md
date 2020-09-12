@@ -6,4 +6,6 @@ While GitHub Sponsors is the preferred way to donate, there is also [PayPal](htt
 
 If you do sponsor Steve, be sure to let him know on Discord so he can thank you personally; he will also provide you access to a Sponsors-only Discord channel if you do.
 
-Another way to contribute to OBS.Ninja is via user feedback and suggestions; both are highly-valued as well. Spreading the word of OBS.Ninja to those who may find it useful is also greatly appreciated. Community involvement, such as helping to support other users, writing user-guides, and even showcasing what you've made with OBS.Ninja is also appreciated. Thank you
+Another way to contribute to OBS.Ninja is via user feedback and suggestions; both are highly-valued as well. Spreading the word of OBS.Ninja to those who may find it useful is also greatly appreciated. Community involvement, such as helping to support other users, writing user-guides, and even showcasing what you've made with OBS.Ninja is also appreciated.
+
+Thank you
