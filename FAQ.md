@@ -260,7 +260,7 @@ Since 2017, Browsers have required users "interact" with a website in some way b
 
 In OBS and the Electron Capture app, auto-play is allowed. 
 
-VMix v77 does not support auto-play, which must be an oversight on their behalf. A complaint has been filed; add on your own complaint for them here: https://forums.vmix.com/posts/t22181-CEF-V77-browser-setting
+VMix v77 does not support auto-play, which must be an oversight on their behalf... right?? haha. A complaint has been filed regardless; voice your own request for the feature here: https://forums.vmix.com/posts/t22181-CEF-V77-browser-setting
 
 ## <a name="bnr"></a>How do I control bitrate/quality?
 
