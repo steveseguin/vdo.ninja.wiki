@@ -253,7 +253,7 @@ To debug what the issue is, determine if it is faster when going from Chrome tab
 
 If you are using a Mac with StreamLabs, you might be better off using the <a href="https://github.com/steveseguin/electroncapture">Electron Capture app</a> instead. 
 
-## <a name="autoplay-not-working"></a>Auto-play doesn't work in Chrome or Vmix v77
+## <a name="autoplay-not-working"></a>Autoplay doesn't work in Chrome or Vmix v77
 _original issue thread: [GitHub: Issue 316](https://github.com/steveseguin/obsninja/issues/316)_
 
 Since 2017, Browsers have required users "interact" with a website in some way before videos will be allowed to auto-play. You can modify Chrome to allow for auto-play, but it's not super easy to do.
