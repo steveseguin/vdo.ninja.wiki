@@ -101,6 +101,8 @@ _Forces TURN relay server into use._
   * Can potentially reduce packet loss with some guests on bad connections
   * Has the advantage of hiding your IP address from peers.
 * You can deploy your own TURN server if intending to use this feature a lot. Instructions are [here.](https://github.com/steveseguin/obsninja/blob/master/turnserver.md)
+* Please feel free to donate to OBS.Ninja to help support the provided TURN servers.
+* Current TURN servers are deployed in North America and Germany. TCP/UDP on port 443.
 
 **&ln={language code}** <br/>
 _Sets the language specific interface_
