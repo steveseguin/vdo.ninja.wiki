@@ -89,13 +89,18 @@ _allows remote operation of the zoom feature on Android devices_
 * Remote focus MAY also work as well by holding CTRL (or Command) while using the mouse wheel
 * https://obs.ninja/supports will show whether your browser and default camera supports focus/zoom.
 
-**&privacy** <br/>
-_Forces the TURN server into use._
-
-* Has the advantage of hiding your IP address from peers.
-* In some cases it can improve video quality and reliability; in others it can make things worse.
-* I would strongly advise against using this unless absolutely needed.
-* Please note that I'd recommend you deploy your own TURN server onto Google's Cloud platform if you intend to make use of this feature. Instructions are [here](https://github.com/steveseguin/obsninja/blob/master/turnserver.conf)
+**&relay** <br/>
+_aliases: private, privacy_
+_Forces TURN relay server into use._
+* Forcing relay mode is provided for testing and emergency purposes
+* Using the relay mode Will increase latency; sometimes by a lot. 
+* Alternatives to relay mode include:
+  * Using wired Ethernet instead of Wi-Fi will also reduce packet loss.
+  * A VPN service, like Speedify, will likely be better than using a TURN server.
+* Uses of relay mode include:
+  * Can potentially reduce packet loss with some guests on bad connections
+  * Has the advantage of hiding your IP address from peers.
+* You can deploy your own TURN server if intending to use this feature a lot. Instructions are [here.](https://github.com/steveseguin/obsninja/blob/master/turnserver.md)
 
 **&ln={language code}** <br/>
 _Sets the language specific interface_
