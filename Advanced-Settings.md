@@ -105,8 +105,8 @@ _Sets the language specific interface_
 
 You can contribute or update translations [here](https://github.com/steveseguin/obsninja/tree/master/translations)
 
-**&icefilter=tcp** <br/>
-_Filters out ICE candidates that do not include the string "tcp"_
+**&icefilter={some word, such as: tcp, udp, or host}** <br/>
+_Filters out ICE candidates that do not include the specified word in the candidate string.
 * Added for advanced use-cases and testing purposes
 
 **&nocursor** <br/>
