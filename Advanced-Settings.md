@@ -219,6 +219,7 @@ _A single easy value that is less strict than resolution and bitrates
   * **2** is about 360p30, but may vary depending on hardware
 
 **&videodevice={0 or 1}** <br/>
+_aliases: vdevice, vd_<br />
 _Pre-configures the selected video device_
 * 1 will auto-select the default video camera. No option to change it will be allowed.
 * 0 will disable the video camera automatically. No option to change it during setup is provided.
@@ -226,6 +227,7 @@ _Pre-configures the selected video device_
 * Useful for helping a remote guest skip-past the complex setup of their camera/audio.
 
 **&audiodevice={0 or 1}** <br/>
+_aliases: adevice, ad_<br />
 _Pre-configures the selected audio device_
 * 1 will auto-select the default audio. No option to change it will be allowed.
 * 0 will disable audio source automatically. No option to change it during setup is provided.
@@ -246,6 +248,7 @@ _Hides the OBS.Ninja-branded header bar_
 
 
 **&autostart** <br/>
+_aliases: autojoin, aj, as_<br />
 _Auto starts when the camera/audio device is ready_
 * Useful for helping a remote guest skip-past the complex setup of their camera/audio.
 
