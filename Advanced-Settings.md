@@ -10,7 +10,7 @@ The viewer and the publisher each play their own role in determining the qualiti
 
 You can customize the playback of videos by added parameters to the OBS.Ninja URL links, along with many other aspects. OBS.Ninja is highly flexible in this regard, letting you achieve your desired outcome without needing to code and without additional software.
 
-For example, https://obs.ninja/?view=xxxxxxx, could be amended to https://obs.ninja/?view=xxxxxxx&bitrate=500, which will target a video bitrate of 500-kbps. Set the bitrate to whatever you want though; OBS.Ninja imposes no limits in this case.
+For example, https://obs.ninja/?view=xxxxxxx, could be amended to https://obs.ninja/?view=xxxxxxx&bitrate=500, which will target a video bitrate of 500-kbps.
 
 Multiple parameters can be appended together by using the separating charater "&".<br/>
 _example: http://obs.ninja/?view=xxxxxxx&bitrate=500&stereo=1_
