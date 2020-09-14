@@ -22,9 +22,14 @@ _These options apply for both viewers or publishers of a stream_
 
 **&roomid={value}** <br/>
 _aliases: room, r_<br />
-_Sets a room id_
+_Sets a room id for the session to join_
 
-* Useful for the auto-mixing videos in OBS
+* Rooms broadcast to all participants who has joined and chat messages
+* Rooms are complemented by the &director={value} function. Directors can have oversight of a room
+* Rooms limit the viewing bitrate that guests of a room can request. OBS does not have these viewing limits though.
+* Rooms have no forced limit on the number of guests allowed, but practically 10 is about the limit I'd recommend.
+* &showonly=xxx and &roombitrate=0 can be used to help increate the capacity of rooms to 30 or more. (1-video only or audio-only)
+* An alternative to a &room is a _faux-room_, which can be done with: _?push=aaa&view=bbb,ccc,ddd_
 
 **&password={some-password}** <br/>
 _Sets a password to view a stream or to join a room._
