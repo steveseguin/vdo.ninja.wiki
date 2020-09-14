@@ -90,7 +90,7 @@ _allows remote operation of the zoom feature on Android devices_
 * https://obs.ninja/supports will show whether your browser and default camera supports focus/zoom.
 
 **&relay** <br/>
-_aliases: private, privacy_
+_aliases: private, privacy_<br />
 _Forces TURN relay server into use._
 * Forcing relay mode is provided for testing and emergency purposes
 * Using the relay mode Will increase latency; sometimes by a lot. 
