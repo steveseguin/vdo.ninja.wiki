@@ -265,10 +265,10 @@ _Disables Webcam-sharing as an option_
 
 **&roombitrate={bitrate in kbps}** <br/>
 _Limits any guest viewer in the group chat room from pulling the video stream at more than the specified bitrate value_
-* Default is already 1200kbps
-* Does not impact what the director links or the OBS/Scene links can pull.
+* Does not impact what the director see and does not limit the quality of what OBS has access to.
 * If set to 0, then it disables access to your video for other guests in a group room.
-* This is like _maxvideobitrate_, but _roombitrate _only applies to fellow group room guests.
+* This is like _maxvideobitrate_, but _roombitrate_ only applies to fellow group room guests.
+* Default is already 1200-kbps; no point going higher than that.
 
 **&maxvideobitrate={bitrate in kbps}** <br/>
 _aliases: maxbitrate, mvb_<br />
