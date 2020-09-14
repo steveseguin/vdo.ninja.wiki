@@ -100,7 +100,7 @@ _Forces the TURN server into use._
 **&ln={language code}** <br/>
 _Sets the language specific interface_
 
-* Languages currently available are <br/>
+* Some of the Languages available are <br/>
   * English (default) = en <br/>
   * Russian = ru <br/>
   * French = fr <br/>
