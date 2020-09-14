@@ -36,7 +36,7 @@ _Sets a password to view a stream or to join a room._
 * Please use alphanumeric-characters only; spaces or other characters may cause the mechanism to fail.
 * Passwords are CASE-SENSITIVE; mobile users should watch-out for auto-capitalization when entering them.
 
-**&stereo={0,1,2,3}** <br/>
+**&stereo={0,1,2,3,4}** <br/>
 _aliases: s, proaudio_<br />
 _Sets the audio mode to stereo and changes default audio settings_
 
@@ -44,6 +44,7 @@ _Sets the audio mode to stereo and changes default audio settings_
 * **1** enables it for both push and view (if used on both links),
 * **2** enables it just for viewing requests and not publishing requests.
 * **3** enables it for just publishing requests and not viewing requests.
+* **4** enables 5.1-multichannel audio support (Experimental and may require a Chrome flag to be set).
 
 * The viewer AND the listener of a stream both to enable Stereo for two-channel audio to function.
 * If stereo is enabled:
@@ -62,8 +63,10 @@ _Maximum packet size of audio in ms. 60ms is common. 30ms is reasonable.
 **&minptime={60}** <br/>
 _Minimum packet size of audio in ms. 10ms is lowest that you can set.
 
-**&vbr={60}** <br/>
+**&vbr** <br/>
 _Sets the audio bitrate to be variable, instead of constant, but only when an audio bitrate is specified.
+* By default, Chrome uses a variable bitrate of around 30-kbps.
+* When manually specifying a bitrate, Chrome keeps the audio bitrate pretty constant, even if VBR is turned on.
 
 **&obsoff** <br/>
 _aliases: oo_<br />
