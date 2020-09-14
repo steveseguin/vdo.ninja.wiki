@@ -56,6 +56,15 @@ _Sets the audio mode to stereo and changes default audio settings_
 * If the parameter is used, but left without a value, it is assumed to be set as "1".
 * If the parameter is not used, the default is assumed to be "0"
 
+**&maxptime={60}** <br/>
+_Maximum packet size of audio in ms. 60ms is common. 30ms is reasonable.
+
+**&minptime={60}** <br/>
+_Minimum packet size of audio in ms. 10ms is lowest that you can set.
+
+**&vbr={60}** <br/>
+_Sets the audio bitrate to be variable, instead of constant, but only when an audio bitrate is specified.
+
 **&obsoff** <br/>
 _aliases: oo_<br />
 _Disable the tally light effects; can be applied to both viewer or pubilsher.
@@ -117,6 +126,7 @@ _Inverts the video so it is the mirror reflection_
 * If no parameter is added, preview video is mirrored only (excluding rear cameras and OBS Virtualcam/NDI)
 * If 1, then mirroring is forced for all videos.
 * If 2, then the entire screen is mirrored, including text/UI.
+_Mirroring does not work if using the native full-screen button. Try F11 or the Electron Capture app to hide the browser menu instead._
 
 **&flip** <br/>
 _Inverts the video so it is upside down _
@@ -205,9 +215,18 @@ _Pre-configures the selected audio device_
 * It can be changed after the connection has been established though
 * Useful for helping a remote guest skip-past the complex setup of their camera/audio.
 
+**&mute** <br/>
+_aliases: muted_<br />
+_Starts with the microphone muted by default_
+
 **&nopreview** <br/>
 _disables the local self video preview_
 * If you don't want to see yourself when in a group chat, this will hide your video.
+
+**&hidemenu** <br/>
+_Hides the OBS.Ninja-branded header bar_
+* Useful for making videos larger for guests by freeing up space
+
 
 **&autostart** <br/>
 _Auto starts when the camera/audio device is ready_
@@ -301,7 +320,7 @@ _aliases: na_<br />
 _delivers video only streams; audio playback is disabled_
 
 **&novideo={xxx,yyy}** <br>
-_aliases: nv_<br />
+_aliases: nv, showonly_<br />
 _Disables all video playback on the local computer, except for any stream ID that is listed_
 * Useful for reducing the CPU and network load on other connect peers if voice-chat is sufficient.
 * Join a group-room as audio-only, to limit load on the guests
