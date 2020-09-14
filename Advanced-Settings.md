@@ -123,12 +123,13 @@ _Hides many of the UI elements and pop-ups that may cause unwanted visual elemen
 **&hideheader** <br/>
 _Hides just the top header-bar. This could be useful for hiding OBSN branding or for IFRAME use-case applications_
 
-**&mirror={0,1,2}** <br/>
+**&mirror={0,1,2,3}** <br/>
 _Inverts the video so it is the mirror reflection_
 * If 0, then no mirroring takes place.
 * If no parameter is added, preview video is mirrored only (excluding rear cameras and OBS Virtualcam/NDI)
-* If 1, then mirroring is forced for all videos.
-* If 2, then the entire screen is mirrored, including text/UI.
+* If 1, inverts the default. Local previews are not mirrored, but guests are mirrored.
+* If 2, then mirroring is forced for all videos.
+* If 3, is the same as default, except the entire website is mirrored, including text (useful for teleprompters?)
 <br/><br/>
 * Mirroring does not work if using the browser's native video full-screen button. <br/>
 * Try F11 or the Electron Capture app (right-click->Fullscreen) to hide the browser menu instead.<br/>
