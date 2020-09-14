@@ -45,7 +45,6 @@ _Sets the audio mode to stereo and changes default audio settings_
 * **2** enables it just for viewing requests and not publishing requests.
 * **3** enables it for just publishing requests and not viewing requests.
 * **4** enables 5.1-multichannel audio support (Experimental and may require a Chrome flag to be set).
-
 * The viewer AND the listener of a stream both to enable Stereo for two-channel audio to function.
 * If stereo is enabled:
   * It disables all audio enhancements and effects when publishing.
