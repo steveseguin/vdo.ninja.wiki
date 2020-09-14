@@ -3,23 +3,25 @@ Jump to:
 * [Parameters for just Viewers](#viewers-obs-link-options)
 * [Parameters for just Senders](#source-side-options)
 
+OBS.Ninja is a tool that can be seen as a mediator, negotiating a connection between a remote device and the host device (such as where OBS resides).   There are generally two links involved; one to push and one to pull, although they can do both at the same time. The viewer and the publisher each play their own role in determining the qualities of a stream, so likewise each side has its own set of parameters available to it. The following guide details the options, syntax, values, and general use of available settings/parameters, organized into two sections based on whether you are publishing a stream or viewing a stream.
 
 ## <a name="urlparameters"></a> Passing parameters via the URL to achieve your desired stream settings
 
-Customizing the stream to be used by OBS can be directly achieved by passing parameters appended onto the URL provided by OBS.Ninja. 
+You can customize the playback of videos by added parameters to the OBS.Ninja URL links, along with many other aspects. OBS.Ninja is highly flexible in this regard, letting you achieve your desired outcome without needing to code and without additional software.
 
-For example, https://obs.ninja/?view=xxxxxxx, could be amended to https://obs.ninja/?view=xxxxxxx&bitrate=500 to target a video bitrate of 500-kbps.
+For example, https://obs.ninja/?view=xxxxxxx, could be amended to https://obs.ninja/?view=xxxxxxx&bitrate=500, which will target a video bitrate of 500-kbps. Set the bitrate to whatever you want though; OBS.Ninja imposes no limits in this case.
 
-Multiple parameters can be appended with the use of the separating charater "&".<br/>
+Multiple parameters can be appended together by using the separating charater "&".<br/>
 _example: http://obs.ninja/?view=xxxxxxx&bitrate=500&stereo=1_
 
-You can do some rather powerful combos, too, such as publish a video while also viewing multiple others.<br/>
+You can do some rather powerful combos, such as publish a video while also viewing multiple others videos. OBS.Ninja will auto-mix the videos together into a single layout for you.<br/>
 _example: http://obs.ninja/?push=aaa&view=bbb,ccc,ddd_
 
-Stream ID values (ie: aaa, bbb, etc) can be manually created and reused; use &push=STREAMID to publish a video and &view=STREAMID to remotely view it.
-A stream ID of your choice just needs to be less than 31-characters long and be AlphaNumeric-only. A stream ID must also not already be in active use.
+You might notice the Stream ID values I'm using (ie: aaa, bbb, etc); these can be manually created and reused. Use &push=STREAMID to publish a video and &view=STREAMID to remotely view it. If you don't manually specify a stream ID, OBS.Ninja will typically generate one for you.
 
-OBS.Ninja is a tool that can be seen as a mediator, negotiating a connection between a remote device and the host device (such as where OBS resides).   There are generally two links involved; one to push and one to pull, although they can do both at the same time. The viewer and the publisher each play their own role in determining the qualities of a stream, so likewise each side has its own set of parameters available to it. The following guide details the options, syntax, values, and general use of available settings/parameters, organized into two section based on the relevant side of the equation.
+To make up a valid stream ID of your own though, choose something with less than 31-characters of length and ensure it's AlpHaNuMerIc-only. A stream ID must also not already be in active use, else you will be provided with an error.
+
+
 
 ## General options
 _These options apply for both viewers or publishers of a stream_
