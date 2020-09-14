@@ -13,9 +13,13 @@ For example, https://obs.ninja/?view=xxxxxxx, could be amended to https://obs.ni
 Multiple parameters can be appended with the use of the separating charater "&".<br/>
 _example: http://obs.ninja/?view=xxxxxxx&bitrate=500&stereo=1_
 
-While this is happening to some degree for every stream created, most of this functionality is based on defaults and is transparent to the casual user, as it is handled by the interface.  The casual user is only exposed to the resulting link which can copied to, or dragged into OBS.  However, advanced users may find it useful to manipulate the URL directly for testing purposes or to achieve specific complex results.  
+You can do some rather powerful combos, too, such as publish a video while also viewing multiple others.<br/>
+_example: http://obs.ninja/?push=aaa&view=bbb,ccc,ddd_
 
-OBS.Ninja is a tool that can be seen as a mediator, negotiating a connection between a remote device and the host device (where OBS resides) which will ultimately use the resulting link.  Each side of the equation plays a role in determining the qualities of the stream, so likewise each side has its own set of parameters available to it.  The following guide details the options, syntax, values, and general use of available and planned parameters, organized into two section based on the relevant side of the equation.
+Stream ID values (ie: aaa, bbb, etc) can be manually created and reused; use &push=STREAMID to publish a video and &view=STREAMID to remotely view it.
+A stream ID of your choice just needs to be less than 31-characters long and be AlphaNumeric-only. A stream ID must also not already be in active use.
+
+OBS.Ninja is a tool that can be seen as a mediator, negotiating a connection between a remote device and the host device (such as where OBS resides).   There are generally two links involved; one to push and one to pull, although they can do both at the same time. The viewer and the publisher each play their own role in determining the qualities of a stream, so likewise each side has its own set of parameters available to it. The following guide details the options, syntax, values, and general use of available settings/parameters, organized into two section based on the relevant side of the equation.
 
 ## General options
 _These options apply for both viewers or publishers of a stream_
