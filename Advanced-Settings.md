@@ -28,7 +28,7 @@ _Sets a room id for the session to join_
 * Rooms are complemented by the &director={value} function. Directors can have oversight of a room
 * Rooms limit the viewing bitrate that guests of a room can request. OBS does not have these viewing limits though.
 * Rooms have no forced limit on the number of guests allowed, but practically 10 is about the limit I'd recommend.
-* &showonly=xxx and &roombitrate=0 can be used to help increate the capacity of rooms to 30 or more. (1-video only or audio-only)
+* &showonly=xxx and &roombitrate=0 can be used to help increase the capacity of rooms to 30 or more.
 * An alternative to a &room is a _faux-room_, which can be done with: _?push=aaa&view=bbb,ccc,ddd_
 
 **&password={some-password}** <br/>
