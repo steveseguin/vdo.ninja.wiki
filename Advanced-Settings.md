@@ -126,7 +126,9 @@ _Inverts the video so it is the mirror reflection_
 * If no parameter is added, preview video is mirrored only (excluding rear cameras and OBS Virtualcam/NDI)
 * If 1, then mirroring is forced for all videos.
 * If 2, then the entire screen is mirrored, including text/UI.
-_Mirroring does not work if using the native full-screen button. Try F11 or the Electron Capture app to hide the browser menu instead._
+<br/>
+* Mirroring does not work if using the browser's native video full-screen button. 
+* Try F11 or the Electron Capture app (right-click->Fullscreen) to hide the browser menu instead.
 
 **&flip** <br/>
 _Inverts the video so it is upside down _
