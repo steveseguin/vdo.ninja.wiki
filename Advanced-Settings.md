@@ -18,7 +18,7 @@ _example: http://obs.ninja/?view=xxxxxxx&bitrate=500&stereo=1_
 You can do some rather powerful combos, such as publish a video while also viewing multiple others videos. OBS.Ninja will auto-mix the videos together into a single layout for you.<br/>
 _example: http://obs.ninja/?push=aaa&view=bbb,ccc,ddd_
 
-You might notice the Stream ID values I'm using (ie: aaa, bbb, etc); these can be manually created and reused. Use &push=STREAMID to publish a video and &view=STREAMID to remotely view it. If you don't manually specify a stream ID, OBS.Ninja will typically generate one for you.
+You might notice the Stream ID values I'm using (ie: aaa, bbb, etc); these can be manually created and reused. Use &push=STREAMID to publish a video and &view=STREAMID to remotely view it. If you don't manually specify a stream ID, OBS.Ninja will sometimes generate one for you.
 
 To make up a valid stream ID of your own though, choose something with less than 31-characters of length and ensure it's AlpHaNuMerIc-only. A stream ID must also not already be in active use, else you will be provided with an error.
 
