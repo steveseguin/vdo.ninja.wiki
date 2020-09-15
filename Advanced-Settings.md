@@ -16,11 +16,11 @@ For example, https://obs.ninja/?view=xxxxxxx, could be amended to https://obs.ni
 
 Multiple parameters can be appended together by using the separating charater "&".<br/>
 ```
-_example: http://obs.ninja/?view=xxxxxxx&bitrate=500&stereo=1_
+example: http://obs.ninja/?view=xxxxxxx&bitrate=500&stereo=1
 ```
 You can do some rather powerful combos, such as publish a video while also viewing multiple others videos. OBS.Ninja will auto-mix the videos together into a single layout for you.<br/>
 ```
-_example: http://obs.ninja/?push=aaa&view=bbb,ccc,ddd_
+example: http://obs.ninja/?push=aaa&view=bbb,ccc,ddd
 ```
 You might notice the Stream ID values I'm using (ie: aaa, bbb, etc); these can be manually created and reused. Use &push=STREAMID to publish a video and &view=STREAMID to remotely view it. If you don't manually specify a stream ID, OBS.Ninja will sometimes generate one for you.
 
