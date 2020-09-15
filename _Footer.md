@@ -1,0 +1,1 @@
+![](https://github.com/steveseguin/obsninja/raw/master/images/icon.png)
