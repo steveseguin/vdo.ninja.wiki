@@ -11,9 +11,8 @@ The following guide details the options, syntax, values, and general use of thes
 ## <a name="urlparameters"></a> Passing parameters via the URL to achieve your desired stream settings
 
 You can customize the playback of videos by added parameters to the OBS.Ninja URL links, along with many other aspects. OBS.Ninja is highly flexible in this regard, letting you achieve your desired outcome without needing to code and without additional software.
-```
+
 For example, https://obs.ninja/?view=xxxxxxx, could be amended to https://obs.ninja/?view=xxxxxxx&bitrate=500, which will target a video bitrate of 500-kbps.
-```
 
 Multiple parameters can be appended together by using the separating charater "&".<br/>
 ```
