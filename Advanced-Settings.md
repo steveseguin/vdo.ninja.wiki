@@ -3,9 +3,11 @@ Jump to:
 * [Parameters for just Viewers](#viewers-obs-link-options)
 * [Parameters for just Senders](#source-side-options)
 
-OBS.Ninja is a tool that can be seen as a mediator, negotiating a connection between a publishing device and a viewing device (such as OBS).   There are generally two links involved; one to push (publish) and one to pull (view), although links can be made to do both at the same time. 
+OBS.Ninja is a tool that can be seen as a mediator, negotiating a direct connection between a publishing device and a viewing device (such as OBS). There are generally two links involved; one to push (publish) and one to pull (view), although links can be made to do both at the same time. 
 
-The viewer and the publisher each play their own role in determining the qualities of a stream, so likewise each side has its own set of parameters available to it. The following guide details the options, syntax, values, and general use of available settings/parameters, organized into three sections.
+The viewer and the publisher each play their own role in determining the qualities of a stream, so likewise each side has its own set of parameters available to them. A publisher can have multiple viewers access their video stream, with each viewer having the ability to customize the quality of the stream they receive. 
+
+The following guide details the options, syntax, values, and general use of these available settings/parameters; organized into three sections.
 ## <a name="urlparameters"></a> Passing parameters via the URL to achieve your desired stream settings
 
 You can customize the playback of videos by added parameters to the OBS.Ninja URL links, along with many other aspects. OBS.Ninja is highly flexible in this regard, letting you achieve your desired outcome without needing to code and without additional software.
