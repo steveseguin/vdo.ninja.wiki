@@ -74,9 +74,13 @@ _Sets the audio mode to stereo and changes default audio settings_
 
 **&maxptime={60}** <br/>
 _Maximum packet size of audio in ms. 60ms is common. 30ms is reasonable.
+* If you do not know what this is, you definitely don't want to touch it.
+* Optimized already, but it's available for experimentation and fun if desired.
 
 **&minptime={60}** <br/>
 _Minimum packet size of audio in ms. 10ms is lowest that you can set.
+* If you do not know what this is, you definitely don't want to touch it.
+* Optimized already, but it's available for experimentation and fun if desired.
 
 **&vbr** <br/>
 _Sets the audio bitrate to be variable, instead of constant, but only when an audio bitrate is specified.
@@ -371,6 +375,15 @@ _Sets the video buffer_
 * Adding a buffer > ~ 100 will add a time delay to the video
 * Adding a buffer > ~ 100 can help reduce video problems, such as frame jitter
 * Works well with the Electron Capture app (https://github.com/steveseguin/electroncapture)
+
+**&sync={added audio delay to add in milliseconds}** <br/>
+_Sets an offset (in ms) for the automatic audio sync fix node_
+
+* &buffer=0 or &sync=0 will do the same thing -- it will try to auto-sync video and audio.
+* Tiny negative offsets *may* work, like &sync=-25 is possible, but large negative offsets will not work
+* No clue if it is supported in OBS or not; works in Chromium/Chrome v76 or newer tho.
+* Useful if the video device has a large delay that needs compensating for that isn't fixed automatically
+* &sync=500 without the &buffer command also will only add an audio delay; there were will no additional video buffer or delay.
 
 **&scale={percent value}** <br/>
 _Scales the video resolution of the inbound video_
