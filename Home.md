@@ -17,7 +17,7 @@
 ### APIs, IFRAME messaging, and third-party development 
 * [Please see the follow example IFRAME-based app for sample source code](https://obs.ninja/iframe)
 * More documentation and examples coming soon..
-* [HOT KEYS](https://github.com/steveseguin/obsninja/issues/304)
+* [HOT KEYS: Toggle mute with the keyboard, etc.](https://github.com/steveseguin/obsninja/issues/304)
 ### [Group Chat](https://github.com/steveseguin/obsninja/wiki/FAQ#groupchat)<br/>
 * [How does Group Chat work?](https://github.com/steveseguin/obsninja/wiki/FAQ#howgroup)
 * [How many people does the Group Chat support?](https://github.com/steveseguin/obsninja/wiki/FAQ#howmanygroup)
