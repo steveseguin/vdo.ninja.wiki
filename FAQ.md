@@ -161,21 +161,6 @@ You can also have remote guests who are needing a TURN server to install a VPN, 
 
 If going the VPN route, you also have the ability to secure your privacy/IP-address more securely; in some cases, more so than even a TURN server. See this article for more information there: [https://www.expressvpn.com/webrtc-leak-test](https://www.expressvpn.com/webrtc-leak-test)
 
-## <a name="privacy"></a>Privacy, Policies, and Data-collection
-OBS.Ninja is a peer-to-peer network, which implies it naturally will share your IP address with remote guests you are connecting with. There are ways to prevent this, such as with some VPNs, or if careful, some TURN servers, but in no way does OBS.Ninja accept responsibility if your IP address is leaked. 
-
-OBS.Ninja does not store IP addresses or other personal information for longer than is needed to provide the service. There are no user-accounts, although you may use third-party services such as Discord, Reddit, Email, or Youtube to communicate with OBS.Ninja developers, support, and community.
-
-OBS.Ninja uses Cloudflare as a file caching service and for site security. Cloudflare may use technical cookies and data-collection to provide reliable service and very basic analytics for OBS.Ninja.
-
-Video data may at times be transferred via a hosted TURN relay server, but this is done only to ensure service.  This media data is not stored and only accessible to the intended remote peer. In most cases, the video data is directly transferred between two peers, without the use of such servers.
-
-OBS.Ninja on its own does not use cookies, except for some opt-in cookies for storing settings. These are not used for analytics or tracking.
-
-Deploying the OBS.Ninja code yourself will still reveal your IP address to some servers, such as STUN/TURN/WSS servers, which are needed for webRTC to function. The OBS.Ninja hosted and operated servers do not collect personal data, although it may be possible that some error or system logs occasionally might log an IP address. These are generally cleared and are not stored longer than needed to ensure reliable and bug-free service. 
-
-OBS.Ninja cannot guarantee privacy or security, despite it's efforts to protect you. You use the site, code, or service at your own risk and acceptance. Questions or requests related to privacy can be made out to steve@seguin.email. 
-
 ## <a name="pixelated"></a>Video is pixelated
 _original issue thread: [Reddit: Pixelated Video](https://www.reddit.com/r/OBSNinja/comments/fwsro5/pixelated_video/)_
 
@@ -387,3 +372,18 @@ Firefox may lack support for some features like remote zoom and detailed debug s
 Firefox supports up to around 2.5-mbps for 720p video and up to around 6-mbps for 1080p.  It offers little control over video bitrates.
 
 Firefox is not treat Stereo audio in the same way that Chrome does. Results using Stereo and Firefox may vary.
+
+## <a name="privacy"></a>Privacy, Policies, and Data-collection
+OBS.Ninja is a peer-to-peer network, which implies it naturally will share your IP address with remote guests you are connecting with. There are ways to prevent this, such as with some VPNs, or if careful, some TURN servers, but in no way does OBS.Ninja accept responsibility if your IP address is leaked. 
+
+OBS.Ninja does not store IP addresses or other personal information for longer than is needed to provide the service. There are no user-accounts, although you may use third-party services such as Discord, Reddit, Email, or Youtube to communicate with OBS.Ninja developers, support, and community.
+
+OBS.Ninja uses Cloudflare as a file caching service and for site security. Cloudflare may use technical cookies and data-collection to provide reliable service and very basic analytics for OBS.Ninja.
+
+Video data may at times be transferred via a hosted TURN relay server, but this is done only to ensure service.  This media data is not stored and only accessible to the intended remote peer. In most cases, the video data is directly transferred between two peers, without the use of such servers.
+
+OBS.Ninja on its own does not use cookies, except for some opt-in cookies for storing settings. These are not used for analytics or tracking.
+
+Deploying the OBS.Ninja code yourself will still reveal your IP address to some servers, such as STUN/TURN/WSS servers, which are needed for webRTC to function. The OBS.Ninja hosted and operated servers do not collect personal data, although it may be possible that some error or system logs occasionally might log an IP address. These are generally cleared and are not stored longer than needed to ensure reliable and bug-free service. 
+
+OBS.Ninja cannot guarantee privacy or security, despite it's efforts to protect you. You use the site, code, or service at your own risk and acceptance. Questions or requests related to privacy can be made out to steve@seguin.email. 
