@@ -145,10 +145,9 @@ In the meantime, [OBS.Ninja/old](https://OBS.Ninja/old) is up, and will remain u
 For a guide on deploying your own TURN server on a Ubuntu server, see the below link:
 [https://github.com/steveseguin/obsninja/blob/master/turnserver.md](https://github.com/steveseguin/obsninja/blob/master/turnserver.md)
 
+The benefits of a turn server include Increased security when actively used (less change of IP leaking) and better network compatibility. Without a TURN server, about 10% of remote guests will not be able to connect with each other. In some cases, at the cost of added latency, a TURN server can also provide better video quality by means of forcing TCP data transfer.  
 
-The benefits of a turn server include Increased security (no IP leaking if forced with the &privacy flag) and better network compatibility. Without a TURN server, about 10% of remote guests will not be able to connect with each other. In some cases, at the cost of added latency, a TURN server can also provide better video quality by means of forcing TCP data transfer.  
-
-I do offer a basic TURN server for OBS.Ninja users, but it is quite costly to operate and maintain. Deploying your own can offer better reliability and it frees up potential resources for other OBS.Ninja users. Please do not abuse it.
+I do offer a basic TURN server for OBS.Ninja users, but it is costly to operate and maintain. Deploying your own can offer better reliability and it frees up potential resources for other OBS.Ninja users. Please do not abuse it.
 
 Google Cloud offers a free small server for life, so it’s possible to do this for free, so long as you keep it all private. GCP  also often comes with a $300 free credit tier, even though GCP is a bit expensive for heavy usage in the long-run. It doesn't support IPv6 either, but it does have a good network backbone. (~20-cents per gig)
 
@@ -160,6 +159,7 @@ Another option is to run OBS in the cloud on a virtual workstation, where you ca
 
 You can also have remote guests who are needing a TURN server to install a VPN, like Speedify, which can bypass firewalls and other issues that might otherwise require a TURN server.  Enabling TCP-mode within Speedify or other VPN service can also help combat packet loss, at the cost of added latency. 
 
+If going the VPN route, you also have the ability to secure your privacy/IP-address more securely; in some cases, more so than even a TURN server. See this article for more information there: [https://www.expressvpn.com/webrtc-leak-test](https://www.expressvpn.com/webrtc-leak-test)
 
 ## <a name="pixelated"></a>Video is pixelated
 _original issue thread: [Reddit: Pixelated Video](https://www.reddit.com/r/OBSNinja/comments/fwsro5/pixelated_video/)_
