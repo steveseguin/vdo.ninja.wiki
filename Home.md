@@ -10,6 +10,7 @@
 * [Can I use obs.ninja with other broadcast software?](https://github.com/steveseguin/obsninja/wiki/FAQ#justobs)
 * [How can I donate ❤ to OBS.Ninja](https://github.com/steveseguin/obsninja/wiki/Sponsor-%E2%9D%A4)
 * [What are the terms of service?](https://www.termsfeed.com/live/986f2c1d-2bf7-4fc1-a4f9-a6c082a3aa6f)
+* [More info on privacy and related policies?](https://github.com/steveseguin/obsninja/wiki/FAQ#privacy-policies-and-data-collection)
 ### [Advanced URL Parameters and Settings](https://github.com/steveseguin/obsninja/wiki/Advanced-Settings)
 * [How to Use](https://github.com/steveseguin/obsninja/wiki/Advanced-Settings#-passing-parameters-via-the-url-to-achieve-your-desired-stream-settings)
 * [General Options](https://github.com/steveseguin/obsninja/wiki/Advanced-Settings#general-options)
