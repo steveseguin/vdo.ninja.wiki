@@ -74,3 +74,4 @@
 * [How to stream 4K video using OBS.Ninja](https://docs.google.com/document/d/e/2PACX-1vSx8NGDDOEnsOJPwvFneq2O1vVe5xNOFbwPbsYFkz3v_TisoBeZ57siYgmcQGLti1mCsByqSsmmmkHY/pub)
 * [How to stream to a Raspberry Pi and use as a remote monitor](https://awesomeopensource.com/project/futurice/chilipie-kiosk)
 * [How do I get the highest quality video stream?](https://docs.google.com/document/d/e/2PACX-1vSR_J_n65_TEttaH1m4djpxO1VftQI30Dp1oXoTKxLAMTyR6LqB-Eq25rGEDuYaI9Yo-Xfrfaqh8X7B/pub)
+* [How to Mirror a video while Full-Screen - For iPads, Teleprompters](Mirroring while FullScreen - For iPads, Teleprompters)
