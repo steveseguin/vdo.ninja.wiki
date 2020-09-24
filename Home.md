@@ -76,4 +76,4 @@
 * [How do I get the highest quality video stream?](https://docs.google.com/document/d/e/2PACX-1vSR_J_n65_TEttaH1m4djpxO1VftQI30Dp1oXoTKxLAMTyR6LqB-Eq25rGEDuYaI9Yo-Xfrfaqh8X7B/pub)
 * [How to Mirror a video while Full-Screen - For iPads, Teleprompters](https://docs.google.com/document/d/e/2PACX-1vTcu1bsSLSSWZDAp6Csrbs9WHeYnNSobbY6sVzVATVrOFfzygDzCBrAyXynzHACbO7U4aLUlPdUnrsd/pub)
 * [Where can I find a cheat-sheet reference guide?](https://github.com/steveseguin/obsninja/tree/quickstart)
-* [3rd-party written How-To Guide for OBS.Ninja](How to Add Remote Video Sources to Live Streams With OBS.Ninja and OBS )
+* [3rd-party written How-To Guide for OBS.Ninja](https://photography.tutsplus.com/articles/how-to-easily-add-a-remote-source-to-streaming-video-with-obs-and-obsninja--cms-35885)
