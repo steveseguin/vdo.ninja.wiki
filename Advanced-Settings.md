@@ -147,6 +147,9 @@ _Hides the mouse cursor over videos at a CSS level; useful for Electron Capture 
 _aliases: clean_
 _Hides many of the UI elements and pop-ups that may cause unwanted visual elements not desired in a high-stakes live stream_
 
+**&hideheader** <br/>
+_Hides just the top header-bar. This could be useful for hiding OBSN branding, making videos a bit larger at times, or for IFRAME use-case applications_
+
 **&mirror={0,1,2,3}** <br/>
 _Inverts the video so it is the mirror reflection_
 * If 0, then no mirroring takes place.
@@ -155,7 +158,7 @@ _Inverts the video so it is the mirror reflection_
 * If 2, then mirroring is forced for all videos.
 * If 3, is the same as default, except the entire website is mirrored, including text (useful for teleprompters?)
 <br/><br/>
-* Mirroring does not work if using the browser's native video full-screen button. <br/>
+* Mirroring does not work if using the browser's native video full-screen button. ( Use &effects=2 instead for this use case; coming soon in v13) <br/>
 * Try F11 or the Electron Capture app (right-click->Fullscreen) to hide the browser menu instead.<br/>
 
 **&flip** <br/>
@@ -254,11 +257,6 @@ _Starts with the microphone muted by default_
 **&nopreview** <br/>
 _disables the local self video preview_
 * If you don't want to see yourself when in a group chat, this will hide your video.
-
-**&hidemenu** <br/>
-_Hides the OBS.Ninja-branded header bar_
-* Useful for making videos larger for guests by freeing up space
-
 
 **&autostart** <br/>
 _aliases: autojoin, aj, as_<br />
@@ -436,8 +434,9 @@ _Sets a label_
 * Uses the label in OBS Studio if dragging the link into OBS Studio
 * It might have a use in labeling people who join a video group chat in the future
 
-**&hideheader** <br/>
-_Hides just the top header-bar. This could be useful for hiding OBSN branding or for IFRAME use-case applications_
+**&hidemenu** <br/>
+_Hides the OBS.Ninja-branded menu and header bar_
+* Useful for making videos larger for guests by freeing up space
 
 **&sink={sink device ID}** <br/>
 _Outputs the audio to the specified audio output device, rather than the default_
