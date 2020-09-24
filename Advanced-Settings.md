@@ -72,21 +72,6 @@ _Sets the audio mode to stereo and changes default audio settings_
 * If the parameter is used, but left without a value, it is assumed to be set as "1".
 * If the parameter is not used, the default is assumed to be "0"
 
-**&maxptime={60}** <br/>
-_Maximum packet size of audio in ms. 60ms is common. 30ms is reasonable.
-* If you do not know what this is, you definitely don't want to touch it.
-* Optimized already, but it's available for experimentation and fun if desired.
-
-**&minptime={60}** <br/>
-_Minimum packet size of audio in ms. 10ms is lowest that you can set.
-* If you do not know what this is, you definitely don't want to touch it.
-* Optimized already, but it's available for experimentation and fun if desired.
-
-**&vbr** <br/>
-_Sets the audio bitrate to be variable, instead of constant, but only when an audio bitrate is specified.
-* By default, Chrome uses a variable bitrate of around 30-kbps.
-* When manually specifying a bitrate, Chrome keeps the audio bitrate pretty constant, even if VBR is turned on.
-
 **&obsoff** <br/>
 _aliases: oo_<br />
 _Disable the tally light effects; can be applied to both viewer or pubilsher.
@@ -149,6 +134,15 @@ _Hides many of the UI elements and pop-ups that may cause unwanted visual elemen
 
 **&hideheader** <br/>
 _Hides just the top header-bar. This could be useful for hiding OBSN branding, making videos a bit larger at times, or for IFRAME use-case applications_
+
+
+**&label={somename}** <br/>
+_Sets a label_
+
+* Uses the label in OBS Studio if dragging the link into OBS Studio
+* Will change the name of the Browser tab to the Label specified [in version +13]
+* Show up in the Connection debug Stats window
+* It might have a use in labeling people who join a video group chat in the future
 
 **&mirror={0,1,2,3}** <br/>
 _Inverts the video so it is the mirror reflection_
@@ -275,6 +269,21 @@ _Sets whether audio auto-normalization is ON or OFF_
 **&denoise={1 or 0}** <br/>
 _aliases: dn_<br />
 _Sets whether the audio noise reduction filter is ON or OFF_
+
+**&maxptime={60}** <br/>
+_Maximum packet size of audio in ms. 60ms is common. 30ms is reasonable.
+* If you do not know what this is, you definitely don't want to touch it.
+* Optimized already, but it's available for experimentation and fun if desired.
+
+**&minptime={60}** <br/>
+_Minimum packet size of audio in ms. 10ms is lowest that you can set.
+* If you do not know what this is, you definitely don't want to touch it.
+* Optimized already, but it's available for experimentation and fun if desired.
+
+**&vbr** <br/>
+_Sets the audio bitrate to be variable, instead of constant, but only when an audio bitrate is specified.
+* By default, Chrome uses a variable bitrate of around 30-kbps.
+* When manually specifying a bitrate, Chrome keeps the audio bitrate pretty constant, even if VBR is turned on.
 
 **&forceios** <br/>
 _Forces iOS devices to publish video to this room guest_
@@ -427,12 +436,6 @@ _Sets a scene, used by 'director'_
 * scene=0 by default has all videos in the room automatically added to the scene. They cannot be removed.
 * When using a scene, if you manually specify a video via the &view parameter, it automatically is also added on load.
 * Audio of videos in scenes can be controlled by the director: volume and mute are options.
-
-**&label={somename}** <br/>
-_Sets a label_
-
-* Uses the label in OBS Studio if dragging the link into OBS Studio
-* It might have a use in labeling people who join a video group chat in the future
 
 **&hidemenu** <br/>
 _Hides the OBS.Ninja-branded menu and header bar_
