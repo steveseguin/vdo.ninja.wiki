@@ -147,9 +147,6 @@ _Hides the mouse cursor over videos at a CSS level; useful for Electron Capture 
 _aliases: clean_
 _Hides many of the UI elements and pop-ups that may cause unwanted visual elements not desired in a high-stakes live stream_
 
-**&hideheader** <br/>
-_Hides just the top header-bar. This could be useful for hiding OBSN branding or for IFRAME use-case applications_
-
 **&mirror={0,1,2,3}** <br/>
 _Inverts the video so it is the mirror reflection_
 * If 0, then no mirroring takes place.
@@ -366,7 +363,7 @@ _Disables all video playback on the local computer, except for any stream ID tha
 _prevents guest room member from seeing or hearing other member's audio or video feeds._
 * Useful for directors who may wish to only issue commands or text chat, but not need to see video or audio.
 
-**&buffer={video and audio buffer in milliseconds}** <br/>
+**&buffer={video and audio buffer in milliseconds}  [currently working on v13 beta; its bugged on v12** <br/>
 _Sets the video buffer_
 
 * &buffer=0 will force the audio to be in sync with the video, with the video playing back with minimal delay.
@@ -438,6 +435,9 @@ _Sets a label_
 
 * Uses the label in OBS Studio if dragging the link into OBS Studio
 * It might have a use in labeling people who join a video group chat in the future
+
+**&hideheader** <br/>
+_Hides just the top header-bar. This could be useful for hiding OBSN branding or for IFRAME use-case applications_
 
 **&sink={sink device ID}** <br/>
 _Outputs the audio to the specified audio output device, rather than the default_
