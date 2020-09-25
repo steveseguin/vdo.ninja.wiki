@@ -303,6 +303,10 @@ In the interim, a possible workaround for *some* macOS users is to use <a href="
 
 As such, for the vast majority of macOS users, I recommend instead using the Electron Capture app instead: <a href="https://github.com/steveseguin/electroncapture">https://github.com/steveseguin/electroncapture</a>. Follow the link for instructions and files. This is the solution most macOS users go with while the bug within OBS for macOS exists.
 
+#### A video guide for macOS users:
+
+[![Everything Is AWESOME](https://yt-embed.herokuapp.com/embed?v=z3uDpGMzHCg)](https://www.youtube.com/watch?v=z3uDpGMzHCg "Everything Is AWESOME")
+
 ### <a name="macaudio"></a>How to capture audio on Mac?
 
 To capture audio on macOS at present you'll need a virtual audio cable; something to loopback the audio-output back into the system as an input source. Some software options include:
