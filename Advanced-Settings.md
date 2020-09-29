@@ -354,8 +354,9 @@ _Manually sets the audio bitrate in kbps_
 * The default is around 32-kbps.
 * When stereo is on the default is 224-kbps.
 * Codec is OPUS and sample rate is 48khz
-* Higher than 224-kbps causes video bitrate issues
-* 500-kbps is the highest value, but in practice 300-kbps seems to be the cap
+* Higher than 224-kbps for a mono-channel source can cause video bitrate issues
+* 510-kbps is the highest value, but in practice 300-kbps is the highest for a mono-channel.
+* The highest recommended for a stereo is 448-kbps.
 
 **&noaudio={xxx,yyy}** <br/>
 _aliases: na_<br />
