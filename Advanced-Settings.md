@@ -67,7 +67,7 @@ _Sets the audio mode to stereo and changes default audio settings_
   * Turns off audio normalization (default it is on) when publishing
   * Turns off cancellation (default it is on) when publishing
   * Turns off cancellation (default it is on) when publishing
-  * Enables higher audio bitrate playback (up to 256kbps) when listening
+  * Enables higher audio bitrate playback (up to 224-kbps) when listening
 * Stereo cannot be enabled if echo-cancellation is turned on
 * If the parameter is used, but left without a value, it is assumed to be set as "1".
 * If the parameter is not used, the default is assumed to be "0"
@@ -352,7 +352,7 @@ _aliases: ab_<br />
 _Manually sets the audio bitrate in kbps_
 
 * The default is around 60-kbps.
-* When stereo is on the default is 256kbs.
+* When stereo is on the default is 224-kbps.
 * Codec is OPUS and sample rate is 48khz
 
 **&noaudio={xxx,yyy}** <br/>
