@@ -351,9 +351,11 @@ _Sets the "desired target" bitrate in kbps_
 _aliases: ab_<br />
 _Manually sets the audio bitrate in kbps_
 
-* The default is around 60-kbps.
+* The default is around 32-kbps.
 * When stereo is on the default is 224-kbps.
 * Codec is OPUS and sample rate is 48khz
+* Higher than 224-kbps causes video bitrate issues
+* 500-kbps is the highest value, but in practice 300-kbps seems to be the cap
 
 **&noaudio={xxx,yyy}** <br/>
 _aliases: na_<br />
