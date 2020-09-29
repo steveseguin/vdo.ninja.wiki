@@ -79,3 +79,4 @@
 * [Where can I find a cheat-sheet reference guide?](https://github.com/steveseguin/obsninja/tree/quickstart)
 * [3rd-party written How-To Guide for OBS.Ninja](https://photography.tutsplus.com/articles/how-to-easily-add-a-remote-source-to-streaming-video-with-obs-and-obsninja--cms-35885)
 * [How do I capture an Application's audio when screen-sharing on Windows?](https://docs.google.com/document/d/e/2PACX-1vQWAXQ-xHqU6vSdmavXPmnexZKArlA2RBGWrkfShhZeMyXGSZpxPjbRp9kIXk4nLElPE8uWeyxSQy_g/pub)
+* [How to do OBS.Ninja to NDI output](https://docs.google.com/document/d/e/2PACX-1vR9p03eK7dXMo0izaXwh4YGkBHtLgXmzOpSYMQlB-VT2s2FjlxY_vpUzCkRZqXdqhnQLQPSoH6NZlG2/pub)
