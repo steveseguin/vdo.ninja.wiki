@@ -356,7 +356,7 @@ _Manually sets the audio bitrate in kbps_
 * Codec is OPUS and sample rate is 48khz
 * Higher than 224-kbps for a mono-channel stream can cause video bitrate issues
 * Higher than 448-kbps for a stereo-channel stream can cause video bitrate issues
-* 510-kbps is the highest value allowed, with 300-kbps the highest value for a mono-channel.
+* 510-kbps is the highest value allowed, with 300-kbps the highest value for a mono-channel stream.
 
 **&noaudio={xxx,yyy}** <br/>
 _aliases: na_<br />
