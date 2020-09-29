@@ -353,10 +353,10 @@ _Manually sets the audio bitrate in kbps_
 
 * The default is around 32-kbps per track with a mono-channel.
 * When stereo-channels are used, the default is 224-kbps.
-* When 5.1 is used, the default is 448-kbps.
+* When 5.1 is used, the default is 399-kbps.
 * The audio codec used is OPUS and the target sample rate is 48khz
 * Higher than 224-kbps for a mono-channel track can cause video bitrate issues
-* Higher than 448-kbps for a stereo-channel track can cause video bitrate issues
+* Higher than 399-kbps for a stereo-channel track can cause video bitrate issues
 * 510-kbps is the highest value allowed, with 300-kbps the highest value for a mono-channel track.
 
 **&noaudio={xxx,yyy}** <br/>
