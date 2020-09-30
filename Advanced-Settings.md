@@ -132,6 +132,18 @@ _Hides the mouse cursor over videos at a CSS level; useful for Electron Capture 
 _aliases: clean_
 _Hides many of the UI elements and pop-ups that may cause unwanted visual elements not desired in a high-stakes live stream_
 
+**&transparent** <br/>
+_Makes the background for the website transparent using CSS_
+* This is not needed for OBS if using default OBS styles
+* This is useful for embedding OBS.Ninja as an IFRAME
+* This will not be helpful with the Electron Capture app
+
+**&chroma={F0F or FF00FF} (on version +13)** <br/>
+_Sets the background for the website to a particular hex color_
+* This is useful for the Electron Capture app, as you can then Chroma-key out the picked color
+* Do not include the # chracter with the hex value
+* Can be 3 or 6 characters in length, 0 to F, RGB or RRGGBB format.
+
 **&hideheader** <br/>
 _Hides just the top header-bar. This could be useful for hiding OBSN branding, making videos a bit larger at times, or for IFRAME use-case applications_
 
@@ -270,21 +282,6 @@ _Sets whether audio auto-normalization is ON or OFF_
 _aliases: dn_<br />
 _Sets whether the audio noise reduction filter is ON or OFF_
 
-**&maxptime={60}** <br/>
-_Maximum packet size of audio in ms. 60ms is common. 30ms is reasonable.
-* If you do not know what this is, you definitely don't want to touch it.
-* Optimized already, but it's available for experimentation and fun if desired.
-
-**&minptime={60}** <br/>
-_Minimum packet size of audio in ms. 10ms is lowest that you can set.
-* If you do not know what this is, you definitely don't want to touch it.
-* Optimized already, but it's available for experimentation and fun if desired.
-
-**&vbr** <br/>
-_Sets the audio bitrate to be variable, instead of constant, but only when an audio bitrate is specified.
-* By default, Chrome uses a variable bitrate of around 30-kbps.
-* When manually specifying a bitrate, Chrome keeps the audio bitrate pretty constant, even if VBR is turned on.
-
 **&forceios** <br/>
 _Forces iOS devices to publish video to this room guest_
 * By default, iOS devices do not publish video to other guests in a group room.
@@ -355,6 +352,21 @@ _Manually sets the audio bitrate in kbps_
 * When stereo-channels are used, the default is 256-kbps.
 * The audio codec used is OPUS and the target sample rate is 48khz
 * 510-kbps is the highest value allowed, with around 300-kbps the highest value for a mono-channel track.
+
+**&maxptime={60}** <br/>
+_Maximum packet size of audio in ms. 60ms is common. 30ms is reasonable.
+* If you do not know what this is, you definitely don't want to touch it.
+* Optimized already, but it's available for experimentation and fun if desired.
+
+**&minptime={60}** <br/>
+_Minimum packet size of audio in ms. 10ms is lowest that you can set.
+* If you do not know what this is, you definitely don't want to touch it.
+* Optimized already, but it's available for experimentation and fun if desired.
+
+**&vbr** <br/>
+_Sets the audio bitrate to be variable, instead of constant, but only when an audio bitrate is manually specified.
+* By default, Chrome uses a variable bitrate of up to around 32-kbps.
+* When manually specifying a bitrate, Chrome keeps the audio bitrate pretty constant, even if VBR is turned on.
 
 **&noaudio={xxx,yyy}** <br/>
 _aliases: na_<br />
