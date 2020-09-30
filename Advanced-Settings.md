@@ -136,7 +136,8 @@ _Hides many of the UI elements and pop-ups that may cause unwanted visual elemen
 _Makes the background for the website transparent using CSS_
 * This is useful for embedding OBS.Ninja as an IFRAME
 * This will not be helpful with the Electron Capture app
-* * This is not needed for OBS if using default OBS CSS stylesheet:
+* This is not needed for OBS if using default OBS CSS stylesheet:
+
 ```body { background-color: rgba(0, 0, 0, 0); margin: 0px auto; overflow: hidden; }```
 
 **&chroma={F0F or FF00FF} (on version +13)** <br/>
