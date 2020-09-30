@@ -294,7 +294,7 @@ _aliases: wc_<br />
 _Disables Screen-sharing as an option_
 
 **&screenshare** <br/>
-_aliases: ww_<br />
+_aliases: ss_<br />
 _Disables Webcam-sharing as an option_
 
 **&roombitrate={bitrate in kbps}** <br/>
