@@ -332,42 +332,53 @@ _aliases: streamid, v, pull_
 **&codec={vp8 or vp9 or h264}** <br/>
 _Sets the codec to encode the video_
 
-* vp8 is the default in most cases; Apple devices may default to h264.
-* h264 may offer hardware encoding for better battery life on mobile devices
-* vp9 is the most advanced codec, but also the most CPU-intensive to use.
-* vp9 seems to reduce any "rainbow puke" video problems in OBS Studio
+* VP8 is the default in most cases; Apple devices may default to H264.
+  * OBS does not handle packet loss well when using VP8.
+  * The Electron Capture app handles VP8 very well. Consider using this combo for problem guests.
+  * iOS devices can sometimes stream at 1920x1080 when using VP8, but they get warm.
+
+* H264 may offer hardware encoding for better battery life with mobile and embedded devices
+  * iOS devices should generally use H264, but the max resolution supported then is 1280x720.
+
+* VP9 is the most advanced codec, but also the most CPU-intensive to use.
+  * VP9 seems to reduce the chance of "rainbow puke" video problems in OBS Studio
+  * Do not feel compelled to stream at HD resolutions; even 540p can look good and runs much cooler.
 
 **&bitrate={bitrate in kbps}** <br/>
 _aliases: videobitrate, vb_<br />
 _Sets the "desired target" bitrate in kbps_
 
 * Value is an integer reflecting kilobits per second
-* Default is around 2400 (or around 100 if in a chat room)
-* Maximum is around 40000
+* Default maxes out at around 2500 (or around 100 if in a chat room)
+* Maximum suggested bitrate is around 40000
 * Lower bitrates can reduce CPU load and bandwidth issues
+* You might want to increase the bitrate for game streams, to ensure smooth frame rates.
 
 **&audiobitrate={bitrate in kbps}** <br/>
 _aliases: ab_<br />
 _Manually sets the audio bitrate in kbps_
 
-* The default is around 32-kbps per track with a mono-channel.
+* The default is around 32-kbps per track with a mono-channel (VBR on by default)
 * When stereo-channels are used, the default is 256-kbps.
 * The audio codec used is OPUS and the target sample rate is 48khz
 * 510-kbps is the highest value allowed, with around 300-kbps the highest value for a mono-channel track.
+* When an audio bitrate is manually specified, CBR is enabled by default.
+* If you do not disable Echo-Cancellation and Denoise, audio quality will still be stuck at telephone quality.
+* For reference, Spotify uses around 96-kbps for stereo audio on mobile devices.
 
 **&maxptime={60}** <br/>
 _Maximum packet size of audio in ms. 60ms is common. 30ms is reasonable.
 * If you do not know what this is, you definitely don't want to touch it.
 * Optimized already, but it's available for experimentation and fun if desired.
 
-**&minptime={60}** <br/>
+**&minptime={10}** <br/>
 _Minimum packet size of audio in ms. 10ms is lowest that you can set.
 * If you do not know what this is, you definitely don't want to touch it.
 * Optimized already, but it's available for experimentation and fun if desired.
 
 **&vbr** <br/>
 _Sets the audio bitrate to be variable, instead of constant, but only when an audio bitrate is manually specified.
-* By default, Chrome uses a variable bitrate of up to around 32-kbps.
+* By default, Chrome uses a variable bitrate with a cap at around 32-kbps with mono-audio.
 * When manually specifying a bitrate, Chrome keeps the audio bitrate pretty constant, even if VBR is turned on.
 
 **&noaudio={xxx,yyy}** <br/>
@@ -389,7 +400,7 @@ _prevents guest room member from seeing or hearing other member's audio or video
 _Sets the video buffer_
 
 * &buffer=0 will force the audio to be in sync with the video, with the video playing back with minimal delay.
-* This will only work if playing the video in Chrome/Chromium v76 or newer
+* This will only work if playing the video in Chrome/Chromium v76 or newer (OBS uses v75)
 * OBS will support the buffer command in the future, but it currently does not
 * Adding a buffer > ~ 100 will add a time delay to the video
 * Adding a buffer > ~ 100 can help reduce video problems, such as frame jitter
@@ -413,7 +424,7 @@ _Scales the video resolution of the inbound video_
 * This can help a viewer reduce frame stuttering, cpu load, and improve frame rates, without having to have the guest rejoin the stream.
 
 **&optimize** <br/>
-_Video bitrates reduced to 600-kpbs when the video is not visable in OBS.
+_Video bitrates reduced to 600-kpbs when the video is not visible in OBS.
 
 * this is mainly there to help with reducing load for OBS and for guests.
 * this does not work with iPhone-sourced video streams.
@@ -425,7 +436,9 @@ _Does not block OBS.Ninja from attempting to run with Streamlabs OBS for macOS_
 _Disables the VP8 Codec packet loss 'fix' for OBS_
 * It's on by default if using OBS, and using VP8, and if there is packet loss detected.
 * When on, it will trigger a keyframe request to combat pixel smearing caused by packet loss and poor network conditions
+* Triggers around every 3-seconds if needed; may not activate often with very light packet loss.
 * May lower video quality, or may not be desirable, so this flag lets you disable it.
+* Stream pushers can open the debug/stats menu and manually send keyframes also.
 
 **&director={room name}** <br/>
 _Enters a room as the director, instead of a guest_
