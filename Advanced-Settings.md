@@ -64,11 +64,11 @@ _Sets the audio mode to stereo and changes default audio settings_
 * The viewer AND the listener of a stream both to enable Stereo for two-channel audio to function.
 * If stereo is enabled:
   * It disables all audio enhancements and effects when publishing.
-  * Turns off audio normalization (default it is on) when publishing
-  * Turns off cancellation (default it is on) when publishing
-  * Turns off cancellation (default it is on) when publishing
+  * Turns off audio normalization or auto-gain (default it is on) when publishing
+  * Turns off noise-cancellation (default it is on) when publishing
+  * Turns off echo-cancellation (default it is on) when publishing
   * Enables higher audio bitrate playback (up to 256-kbps) when listening
-* Stereo cannot be enabled if echo-cancellation is turned on
+* Stereo audio will not enable if echo-cancellation is turned on
 * If the parameter is used, but left without a value, it is assumed to be set as "1".
 * If the parameter is not used, the default is assumed to be "0"
 
