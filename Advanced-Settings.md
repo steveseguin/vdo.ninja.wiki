@@ -185,7 +185,8 @@ _aliases: permaid_
 * If the stream ID is already in active use, an error will be shown and the stream will not publish.
 * If the parameter is not provided, a randomly generated stream ID will be used instead.
 * This is a useful parameter if you wish to reuse an invite link or if you refresh the page often.
-* The value needs to be 1 to 30-characters long: alphanumeric; case sensitive.
+* The value needs to be 1 to 24-characters long: aLphaNumEric-characters; case sensitive. (on version +13)
+* If left empty, the stream ID will default to a random one. (on version +13)
 
 **&secure** <br/>
 Adds additional security by disconnecting communication with the handshake server and providing verbose feedback.
