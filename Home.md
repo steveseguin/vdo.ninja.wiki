@@ -27,7 +27,7 @@
 * Known limitation: iOS devices will output audio only to others in group chat.
 ### Common Errors and Known Issues<br />
 * [Grey spinning window](https://github.com/steveseguin/obsninja/wiki/FAQ#greyspin)
-* [Audio Clicking or Popping](https://github.com/steveseguin/obsninja/wiki/FAQ#audioclicking)
+* [Audio Clicking or Popping](https://github.com/steveseguin/obsninja/wiki/FAQ#audio-clicking--poppinggrey)
 * [Browser source doesn't load when source is a mobile phon or on a cellular network](https://github.com/steveseguin/obsninja/wiki/FAQ#browserload)
 * [Video is pixelated](https://github.com/steveseguin/obsninja/wiki/FAQ#pixelated)
 * [Video freezes mid-stream](https://github.com/steveseguin/obsninja/wiki/FAQ#freezes)
