@@ -140,7 +140,7 @@ Other problems? Check [test.webrtc.org](https://test.webrtc.org/) and see if any
 
 In the meantime, [OBS.Ninja/old](https://OBS.Ninja/old) is up, and will remain up until I can resolve all the issues with the new release.  This may solve your issue temporarily.  So if you have this problem , where you see the fullscreen video, but it is just grey and spinning, then it could be a network issue.
 
-## <a name="audioclicking"></a>Audio Clicking / poppingGrey 
+## <a name="audioclicking"></a>Audio Clicking / Popping
 - Bluetooth microphones can cause clicking/popping
 - OBS.Ninja uses 48kHz audio (48000hz), so any software you connect should also use 48-KHz
 - If you have the option with any software being connected, increase the buffer size of your audio pipeline.
