@@ -27,6 +27,7 @@ You might notice the Stream ID values I'm using (ie: aaa, bbb, etc); these can b
 To make up a valid stream ID of your own though, choose something with less than 31-characters of length and ensure it's AlpHaNuMerIc-only. A stream ID must also not already be in active use, else you will be provided with an error.
 
 
+#### The following options are for VERSION 13 of OBS.Ninja
 
 ## General options
 _These options apply for both viewers or publishers of a stream_
@@ -77,7 +78,7 @@ _aliases: oo_<br />
 _Disable the tally light effects; can be applied to both viewer or pubilsher.
 
 * "tally lights" are represented as a glowing red border around videos. When the light is on, the video is considered "VISIBLE" within OBS Studio. This is based on whether OBS STudio tells OBS.Ninja if a video is active or not.
-* Videos on first-load in OBS, even if visible in OBS, don't glow red; it requires an initial visibility change to trigger it. This will be fixed in future versions.
+* Videos on first-load in OBS, even if visible in OBS, don't glow red; it requires an initial visibility change to trigger it.
 
 **&remote={someSharedPasscode}** <br/>
 _aliases: rem_<br />
@@ -89,6 +90,7 @@ _allows remote operation of the zoom feature on Android devices_
 * Remote focus MAY also work as well by holding CTRL (or Command) while using the mouse wheel
 * https://obs.ninja/supports will show whether your browser and default camera supports focus/zoom.
 * If you are the one publishing with an Android device, you can hold the screen down and move your finger up or down to zoom in and out.
+* The main director of a room can remotely change focus/zoom of a participant without needing the &remote command
 
 **&relay** <br/>
 _aliases: private, privacy_<br />
@@ -140,21 +142,26 @@ _Makes the background for the website transparent using CSS_
 
 ```body { background-color: rgba(0, 0, 0, 0); margin: 0px auto; overflow: hidden; }```
 
-**&chroma={F0F or FF00FF} (on version +13)** <br/>
+**&chroma={F0F or FF00FF}** <br/>
 _Sets the background for the website to a particular hex color_
 * This is useful for the Electron Capture app, as you can then Chroma-key out the picked color
 * Do not include the # chracter with the hex value
 * Can be 3 or 6 characters in length, 0 to F, RGB or RRGGBB format.
 
+**&style={0,1,2}** <br/>
+_Styles lets you select how media elements are displayed in OBS and for guests; audio-only elements in particular_
+* style=1 , I think?, hides audio-only video elements from appearing. By default, they do not show in OBS already.
+* style=2 replaces audio-only elements with a visual waveform of the audio.
+* Styles are experimental and will undergo change, tweaks, and likely there are more to come.
+
 **&hideheader** <br/>
 _Hides just the top header-bar. This could be useful for hiding OBSN branding, making videos a bit larger at times, or for IFRAME use-case applications_
-
 
 **&label={somename}** <br/>
 _Sets a label_
 
 * Uses the label in OBS Studio if dragging the link into OBS Studio
-* Will change the name of the Browser tab to the Label specified [in version +13]
+* Will change the name of the Browser tab to the Label specified
 * Show up in the Connection debug Stats window
 * It might have a use in labeling people who join a video group chat in the future
 
@@ -166,7 +173,7 @@ _Inverts the video so it is the mirror reflection_
 * If 2, then mirroring is forced for all videos.
 * If 3, is the same as default, except the entire website is mirrored, including text (useful for teleprompters?)
 <br/><br/>
-* Mirroring does not work if using the browser's native video full-screen button. ( Use &effects=2 instead for this use case; coming soon in v13) <br/>
+* Mirroring does not work if using the browser's native video full-screen button. ( Use &effects=2 instead for this use case) <br/>
 * Try F11 or the Electron Capture app (right-click->Fullscreen) to hide the browser menu instead.<br/>
 
 **&flip** <br/>
@@ -174,6 +181,8 @@ _Inverts the video so it is upside down _
 
 **&sticky** <br/>
 _Allows a user to save and then later restore their streaming session settings via the use of web Cookies_
+
+
 
 ## Source-side options
 _These options are what you'd add to the URL if **pushing** a stream, such as to the end of an iPhone invite URL._
@@ -185,8 +194,8 @@ _aliases: permaid_
 * If the stream ID is already in active use, an error will be shown and the stream will not publish.
 * If the parameter is not provided, a randomly generated stream ID will be used instead.
 * This is a useful parameter if you wish to reuse an invite link or if you refresh the page often.
-* The value needs to be 1 to 24-characters long: aLphaNumEric-characters; case sensitive. (on version +13)
-* If left empty, the stream ID will default to a random one. (on version +13)
+* The value needs to be 1 to 24-characters long: aLphaNumEric-characters; case sensitive.
+* If left empty, the stream ID will default to a random one.
 
 **&secure** <br/>
 Adds additional security by disconnecting communication with the handshake server and providing verbose feedback.
@@ -243,21 +252,27 @@ _A single easy value that is less strict than resolution and bitrates
   * **1** is about 720p60, but may vary depending on hardware
   * **2** is about 360p30, but may vary depending on hardware
 
-**&videodevice={0 or 1}** <br/>
+**&videodevice={0 or 1 or a string_name}** <br/>
 _aliases: vdevice, vd_<br />
 _Pre-configures the selected video device_
 * 1 will auto-select the default video camera. No option to change it will be allowed.
 * 0 will disable the video camera automatically. No option to change it during setup is provided.
 * It can be changed after the connection has been established though
 * Useful for helping a remote guest skip-past the complex setup of their camera/audio.
+* You can pass a string name, with underscores in place of spaces, to auto-select a video device that has a label starting with that same string.
 
-**&audiodevice={0 or 1}** <br/>
+**&audiodevice={0 or 1 or a string_name}** <br/>
 _aliases: adevice, ad_<br />
 _Pre-configures the selected audio device_
 * 1 will auto-select the default audio. No option to change it will be allowed.
 * 0 will disable audio source automatically. No option to change it during setup is provided.
 * It can be changed after the connection has been established though
 * Useful for helping a remote guest skip-past the complex setup of their camera/audio.
+* You can pass a string name, with underscores in place of spaces, to auto-select an audio device that has a label starting with that same string.
+
+**&device={0,1, or string_name** <br/>
+_Same as &audiodevice or &videodevice, but applies to both_
+* If you set &device=0, you disable audio and video inputs, but chat is still available. Chat-only guests can access a group-room this way.
 
 **&mute** <br/>
 _aliases: muted_<br />
@@ -293,10 +308,23 @@ _Forces iOS devices to publish video to this room guest_
 **&webcam** <br/>
 _aliases: wc_<br />
 _Disables Screen-sharing as an option_
+* Full-screens the Webcam selection window
 
 **&screenshare** <br/>
 _aliases: ss_<br />
 _Disables Webcam-sharing as an option_
+* Full-screens the Screenshare selection window
+
+**&fileshare** <br/>
+_aliases: fs_<br />
+_Allows the user to select a video or audio FILE as a source for streaming_
+* The stream can be paused and scrubbed like a normal video/audio file.
+* It will auto-loop when it ends
+* Supports audio-only files as well as common video formats. Depends on your browser I guess.
+* If you mute the video, it will mute the video for all the viewers as well
+* It is extremely simple in functionality and is only available when the URL is used.
+* The resolution used will be limited by the video's native resolution.
+* The video will be transcoded for each connected guest
 
 **&roombitrate={bitrate in kbps}** <br/>
 _Limits any guest viewer in the group chat room from pulling the video stream at more than the specified bitrate value_
@@ -315,6 +343,7 @@ _Limits the number of viewers allowed_
 
 * Useful for iOS devices that might explode if more than 3 video viewers connect
 * Useful to prevent publicly shared guest links from being crashed due to too many viewer requests
+
 
 ## Viewer's (OBS Link) options
 _These options are what you'd add to the URL if pulling or viewing a stream, such as on the end of the links you are adding to an OBS Browser Source._
@@ -397,7 +426,7 @@ _Disables all video playback on the local computer, except for any stream ID tha
 _prevents guest room member from seeing or hearing other member's audio or video feeds._
 * Useful for directors who may wish to only issue commands or text chat, but not need to see video or audio.
 
-**&buffer={video and audio buffer in milliseconds}  [currently working on v13 beta; its bugged on v12** <br/>
+**&buffer={video and audio buffer in milliseconds)<br/>
 _Sets the video buffer_
 
 * &buffer=0 will force the audio to be in sync with the video, with the video playing back with minimal delay.
@@ -433,17 +462,30 @@ _Video bitrates reduced to 600-kpbs when the video is not visible in OBS.
 **&streamlabs** <br/>
 _Does not block OBS.Ninja from attempting to run with Streamlabs OBS for macOS_
 
-**&obsfix=off** <br/>
-_Disables the VP8 Codec packet loss 'fix' for OBS_
-* It's on by default if using OBS, and using VP8, and if there is packet loss detected.
+**&obsfix={15 by default}** <br/>
+_Disables or adjusts the sensitivity of the VP8/VP9 Codec packet loss 'fix' for OBS_
+* It's on by default if only using OBS and if using the VP8/VP9 video codec
+* There is a bug in OBS where the VP8 codec (default in most cases) does not handle packet loss events. This function attempts fixes its.
+* You can disable this 'fix' by passing it the value 0 or "off"
 * When on, it will trigger a keyframe request to combat pixel smearing caused by packet loss and poor network conditions
 * Triggers around every 3-seconds if needed; may not activate often with very light packet loss.
 * May lower video quality, or may not be desirable, so this flag lets you disable it.
 * Stream pushers can open the debug/stats menu and manually send keyframes also.
+* VP9 is far less prone to packet loss issues, but it can still happen with heavy packet loss.
+* Increasing the integer value passed to &obsfix will reduce the frequency and sensitivity of the keyframe request.
+
+**&keyframerate={some integer in milliseconds}** <br/>
+_This tells the remote publishers to send keyframes at a specified rate_
+* Could be useful if packet loss is causing a lot frame corruption
+* If you make it less than 1000ms, you will face a pretty steep drop in video quality.
+
 
 **&director={room name}** <br/>
 _Enters a room as the director, instead of a guest_
 * First director to join a room claims the room
+* Other faux-directors can join, but they won't have any power over guests
+* If the first director refreshes, they will likely still claim the room even if other faux-directors are already connected.
+* Directors have powers over some aspects of those in a group room and its scenes, such as the ability to hangup remote guests
 
 **&turn={username;password;turnserveraddress} or {off}** <br/>
 _passes details on related to the TURN server (if in use)_
