@@ -164,6 +164,7 @@ _Sets a label_
 * Will change the name of the Browser tab to the Label specified
 * Show up in the Connection debug Stats window
 * It might have a use in labeling people who join a video group chat in the future
+* If left blank, it will prompt the user for a Display Name on load.
 
 **&mirror={0,1,2,3}** <br/>
 _Inverts the video so it is the mirror reflection_
@@ -333,9 +334,15 @@ _Limits any guest viewer in the group chat room from pulling the video stream at
 * This is like _maxvideobitrate_, but _roombitrate_ only applies to fellow group room guests.
 * Default is already 1200-kbps; no point going higher than that.
 
+**&totalroombitrate={bitrate in kbps}** <br/>
+
 **&maxvideobitrate={bitrate in kbps}** <br/>
-_aliases: maxbitrate, mvb_<br />
-_Limits any viewer of this publisher's stream to pull the video stream at no more than the specified bitrate value_
+_aliases: totalroomvideobitrate, trb<br />
+_The total bitrate a guest in a room can view video streams with; their combined bitrate total of all inbound video streams_
+* Default if not specified is 500 (kbps)
+* Split between the number of streams that guest is viewing
+* Does not override any limits other guests in the room may set for their outbound bandwidth
+* With 6-guests in a room, the default has each guest requesting 100-kbps from each other per stream.
 
 **&maxviewers={value}** <br/>
 _aliases: mv_<br />
@@ -405,6 +412,10 @@ _Maximum packet size of audio in ms. 60ms is common. 30ms is reasonable.
 _Minimum packet size of audio in ms. 10ms is lowest that you can set.
 * If you do not know what this is, you definitely don't want to touch it.
 * Optimized already, but it's available for experimentation and fun if desired.
+
+**&maxpublishers={int}** <br />
+_aliases: mp_<br />
+* Limits the number of remote peer connections that are publishers
 
 **&vbr** <br/>
 _Sets the audio bitrate to be variable, instead of constant, but only when an audio bitrate is manually specified.
@@ -479,7 +490,6 @@ _This tells the remote publishers to send keyframes at a specified rate_
 * Could be useful if packet loss is causing a lot frame corruption
 * If you make it less than 1000ms, you will face a pretty steep drop in video quality.
 * It may not work at all if set too low; under 500ms didn't work at all in my testing.
-
 
 **&director={room name}** <br/>
 _Enters a room as the director, instead of a guest_
