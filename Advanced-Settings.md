@@ -334,15 +334,10 @@ _Limits any guest viewer in the group chat room from pulling the video stream at
 * This is like _maxvideobitrate_, but _roombitrate_ only applies to fellow group room guests.
 * Default is already 1200-kbps; no point going higher than that.
 
-**&totalroombitrate={bitrate in kbps}** <br/>
-
-**&maxvideobitrate={bitrate in kbps}** <br/>
-_aliases: totalroomvideobitrate, trb<br />
-_The total bitrate a guest in a room can view video streams with; their combined bitrate total of all inbound video streams_
-* Default if not specified is 500 (kbps)
-* Split between the number of streams that guest is viewing
-* Does not override any limits other guests in the room may set for their outbound bandwidth
-* With 6-guests in a room, the default has each guest requesting 100-kbps from each other per stream.
+**&maxbitrate={bitrate in kbps}** <br/>
+_aliases: maxvideobitrate, mvb<br />
+_Limits the max video bitrate out for this publisher, per stream out_
+* Not set by default
 
 **&maxviewers={value}** <br/>
 _aliases: mv_<br />
@@ -416,6 +411,14 @@ _Minimum packet size of audio in ms. 10ms is lowest that you can set.
 **&maxpublishers={int}** <br />
 _aliases: mp_<br />
 * Limits the number of remote peer connections that are publishers
+
+**&totalroombitrate={bitrate in kbps}** <br/>
+_aliases: totalroomvideobitrate, trb<br />
+_The total bitrate a guest in a room can view video streams with; their combined bitrate total of all inbound video streams_
+* Default if not specified is 500 (kbps)
+* Split between the number of streams that guest is viewing
+* Does not override any limits other guests in the room may set for their outbound bandwidth
+* With 6-guests in a room, the default has each guest requesting 100-kbps from each other per stream.
 
 **&vbr** <br/>
 _Sets the audio bitrate to be variable, instead of constant, but only when an audio bitrate is manually specified.
