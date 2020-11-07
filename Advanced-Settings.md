@@ -529,6 +529,7 @@ _Hides the OBS.Ninja-branded menu and header bar_
 **&sink={sink device ID}** <br/>
 _Outputs the audio to the specified audio output device, rather than the default_
 * Designed to be used in conjunction with [https://obs.ninja/electron](https://obs.ninja/electron)
+* Device IDs are tied to the browser + domain + cookie session combination.
 
 **&channels={value}** <br/>
 _Specifies the number of output audio channels you wish to mix up or down to_
