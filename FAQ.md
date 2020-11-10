@@ -140,6 +140,14 @@ Other problems? Check [test.webrtc.org](https://test.webrtc.org/) and see if any
 
 In the meantime, [OBS.Ninja/old](https://OBS.Ninja/old) is up, and will remain up until I can resolve all the issues with the new release.  This may solve your issue temporarily.  So if you have this problem , where you see the fullscreen video, but it is just grey and spinning, then it could be a network issue.
 
+## <a name="delayedAudio"></a>Audio is delayed in OBS
+- Might be caused by a Browser-source related bug in OBS.
+- Fully restart OBS and see if that clears the issue
+- You can try to bring in audio via https://obs.ninja/electron instead.  &novideo can be used to ingest just the audio. Route the audio to a virtual audio device and then bring that into OBS as an audio device. Should be in sync this way.
+- OBS.Ninja uses 48000khz sample rate for audio; using this sample rate whenever possible can help keep things in sync
+- Try to avoid overloading your CPU or using too many browser source elements in OBS; OBS Browser Source can get overwhelmed. 
+- VMix could be an alternative to OBS if problems persist; Vmix supports OBS.Ninja also.
+
 ## <a name="audioclicking"></a>Audio Clicking / Popping
 - Bluetooth microphones can cause clicking/popping
 - OBS.Ninja uses 48kHz audio (48000hz), so any software you connect should also use 48-KHz
