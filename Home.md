@@ -27,6 +27,7 @@
 * Known limitation: iOS devices will output audio only to others in group chat.
 ### Common Errors and Known Issues<br />
 * [Grey spinning window](https://github.com/steveseguin/obsninja/wiki/FAQ#greyspin)
+* [Audio is delayed in OBS](https://github.com/steveseguin/obsninja/wiki/FAQ#audio-is-delayed-in-obs)
 * [Audio Clicking or Popping](https://github.com/steveseguin/obsninja/wiki/FAQ#audio-clicking--popping)
 * [Browser source doesn't load when source is a mobile phon or on a cellular network](https://github.com/steveseguin/obsninja/wiki/FAQ#browserload)
 * [Video is pixelated](https://github.com/steveseguin/obsninja/wiki/FAQ#pixelated)
