@@ -30,7 +30,7 @@ To make up a valid stream ID of your own though, choose something with less than
 
 Please report any info that is out of date or incorrect; I do try to keep it up-to-date and accurate, but things slip now and then
 
-## General options
+# General options
 _These options apply for both viewers or publishers of a stream_
 
 **&roomid={value}** <br/>
@@ -192,7 +192,7 @@ _Allows a user to save and then later restore their streaming session settings v
 
 
 
-## Source-side options
+# Source-side options
 _These options are what you'd add to the URL if **pushing** a stream, such as to the end of an iPhone invite URL._
 
 **&push={value}** <br/>
@@ -356,7 +356,7 @@ _Limits the number of viewers allowed_
 * Useful to prevent publicly shared guest links from being crashed due to too many viewer requests
 
 
-## Viewer's (OBS Link) options
+# Viewer's (OBS Link) options
 _These options are what you'd add to the URL if pulling or viewing a stream, such as on the end of the links you are adding to an OBS Browser Source._
 
 **&view={value1,value2,value3,...,valueN}** <br/>
@@ -523,7 +523,6 @@ _passes details on related to the TURN server (if in use)_
 * https://obs.ninja/speedtest performs a connection test using the TURN server.
 * You can see if you are using the TURN server by checking the connection stats window (Left-Click + CTRL while viewing a video)
 * In the stats, "Relay" implies connected to a TURN server. HOST implies connected via a LAN. SRFLX/PRFLX implies connected directly via STUN.
-
 
 **&scene={value}** <br/>
 _Sets a scene, used by 'director'_
