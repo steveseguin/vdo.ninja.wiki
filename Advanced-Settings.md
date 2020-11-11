@@ -509,15 +509,20 @@ _Enters a room as the director, instead of a guest_
 * If the first director refreshes, they will likely still claim the room even if other faux-directors are already connected.
 * Directors have powers over some aspects of those in a group room and its scenes, such as the ability to hangup remote guests
 
-**&turn={username;password;turnserveraddress} or {off}** <br/>
+**&turn={username;password;turnserveraddress} or {false}** <br/>
 _passes details on related to the TURN server (if in use)_
 
-* &turn=false disables the use of turn server
-* Default TURN server address is turn:turn.obs.ninja:443
+* &turn=false or &turn=off disables the use of the TURN servers
 * There is a TURN server provided by default, provided by Steve for free, for now.
-* Using your own TURN server can improve video quality for some users
-* About 1 in 10 users need a TURN server to use OBS Ninja
+* The default OBS.Ninja TURN server address is turn:turn.obs.ninja:443 (well, there are multiple now actually)
+* The provided free TURN servers are located (as of November 2020) in Canada and Germany. Please do not abuse.
+* Using your own TURN server can improve video quality for some users; ideally one hosted locally to your location. Details are provided in the code repo no how to deploy your own (turnserver.md)
+* About 1 in 10 users need a TURN server to use OBS Ninja; if you are having problems, check to see if they are using the TURN server.
 * Using a TURN server can hide your IP address
+* https://obs.ninja/speedtest performs a connection test using the TURN server.
+* You can see if you are using the TURN server by checking the connection stats window (Left-Click + CTRL while viewing a video)
+* In the stats, "Relay" implies connected to a TURN server. HOST implies connected via a LAN. SRFLX/PRFLX implies connected directly via STUN.
+
 
 **&scene={value}** <br/>
 _Sets a scene, used by 'director'_
