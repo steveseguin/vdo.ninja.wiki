@@ -26,8 +26,9 @@ You might notice the Stream ID values I'm using (ie: aaa, bbb, etc); these can b
 
 To make up a valid stream ID of your own though, choose something with less than 31-characters of length and ensure it's AlpHaNuMerIc-only. A stream ID must also not already be in active use, else you will be provided with an error.
 
-
 #### The following options are for VERSION 13 of OBS.Ninja
+
+(note: please report any info that is out of date or incorrect; I do try to keep it up-to-date and accurate, but things slip now and then)
 
 ## General options
 _These options apply for both viewers or publishers of a stream_
