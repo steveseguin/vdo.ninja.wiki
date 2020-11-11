@@ -134,6 +134,12 @@ _Hides the mouse cursor over videos at a CSS level; useful for Electron Capture 
 _aliases: clean_
 _Hides many of the UI elements and pop-ups that may cause unwanted visual elements not desired in a high-stakes live stream_
 
+**&stats** <br />
+_Shows the connection/media stats window by default, without any interaction_
+* On mobile, you can just rapidly touch the display to trigger the stats window instead
+* On desktop, you can hold CTRL (or CMD) and Left-Click a video to get it's stats
+* The Stats URL parameter is for those like VMix users who might not be able to interact with the browser source.
+
 **&transparent** <br/>
 _Makes the background for the website transparent using CSS_
 * This is useful for embedding OBS.Ninja as an IFRAME
