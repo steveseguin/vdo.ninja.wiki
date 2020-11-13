@@ -71,8 +71,9 @@ _Sets the audio mode to stereo and changes default audio settings_
   * Turns off echo-cancellation (default it is on) when publishing
   * Enables higher audio bitrate playback (up to 256-kbps) when listening
 * Stereo audio will not enable if echo-cancellation is turned on
-* If the parameter is used, but left without a value, it is assumed to be set as "1".
+* If the parameter is used, but left without a value, it is treated as a special case.  Please see follow link for more info: https://docs.google.com/spreadsheets/d/1onfIh1hNR1Gh_mthkhmezzWNUMYKMGKPrwx7T428_hc/edit?usp=sharing
 * If the parameter is not used, the default is assumed to be "0"
+
 
 **&obsoff** <br/>
 _aliases: oo_<br />
