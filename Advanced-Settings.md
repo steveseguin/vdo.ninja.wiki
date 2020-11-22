@@ -450,7 +450,7 @@ _Disables all video playback on the local computer, except for any stream ID tha
 _prevents guest room member from seeing or hearing other member's audio or video feeds._
 * Useful for directors who may wish to only issue commands or text chat, but not need to see video or audio.
 
-**&buffer={video and audio buffer in milliseconds)<br/>
+**&buffer={video and audio buffer in milliseconds)** <br/>
 _Sets the video buffer_
 
 * &buffer=0 will force the audio to be in sync with the video, with the video playing back with minimal delay.
