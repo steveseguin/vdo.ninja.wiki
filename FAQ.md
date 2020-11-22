@@ -67,10 +67,10 @@ In some cases, the functionality of [OBS.Ninja](https://OBS.Ninja) may overlap w
 * OBS.Ninja is a project of passion, built by creators for creators, and we like to think it shows.
 
 ## <a name="support"></a>Where can I get support?
-The preferred support mechanism is via [Reddit](https://www.reddit.com/r/obsninja) or [Discord](discord.gg/6RqafB), which offer community-assisted support.  Development issues, feature requests, and bugs are tracked on [Github](https://github.com/steveseguin/obsninja). For mission critical support issues, or business-related inquiries, you can contact Steve directly.
+The preferred support mechanism is via [Reddit](https://www.reddit.com/r/obsninja) or [Discord](https://discord.gg/6RqafB), which offer community-assisted support.  Development issues, feature requests, and bugs are tracked on [Github](https://github.com/steveseguin/obsninja). For mission critical support issues, or business-related inquiries, you can contact Steve directly.
 
 ## <a name="reportbug"></a>Where can I report a bug?
-It is most helpful to report bugs via the official [Github](https://github.com/steveseguin/obsninja).  While we monitor the [Reddit](https://www.reddit.com/r/obsninja) and [Discord](discord.gg/6RqafB) channels, it is easy to miss issues/details that occur in comments and older threads. 
+It is most helpful to report bugs via the official [Github](https://github.com/steveseguin/obsninja).  While we monitor the [Reddit](https://www.reddit.com/r/obsninja) and [Discord](https://discord.gg/6RqafB) channels, it is easy to miss issues/details that occur in comments and older threads. 
 
 ## <a name="justobs"></a>Can I use OBS.Ninja with other broadcast software?
 The technologies used in the creation of [OBS.Ninja](https://OBS.Ninja) are application agnostic.  It doesn’t know how the output URL is being used.  To that end, any software that can use a browser-based source or has window-capture capabilities should be compatible with OBS.Ninja.
