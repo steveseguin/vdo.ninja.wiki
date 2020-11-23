@@ -27,8 +27,8 @@ You might notice the Stream ID values I'm using (ie: aaa, bbb, etc); these can b
 To make up a valid stream ID of your own though, choose something with less than 31-characters of length and ensure it's AlpHaNuMerIc-only. A stream ID must also not already be in active use, else you will be provided with an error.
 
 #### Community created tools and aids can be found here
-[Printable Cheat-Sheets with these options can be found here](https://github.com/steveseguin/obsninja/blob/quickstart/README.md)
-[A wizard-style Link Generator can be found here](http://linkgen.obs.ninja/)
+ - Printable Cheat-Sheets with these options can [be found here](https://github.com/steveseguin/obsninja/blob/quickstart/README.md)
+ - A wizard-style Link Generator can [be found here](http://linkgen.obs.ninja/)
 
 ### The following options are for VERSION 13 of OBS.Ninja
 
