@@ -16,6 +16,8 @@
 * [General Options](https://github.com/steveseguin/obsninja/wiki/Advanced-Settings#general-options)
 * [Push-side Options](https://github.com/steveseguin/obsninja/wiki/Advanced-Settings#source-side-options)
 * [View-side Options](https://github.com/steveseguin/obsninja/wiki/Advanced-Settings#viewers-obs-link-options)
+* [Wizard-style Link Generator](http://linkgen.obs.ninja/)
+* [Cheat Sheet for Advanced Settings](https://github.com/steveseguin/obsninja/blob/quickstart/README.md)
 ### APIs, IFRAME messaging, and third-party development 
 * [Please see the follow example IFRAME-based app for sample source code](https://obs.ninja/iframe)
 * More documentation and examples coming soon..
