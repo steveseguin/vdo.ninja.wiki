@@ -37,8 +37,8 @@ Please report any info that is out of date or incorrect; I do try to keep it up-
 # General options
 _These options apply for both viewers or publishers of a stream_
 
-**&roomid={value}** <br/>
-_aliases: room, r_<br />
+**&room={value}** <br/>
+_aliases: roomid, r_<br />
 _Sets a room id for the session to join_
 
 * Rooms broadcast to all participants who has joined and chat messages
@@ -57,6 +57,7 @@ _Sets a password to view a stream or to join a room._
 * Passwords apply to both Stream IDs and Room IDs.
 * Please use alphanumeric-characters only; spaces or other characters may cause the mechanism to fail.
 * Passwords are CASE-SENSITIVE; mobile users should watch-out for auto-capitalization when entering them.
+* Adding &hash=HASH_VALUE will act as if &password as added
 
 **&stereo={0,1,2,3,4}** <br/>
 _aliases: s, proaudio_<br />
@@ -77,7 +78,6 @@ _Sets the audio mode to stereo and changes default audio settings_
 * Stereo audio will not enable if echo-cancellation is turned on
 * If the parameter is used, but left without a value, it is treated as a special case.  Please see follow link for more info: https://docs.google.com/spreadsheets/d/1onfIh1hNR1Gh_mthkhmezzWNUMYKMGKPrwx7T428_hc/edit?usp=sharing
 * If the parameter is not used, the default is assumed to be "0"
-
 
 **&obsoff** <br/>
 _aliases: oo_<br />
@@ -549,6 +549,11 @@ _Outputs the audio to the specified audio output device, rather than the default
 * Designed to be used in conjunction with [https://obs.ninja/electron](https://obs.ninja/electron)
 * Device IDs are tied to the browser + domain + cookie session combination.
 
+**&outputdevice={label}** <br/>
+_aliases: od_<br />
+_Like &sink, but selects the audio output device based on a partial string that matches the device's label/name_
+* Matches on "string contains"; lower case, with underscores marking special characters or spaces.
+
 **&channels={value}** <br/>
 _Specifies the number of output audio channels you wish to mix up or down to_
 * designed to be used with &channeloffset
@@ -561,3 +566,4 @@ _Shifts audio channels 0 and 1 up channels, based on the offset value_
 * Does not work with all audio output devices and may require experimentation
 
 Please see here for detailed testing results with different audio devices: https://docs.google.com/spreadsheets/d/1R-y7xZ2BCn-GzTlwqq63H8lorXecO02DU9Hu4twuhuA/
+
