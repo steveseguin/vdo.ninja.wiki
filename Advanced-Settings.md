@@ -167,6 +167,7 @@ _Styles lets you select how media elements are displayed in OBS and for guests; 
 * Styles are experimental and will undergo change, tweaks, and likely there are more to come.
 
 **&hideheader** <br/>
+_aliases: &noheader_
 _Hides just the top header-bar. This could be useful for hiding OBSN branding, making videos a bit larger at times, or for IFRAME use-case applications_
 
 **&label={somename}** <br/>
@@ -453,6 +454,14 @@ _Disables all video playback on the local computer, except for any stream ID tha
 **&noaudio&novideo** <br/>
 _prevents guest room member from seeing or hearing other member's audio or video feeds._
 * Useful for directors who may wish to only issue commands or text chat, but not need to see video or audio.
+
+**&broadcast={xxx}** <br />
+_Like &novideo, but with some extras added to make setup of large group rooms easier_
+* Disables the local video preview
+* Disables the video from other guests, unless their stream ID is specified as the {xxx} value.
+* If left empty, it allows the DIRECTOR's video to appear, even if the director's stream ID is not known.
+* Hides the audio-only guest windows that would appear normally; this is akin to &style=1
+* Disables the top page header (&noheader)
 
 **&buffer={video and audio buffer in milliseconds)** <br/>
 _Sets the video buffer_
