@@ -275,7 +275,7 @@ _Pre-configures the selected video device_
 * 0 will disable the video camera automatically. No option to change it during setup is provided.
 * It can be changed after the connection has been established though
 * Useful for helping a remote guest skip-past the complex setup of their camera/audio.
-* You can pass a string name, with underscores in place of spaces, to auto-select a video device that has a label starting with that same string.
+* You can pass a string name, with underscores in place of spaces, to auto-select a video device that has a label containing that same string.
 
 **&audiodevice={0 or 1 or a string_name}** <br/>
 _aliases: adevice, ad_<br />
@@ -284,7 +284,7 @@ _Pre-configures the selected audio device_
 * 0 will disable audio source automatically. No option to change it during setup is provided.
 * It can be changed after the connection has been established though
 * Useful for helping a remote guest skip-past the complex setup of their camera/audio.
-* You can pass a string name, with underscores in place of spaces, to auto-select an audio device that has a label starting with that same string.
+* You can pass a string name, with underscores in place of spaces, to auto-select an audio device that has a label containing that same string.
 
 **&device={0,1, or string_name** <br/>
 _Same as &audiodevice or &videodevice, but applies to both_
