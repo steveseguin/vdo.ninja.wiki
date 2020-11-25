@@ -553,6 +553,8 @@ _Outputs the audio to the specified audio output device, rather than the default
 _aliases: od_<br />
 _Like &sink, but selects the audio output device based on a partial string that matches the device's label/name_
 * Matches on "string contains"; lower case, with underscores marking special characters or spaces.
+* &sink takes priority, if used, and &sink is more strict in matching.
+* &outputdevice=labelname is consistent across domains / cookie sessions, while &sink=deviceid isn't.
 
 **&channels={value}** <br/>
 _Specifies the number of output audio channels you wish to mix up or down to_
