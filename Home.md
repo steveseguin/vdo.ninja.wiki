@@ -18,9 +18,9 @@
 * [View-side Options](https://github.com/steveseguin/obsninja/wiki/Advanced-Settings#viewers-obs-link-options)
 * [Wizard-style Link Generator](http://linkgen.obs.ninja/)
 * [Cheat Sheet for Advanced Settings](https://github.com/steveseguin/obsninja/blob/quickstart/README.md)
-### APIs, IFRAME messaging, and third-party development 
-* [Please see the follow example IFRAME-based app for sample source code](https://obs.ninja/iframe)
-* More documentation and examples coming soon..
+### APIs, IFRAME messaging, and third-party development
+* [OBS.Ninja's IFRAME API documentation - early draft](https://github.com/steveseguin/obsninja/blob/master/IFRAME.md)
+* [Developer's IFRAME API sandbox and sample source code](https://obs.ninja/iframe)
 * [HOT KEYS: Toggle mute with the keyboard, etc.](https://github.com/steveseguin/obsninja/issues/304)
 * [Add OBS.Ninja to OBS as a dock-interface](https://www.reddit.com/r/OBSNinja/comments/he1exp/created_a_dock_for_obs_helps_you_generate/)
 ### [Group Chat](https://github.com/steveseguin/obsninja/wiki/FAQ#groupchat)<br/>
