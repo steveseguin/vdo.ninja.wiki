@@ -405,4 +405,4 @@ OBS.Ninja on its own does not use cookies, except for some opt-in cookies for st
 
 Deploying the OBS.Ninja code yourself will still reveal your IP address to some servers, such as STUN/TURN/WSS servers, which are needed for webRTC to function. The OBS.Ninja hosted and operated servers do not collect personal data, although it may be possible that some error or system logs occasionally might log an IP address. These are generally cleared and are not stored longer than needed to ensure reliable and bug-free service. 
 
-OBS.Ninja cannot guarantee privacy or security, despite it's efforts to protect you. You use the site, code, or service at your own risk and acceptance. Questions or requests related to privacy can be made out to steve@seguin.email. 
+OBS.Ninja cannot guarantee privacy or security, despite its efforts to protect you. You use the site, code, or service at your own risk and acceptance. Questions or requests related to privacy can be made out to steve@seguin.email. 
