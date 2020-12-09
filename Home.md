@@ -59,6 +59,7 @@
 ##### * [Firefox](https://github.com/steveseguin/obsninja/wiki/FAQ#firefox)
 
 # Guide's and How-to's
+* [How to stream from OBS.Ninja (a group scene or solo stream) into a Zoom meeting with High-Quality!](https://docs.google.com/document/d/e/2PACX-1vR_5D2BSi_SJ8_g-GGnC_DtoX7HYEhzPvGlLExMasWh3UBpRv-x8Bj0tbdYIXjfgzImVHd-oNJbOTYb/pub)
 * [How to turn your mobile phone camera into a webcam with OBS.ninja (Quick Guide)](https://docs.google.com/document/d/e/2PACX-1vSttd6fJYHe9fzMIaa7z4YEwEArgxyBNPNSLk-3zm63Kdk0fJbR1uSyjjVxyIorA9Y_gSnYfBbZnx0Y/pub)
 * [Passing parameters via the URL to achieve your desired stream settings](https://github.com/steveseguin/obsninja/wiki/Advanced-Settings)
 * [Add custom backgrounds and live video effects](https://snapcamera.snapchat.com/)
