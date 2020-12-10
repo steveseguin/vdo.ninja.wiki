@@ -47,10 +47,11 @@
 * [Video doesn't mirror anymore when going full-screen](https://github.com/steveseguin/obsninja/issues/325)
 ### [Fail-Safes and Backup options offered by OBS.Ninja](https://github.com/steveseguin/obsninja/wiki/When-things-don't-work---Fail-safes-and-backups)
 * [the Backup version of OBS.Ninja](https://backup.obs.ninja)
-* [July's version of OBS.Ninja](https://obs.ninja/v9)
+* [Previous version of OBS.Ninja](https://obs.ninja/v13)
 * [Diagnostic Speedtest hosted by OBS.Ninja](https://obs.ninja/speedtest)
 * [Live Support via Discord Chat](https://discord.gg/sk4caKg)
-* [Alternative Domain Name of OBS.Ninja](https://rtc.ninja)
+* [Generic Alternative Domain Name of OBS.Ninja](https://rtc.ninja)
+* [VMIX related Domain Name of OBS.Ninja](https://vmix.ninja)
 * [Source Code for Self-hosting the Website](https://github.com/steveseguin/obsninja)
 ### [Platform Specific Issues](https://github.com/steveseguin/obsninja/wiki/FAQ#platform)<br/>
 ##### * [MacOS](https://github.com/steveseguin/obsninja/wiki/FAQ#MacOS)
