@@ -30,6 +30,7 @@
 * Known limitation: iOS devices will output audio only to others in group chat.
 * [How do I access independent streams for each room guest?](https://docs.google.com/document/d/e/2PACX-1vQQhCm32yoe4B6UnzoAK0FwKqj_k3Tbox71YZR1CMskGRt2-KejkIcVeHmiWQ_9AgZcjro5Gd09TXbA/pub)
 ### Common Errors and Known Issues<br />
+* [OBS.Ninja doesn’t show up in OBS or is Choppy](https://docs.google.com/document/d/e/2PACX-1vRh8M6XZhy3dcgJP8ljqyVy35o1_Z6U2B1Gm-KSQlMAwSI1EuBi52rsOjiNwoPJY9T5UC4oM_6ByQgi/pub)
 * [Grey spinning window](https://github.com/steveseguin/obsninja/wiki/FAQ#greyspin)
 * [Audio is delayed in OBS](https://github.com/steveseguin/obsninja/wiki/FAQ#audio-is-delayed-in-obs)
 * [Audio Clicking or Popping](https://github.com/steveseguin/obsninja/wiki/FAQ#audio-clicking--popping)
