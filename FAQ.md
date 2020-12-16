@@ -331,6 +331,7 @@ To capture audio on macOS at present you'll need a virtual audio cable; somethin
 * iShowYou - https://obsproject.com/forum/resources/os-x-capture-audio-with-ishowu-audio-capture.505/
 * Soundflower (old, but supports multi-channel) - https://rogueamoeba.com/freebies/soundflower/
 
+With the above software, you can also share and stream your macOS desktop audio: [Guide Here](https://kast.zendesk.com/hc/en-us/articles/360031463111-How-to-stream-computer-audio-on-a-Mac)
 
 Another solution is to either run Bootcamp on your Apple device, or use the cloud to host OBS remotely.
 
