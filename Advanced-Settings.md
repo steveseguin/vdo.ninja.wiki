@@ -411,7 +411,7 @@ Auto starts when the camera/audio device is ready.
 
 * Useful for helping a remote guest skip-past the complex setup of their camera/audio.
 
-### <a name="aec"></a> aec={1|0}`
+### <a name="aec"></a> `aec={1|0}`
 
 * Aliases:
     * `ec`
