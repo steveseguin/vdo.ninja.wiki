@@ -400,6 +400,10 @@ Disables the local self video preview.
 
 * If you don't want to see yourself when in a group chat, this will hide your video.
 
+### `nosettings`
+
+Disables the local settings button. You won't be able to change video or audio feeds after initially selecting them. This prevents guests accidentally changing their webcam or microphone after entering a room.
+
 ### `autostart`
 
 * Aliases:
