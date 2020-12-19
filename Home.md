@@ -67,6 +67,7 @@
 * [How to stream from OBS.Ninja (a group scene or solo stream) into a Zoom meeting with High-Quality!](https://docs.google.com/document/d/e/2PACX-1vR_5D2BSi_SJ8_g-GGnC_DtoX7HYEhzPvGlLExMasWh3UBpRv-x8Bj0tbdYIXjfgzImVHd-oNJbOTYb/pub)
 * [How to Output from OBS into Stage Ten](https://docs.google.com/document/d/e/2PACX-1vSALGzwYiMqRe1aQ61PClxQSDQFDwW2P_bP2ZWVPwn_1NvJuIDu6Xs08BKSEy9fQB1xUQGNBSh2ezKp/pub)
 * [How to use OBS.Ninja to output to Google Hangouts, Zoom, and more](https://docs.google.com/document/d/e/2PACX-1vSDPs--Oxjc7Omu2gPTrMzmZDrduaYs18kMtvB_HAXRaEBPtlGjVgMXMzvOoLMCtldfFtJzHAZVYHXS/pub)
+* [Info on using "chrome.exe --autoplay-policy=no-user-gesture-required" to force Auto-play in Chrome](https://developers.google.com/web/updates/2017/09/autoplay-policy-changes)
 * [How to send the audio/video output of one OBS to another OBS](https://docs.google.com/document/d/e/2PACX-1vSkVuByTr3mre52L69WEAyH_a76WCmZolyzEAHvA6-yz_U5ToxwEp5r1A0jxdhmz93ptUOrNQqcTs0Z/pub)
 
 
