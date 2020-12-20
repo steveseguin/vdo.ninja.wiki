@@ -19,8 +19,10 @@ You can configure a publisher with a label by using `&label=some_name` or by jus
 
 * Font-size of labels will adjust slightly based on the window size
 * Underscores "_" used in label values will be replaced by spaces, allowing for word separation.
+![](https://i.imgur.com/Bk6mreW.png)
 * CSS of the styles can be set via the OBS browser source stylesheet window. The CSS class name you can customize is called "video-label"
-* There are some "preset" styles you can use by passing  skype, ninjablue, toprounded, fire, teams, OR zoom as a value. For example: `&showlabel=fire`
+* There are some "preset" styles you can use by passing  **skype**, **ninjablue**, **toprounded**, **fire**, **teams**, OR **zoom** as a value. For example: `&showlabel=fire`
+![](https://i.imgur.com/rr7IDxX.png)
 
 ## Improved Video aspect ratio change detection algorithm 
 
@@ -41,9 +43,14 @@ Added a compressor, limiter, and equalizer for the guests to tinker with.
 ## Change audio processing live
 You can change settings like Audio echo cancellation, noise suppression, and auto-gain dynamically during a live stream now. This will cause the video to flicker with some browsers and will only show if the browser supports it.
 
+![](https://i.imgur.com/mv11FED.png)
+
+
 ## New TURN Servers
 New TURN servers added to LA, Chicago, and I think New York? Anyways, these are all UDP-based TURN servers, while the previous set were TCP-based. 
-You can check what TURN server you are connected to via the stats debug menu. (Ctrl + Left-click on PC; Command+LeftClick on macOS).  UDP vs TLS is listed, along with the IP address, which opens up to show the hosted location of the TURN server. Check it out with https://obs.ninja/speedtest/beta
+You can check what TURN server you are connected to via the stats debug menu. (Ctrl + Left-click on PC; Command+LeftClick on macOS).  UDP vs TLS is listed, along with the IP address, which opens up to show the hosted location of the TURN server. Check it out with https://obs.ninja/speedtest/beta  
+![](https://i.imgur.com/BGtsj6g.png)
+
 
 ## UI/UX Tweaks
 * Scroll bar in the stats menu doesn’t keep trying to scroll back up with each refresh  
@@ -53,18 +60,26 @@ You can check what TURN server you are connected to via the stats debug menu. (C
 * I changed the "Glasses" icon that appears in the top-right of videos to a HQ and LQ icon instead. This button makes the video fill the window and increases the video bitrate to at least 1200-kbps. Useful for seeing detail in a screen-share while in a group room.
 * If entering the room "test", you’ll get a notice now alerting you to the fact it’s not a secure room to be joining. Many users seem surprised to see the room is rarely empty, so I hope this helps that out.  
 * Added a notice to the Transfer room popup, alerting users that rooms being transferred to need to share the same password as the originating room.  
-* Added a button that lets a user reload the video camera device without selecting another device first.  
+* Added a button that lets a user reload the video camera device without selecting another device first.
+![](https://i.imgur.com/4ORA8Du.png)
 * An incorrect password (with `&hash` used) returns a more stylized error message now.  
 * If you hold CTRL (or command) when muting/unmuting the speaker output, it will force the audio output destinations to be reconnected.  Should be useful for me to debug audio issues in the future, such as when your sound suddenly stops working.  
-* The microphone icon in the bottom control bar now glows green on local mic activity. May change later.  
-* Added a Reset button to the URL link invite generator.  
-* Added a AUDIO ACTIVITY indicator in the top-right of the inbound videos. You can now see who is talking. You can force this on in the SCENE links by using `&style=3` as well, as it doesn’t show up there by default otherwise.  Disabling audio processing will hide this all, as well. (`&noap`)  
+* The microphone icon in the bottom control bar now glows green on local mic activity. May change later.
+![](https://i.imgur.com/4kqDXZO.png)
+* Added a Reset button to the URL link invite generator.
+![](https://i.imgur.com/soMda0S.png)
+* Added a AUDIO ACTIVITY indicator in the top-right of the inbound videos. You can now see who is talking. You can force this on in the SCENE links by using `&style=3` as well, as it doesn’t show up there by default otherwise.  Disabling audio processing will hide this all, as well. (`&noap`)
+![](https://i.imgur.com/JI0YBQd.png)
 * Removed the header from iOS when invited as a guest.  Just trying to free up more space where needed.  
-* Improved the play button. Opaque and easier to see now.  
+* Improved the play button. Opaque and easier to see now.
+![](https://i.imgur.com/rcQAzds.png)
 
 ## Tools
 * Jcalado has revamped the Speed Test to be pretty dapper and stylish. Graphs and more.
 * The Speed Test contains more accurate packet-loss values and a "quality limitation reason" output now for publishers. This Quality LImitation value defines why a stream you are outputting isn't performing well; CPU or Network issues are options, if there are issues.
+
+![](https://i.imgur.com/IyCl0iJ.png)
+
 * Jcalado again rescues us with an updated [https://obs.ninja/devices](https://obs.ninja/devices) page that lists available devices, but also it can be used to find the audio-device ID for a given audio output destination. An alternative to using the Electron Capture app. And you just need to click to copy to the clipboard.
 
 ## Improved reconnection logic
@@ -78,6 +93,7 @@ The Share Website feature is experimental; it allows you to share third-party we
 
 ## Chat window pop out
 The chat window can now Pop Out, allowing  you to type and read messages from another window. This cannot be shared cross-browsers, as it uses in-browser messaging. 
+![](https://i.imgur.com/0qTu1wU.png)
 
 ## Translations
 * The Language translator has been improved. It now supports placeholder text and tool-tip text. Please feel free to update translation files on github if not fully translated.
@@ -87,8 +103,12 @@ The chat window can now Pop Out, allowing  you to type and read messages from an
 * The `&enhance` flag was added; this causes the Viewer of a stream to request its publishers to prioritize encoding and network sending of the audio stream. If you are facing clicking sounds as a viewer, such as with an OBS view link, this might help reduce audio clicking.
 * The parameter `&iframe` (aka `&website`) is added; this allows you to share a website with viewers. Please be aware this is still an experimental feature.
 * There are toggles for Advanced Video and Audio in the settings menu now. You can disable access to the settings menu by adding `&nosettings`.
-* Added a RAISE YOUR HAND feature, via an icon in the guest’s control bar. It causes a yellow button to appear on the director’s page when pressed. You can enable this with the `&hands` feature, added to the guests' URL link.
+![](https://i.imgur.com/yEff0q9.png)
+
+* Added a RAISE YOUR HAND feature, via an icon in the guest’s control bar. It causes a yellow button to appear on the director’s page when pressed. You can enable this with the `&hands` feature, added to the guests' URL link.  
+![](https://i.imgur.com/uI9wXMx.png)
 * Added an option user control button that lets them screen share without needing to open the settings tab. You need to add `&ssb` to enable it. It’s not quite perfect yet, but I’m interested to hear feedback regarding it.
+![](https://i.imgur.com/KKIYfTf.png)
 * `&nopreview` now works when doing screensharing.
 * Added `&exclude=xxx,yyy,zzz` as a new parameter, which is like `&view`, but in reverse. Any stream ID added to the list of values will NOT be allowed to load. So, you can eliminate specific publishers in a room from loading in your group video layout.(no audio or chat either)
 * `&audiooutput` is now an alias of `&outputdevice` / `&od`.
@@ -108,10 +128,13 @@ The chat window can now Pop Out, allowing  you to type and read messages from an
 * If you leave `&director` as a URL parameter blank, it will create a random room name for you. 
 * There’s a checkmark option for setting up a group room with the `&broadcast` URL flag already added. This has it so any guest joining the room with the generated links will only be able to see the director's video. The other guests in the room can be heard, but not seen. This allows for larger group sizes.
 * Added an option to set the Default Video codec in the Director’s room during room setup. (appends the codec request to the SCENE links only)
+![](https://i.imgur.com/uFM1BD8.png)
 * The Invite and Scene links in the Director’s room can now be toggled as hidden or not. This frees up room in the Director’s room.
-* Volume activity levels are also seen in the Director’s room
+* Volume activity levels are also seen in the Director’s room  
+![](https://i.imgur.com/MGPBh2c.png)
 * When you publish your mic or camera as a Director now, I update the URL to show your stream ID.  You can also manually set  your own stream ID when joining the director’s room by adding `&push=STREAMIDVALUE`
-* I moved the Push to Talk button in the Director’s room to the bottom and renamed it. 
+* I moved the Push to Talk button in the Director’s room to the bottom and renamed it.
+![](https://i.imgur.com/OyBRq3w.png)
 
 ## Other
 * www.obs.ninja now redirects to [obs.ninja](https://obs.ninja); this avoids potential mismatched domain problems.
@@ -136,3 +159,4 @@ A guide on how to Stream from OBS.Ninja into Zoom without OBS. (trying to minimi
 
 ## IFRAME API
 * Added an IFRAME API to let a user remotely control the tally light for a guest via the IFRAME API.  sceneState=true | false.  See [https://obs.ninja/iframe](https://obs.ninja/iframe) for a dev sandbox.
+![](https://i.imgur.com/glRIssi.png)
