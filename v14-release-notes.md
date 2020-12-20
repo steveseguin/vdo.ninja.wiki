@@ -1,15 +1,15 @@
 # New features at a glance
 
-* Guest labels
-* Improved video aspect ratio change handling
-* Remote mute guests
-* Reworked audio pipeline
-* Reworked reconnection logic
-* More TURN servers
-* Raise hand feature
-* Audio activity indicator
-* Improved director room
-* More parameters
+* [Guest labels](#guest-labels)
+* [Improved video aspect ratio change handling](#improved-video-aspect-ratio-change-detection-algorithm)
+* [Remote mute guests](#remote-volume-control)
+* [Reworked audio pipeline](#reworked-audio-pipeline)
+* [Improved reconnection logic](#improved-reconnection-logic)
+* [More TURN servers](#new-turn-servers)
+* [Raise hand feature](#more-parameters)
+* [Audio activity indicator](#more-parameters)
+* [Improved director room](#improved-director-room)
+* [And so much more...](#more-parameters)
 
 ## Guest labels
 Display name labels have been added as a video overlay option. Thank to Jcalado for helping out here and for creating a set of styles.  
