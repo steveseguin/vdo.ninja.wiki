@@ -49,6 +49,7 @@ You can change settings like Audio echo cancellation, noise suppression, and aut
 ## New TURN Servers
 New TURN servers added to LA, Chicago, and I think New York? Anyways, these are all UDP-based TURN servers, while the previous set were TCP-based. 
 You can check what TURN server you are connected to via the stats debug menu. (Ctrl + Left-click on PC; Command+LeftClick on macOS).  UDP vs TLS is listed, along with the IP address, which opens up to show the hosted location of the TURN server. Check it out with https://obs.ninja/beta/speedtest
+
 ![](https://i.imgur.com/BGtsj6g.png)
 
 
