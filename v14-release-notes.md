@@ -56,7 +56,7 @@ You can check what TURN server you are connected to via the stats debug menu. (C
 * Scroll bar in the stats menu doesn’t keep trying to scroll back up with each refresh  
 * Listed Labels and Stats in the stats debug window are less buggy when there are more than one stream active  
 * There’s a drop down button on the main page that reveals a few new buttons. File share, Share Website, Speed Test, and a link to OBS.Ninja documentation.  
-* Added a Bug Submission button in the bottom right. It shows up when an error occurs in the code; clicking it lets you submit that error information to an OBS.Ninja error reporting server. Only the console log errors are submitted.  
+* Added a Bug Submission button in the bottom right. It shows up when an error occurs in the code; clicking it lets you submit that error information to an OBS.Ninja error reporting server. Only the console log errors and user-agent info is submitted.  
 * I changed the "Glasses" icon that appears in the top-right of videos to a HQ and LQ icon instead. This button makes the video fill the window and increases the video bitrate to at least 1200-kbps. Useful for seeing detail in a screen-share while in a group room.
 * If entering the room "test", you’ll get a notice now alerting you to the fact it’s not a secure room to be joining. Many users seem surprised to see the room is rarely empty, so I hope this helps that out.  
 * Added a notice to the Transfer room popup, alerting users that rooms being transferred to need to share the same password as the originating room.  
