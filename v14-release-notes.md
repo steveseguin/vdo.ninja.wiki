@@ -114,7 +114,7 @@ The chat window can now Pop Out, allowing  you to type and read messages from an
 * `&audiooutput` is now an alias of `&outputdevice` / `&od`.
 * You can use the URL parameter `&controlroombitrate` or `&crb` to allow a guest to control their total allow room video bitrate. When added, a slider appears in the guest’s settings menu. For guests that have limited CPU or Network bandwidth, lowering this slider will reduce the video bitrate of incoming video streams.
 * Added `&ptime` as an advanced audio URL parameter, Setting ptime or minptime to be like 60 might reduce audio clicking in some cases, although the browser defaults are set by default. Ptime represents the packet size in milliseconds of audio streams.
-* Useinbandfec is not to be true always if `&stereo` or custom audio bitrates are used; overriding browser defaults. I’m hoping this reduces audio clicking if on bad WiFi.
+* Useinbandfec is now enabled if `&stereo` or custom audio bitrates are used; overriding browser defaults. I’m hoping this reduces audio clicking if on bad WiFi.
 * `&latency=NN` is a new URL parameter, which can be applied to the publisher of an audio stream. The browser default tends to be 10 milliseconds, but 20 or 30 might be a useful option to help reduce audio clicking caused by buffer underruns. The latency value sets the LatencyHint value of the WebAudio audioContext function.
 * Added `&pass` and `&pw` as aliases for `&password`
 * Added a `&cleandirector` URL parameter which hides the invite links and help information in the director’s room. This allows for a nice clean window.
