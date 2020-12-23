@@ -11,6 +11,8 @@
 * [Improved director room](#improved-director-room)
 * [And so much more...](#more-parameters)
 
+[Demonstration Video Link here](https://youtu.be/3D7R94bBcAw)
+
 ## Guest labels
 Display name labels have been added as a video overlay option. Thank to Jcalado for helping out here and for creating a set of styles.  
 You can configure a publisher with a label by using `&label=some_name` or by just leaving it blank; `&label`.  If blank, it will prompt for the user’s input.
