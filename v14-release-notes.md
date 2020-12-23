@@ -11,7 +11,7 @@
 * [Improved director room](#improved-director-room)
 * [And so much more...](#more-parameters)
 
-[Demo of new features in Video format here](https://youtu.be/3D7R94bBcAw)
+[Demo of new features in Video format here](https://youtu.be/3D7R94bBcAw?t=144)
 
 ## Guest labels
 Display name labels have been added as a video overlay option. Thank to Jcalado for helping out here and for creating a set of styles.  
