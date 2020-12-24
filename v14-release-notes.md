@@ -110,7 +110,7 @@ The chat window can now Pop Out, allowing  you to type and read messages from an
 
 * Added a RAISE YOUR HAND feature, via an icon in the guest’s control bar. It causes a yellow button to appear on the director’s page when pressed. You can enable this with the `&hands` feature, added to the guests' URL link.  
 ![](https://i.imgur.com/uI9wXMx.png)
-* Added an option user control button that lets them screen share without needing to open the settings tab. You need to add `&ssb` to enable it. It’s not quite perfect yet, but I’m interested to hear feedback regarding it.
+* - A new screen-share button was added.  You can FORCE it on with &ssb, or hide it with &nosettings. The UX for screen sharing is not quite perfect yet, but I’m interested to hear feedback regarding it.  If you toggle the button off, it will open the settings menu currently, letting you change to a different video device --- It does not STOP the screen sharing when pressed. Not yet at least. (maybe in v15)
 ![](https://i.imgur.com/KKIYfTf.png)
 * `&nopreview` now works when doing screensharing.
 * Added `&exclude=xxx,yyy,zzz` as a new parameter, which is like `&view`, but in reverse. Any stream ID added to the list of values will NOT be allowed to load. So, you can eliminate specific publishers in a room from loading in your group video layout.(no audio or chat either)
