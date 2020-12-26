@@ -32,9 +32,10 @@
 ### Common Errors and Known Issues
 * [OBS.Ninja doesn’t show up in OBS or is Choppy](https://docs.google.com/document/d/e/2PACX-1vRh8M6XZhy3dcgJP8ljqyVy35o1_Z6U2B1Gm-KSQlMAwSI1EuBi52rsOjiNwoPJY9T5UC4oM_6ByQgi/pub)
 * [Grey spinning window](https://github.com/steveseguin/obsninja/wiki/FAQ#greyspin)
+* [OBS.Ninja on Mobile won't work](https://docs.google.com/document/d/e/2PACX-1vSU4E-U0452hxG9rUTOpVzyRvxkTiD-vsMCD2xwvP08TEMKxuwnd3yHxG0o30sQ5a_p3xV7eJJnFhX2/pub)
 * [Audio is delayed in OBS](https://github.com/steveseguin/obsninja/wiki/FAQ#audio-is-delayed-in-obs)
 * [Audio Clicking or Popping](https://github.com/steveseguin/obsninja/wiki/FAQ#audio-clicking--popping)
-* [Browser source doesn't load when source is a mobile phon or on a cellular network](https://github.com/steveseguin/obsninja/wiki/FAQ#browserload)
+* [Browser source doesn't load when source is a mobile phone or on a cellular network](https://github.com/steveseguin/obsninja/wiki/FAQ#browserload)
 * [Video is pixelated](https://github.com/steveseguin/obsninja/wiki/FAQ#pixelated)
 * [Video freezes mid-stream](https://github.com/steveseguin/obsninja/wiki/FAQ#freezes)
 * [Is the OBS.ninja server down?](https://github.com/steveseguin/obsninja/wiki/FAQ#down)
