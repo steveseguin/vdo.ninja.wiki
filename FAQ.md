@@ -327,8 +327,9 @@ As such, for the vast majority of macOS users, I recommend instead using the Ele
 To capture audio on macOS at present you'll need a virtual audio cable; something to loopback the audio-output back into the system as an input source. Some software options include:
 
 * Blackhole (Free) - https://existential.audio/blackhole/
+* VB Cable (Donationware) - https://vb-audio.com/Cable/
 * Loopback (fantastic, but $$) - https://rogueamoeba.com/loopback/ or https://rogueamoeba.com/audiohijack/ (untested)
-* iShowYou - https://obsproject.com/forum/resources/os-x-capture-audio-with-ishowu-audio-capture.505/
+* iShowU - https://obsproject.com/forum/resources/os-x-capture-audio-with-ishowu-audio-capture.505/
 * Soundflower (old, but supports multi-channel) - https://rogueamoeba.com/freebies/soundflower/
 
 With the above software, you can also share and stream your macOS desktop audio: [Guide Here](https://kast.zendesk.com/hc/en-us/articles/360031463111-How-to-stream-computer-audio-on-a-Mac)
