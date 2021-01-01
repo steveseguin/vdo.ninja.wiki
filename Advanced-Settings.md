@@ -70,6 +70,10 @@ Sets a room id for the session to join.
 
 ### <a name="password"></a> `password[=some-password]`
 
+* Aliases:
+    * `pass`
+    * `pw`
+
 Sets a password to view a stream or to join a room.
 
 * If no password value is provided via the URL parameter, the system will prompt for one when connecting
@@ -195,6 +199,10 @@ Hides the mouse cursor over videos at a CSS level; useful for Electron Capture w
     * `clean`
 
 Hides many of the UI elements and pop-ups that may cause unwanted visual elements not desired in a high-stakes live stream.
+
+### `cleandirector`
+
+Hides the invite URL options in the Director's room, allowing for a cleaner looking interface. Useful if using IFRAMES I maybe.
 
 ### `stats`
 
@@ -428,6 +436,18 @@ Disables the local self video preview.
 
 Disables the local settings button. You won't be able to change video or audio feeds after initially selecting them. This prevents guests accidentally changing their webcam or microphone after entering a room.
 
+* Hides the screen-share button as well.
+
+### `ssb`
+
+Forces the screen-share button to appear for guests, even if they are on an incompatible device or are using &nosettings.
+
+### `hands`
+
+Enables a "Raise Hands" button for guests.
+
+* If pressed, and the user is in a room, the room's director will get a notification that the user pressed the button
+
 ### <a name="order"></a> `order={integer}`
 
 The order priority of a source video when added to the video mixer.
@@ -588,6 +608,12 @@ Defines the stream or streams you are receiving, by their stream IDs.
 * This is also useful if you wish to create ad-hoc group chat sessions without using a group room.
 * Videos will auto-load when they are available if not already.
 
+### <a name="exclude"></a> `exclude=[value1,value2,value3,...,valueN]`
+
+Same concept as &view, except does the opposite. Any stream ID listed as a value will NOT be played or requested.
+
+* Excluding a stream ID will prevent even a peer connection, so video, audio, or chat can be had.
+
 ### <a name="codec"></a> `codec={vp8|vp9|h264}`
 
 Sets the codec to encode the video.
@@ -642,10 +668,16 @@ Maximum packet size of audio in milliseconds. 60ms is common. 30ms is reasonable
 
 ### <a name="minptime"></a> `minptime={10}`
 
-Minimum packet size of audio in ms. 10ms is lowest that you can set.
+Minimum packet size of audio in ms. 10ms is lowest that you can set in Chromium I think.
 
 * If you do not know what this is, you definitely don't want to touch it.
 * Optimized already, but it's available for experimentation and fun if desired.
+
+### <a name="ptime"></a> `ptime={Integer}`
+
+Audio packet size of audio in ms.
+
+* If you do not know what this is, you definitely don't want to touch it.
 
 ### <a href="maxpublishers"></a> `maxpublishers={int}`
 
@@ -666,6 +698,14 @@ The total bitrate a guest in a room can view video streams with; their combined 
 * Split between the number of streams that guest is viewing
 * Does not override any limits other guests in the room may set for their outbound bandwidth
 * With 6-guests in a room, the default has each guest requesting 100-kbps from each other per stream.
+
+### `mono`
+
+Has the inbound audio playback as mono audio
+
+* If using &proaudio, this will retain the benefits of &proaudio, while keeping the audio as mono instead of stereo
+* Will not work with Firefox
+* Not needed if you do &stereo=3 or &proaudio=mono
 
 ### `vbr`
 
@@ -744,6 +784,7 @@ Video bitrates reduced to 600-kpbs when the video is not visible in OBS.
 
 * this is mainly there to help with reducing load for OBS and for guests.
 * this does not work with iPhone-sourced video streams.
+* You can change the default from 600-kbps to something else by passing your own value to it. optimize=0 might even let you disable it if not active?
 
 ### `streamlabs`
 
@@ -824,6 +865,7 @@ Outputs the audio to the specified audio output device, rather than the default.
 
 * Aliases:
     * `od`
+    * `audiooutput`
 
 Like [`&sink`](#sink), but selects the audio output device based on a partial string that matches the device's label/name.
 
