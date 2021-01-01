@@ -681,6 +681,16 @@ Audio packet size of audio in ms.
 
 * If you do not know what this is, you definitely don't want to touch it.
 
+### `enhance`
+
+Tells the remote source of a video that you would like them to priority the audio stream
+
+* May not be compatible with all remote sources; depends on the browser they have
+* Prioritizing audio may cause problems elsewhere, such as for other viewers or for video streams
+* Prioritization applies to both encoding and networking sending of audio packets
+* May override custom ptime values.
+* This option may be useful in reducing audio 'clicking', but likely will be just as effective as a placebo
+
 ### <a href="maxpublishers"></a> `maxpublishers={int}`
 
 * Aliases:
