@@ -104,7 +104,7 @@ Sets the audio mode to stereo and changes default audio settings.
 * Stereo audio will not enable if echo-cancellation is turned on
 * If the parameter is used, but left without a value, it is treated as a special case. Please see follow link for more info: https://docs.google.com/spreadsheets/d/1onfIh1hNR1Gh_mthkhmezzWNUMYKMGKPrwx7T428_hc/edit?usp=sharing
 
-### `&noaudioprocessing`
+### `noaudioprocessing`
 
 * Aliases:
     * `noap`
@@ -428,14 +428,14 @@ Disables the local self video preview.
 
 Disables the local settings button. You won't be able to change video or audio feeds after initially selecting them. This prevents guests accidentally changing their webcam or microphone after entering a room.
 
-### `&compressor`
+### `compressor`
 
 Applies a generic audio compressor to the local microphone.
 
 * This will enable the audio processing pipeline.
 * A compressor can help reduce spikes in audio loudness
 
-### `&limiter `
+### `limiter `
 
 Applies a generic audio limiter to the local microphone.
 
@@ -443,7 +443,7 @@ Applies a generic audio limiter to the local microphone.
 * A limiter is like an aggressive compressor.
 * It cannot be used along with the &compressor option.
 
-### `&equalizer `
+### `equalizer `
 
 * Aliases:
     * `eq`
