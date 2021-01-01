@@ -45,7 +45,7 @@ To make up a valid stream ID of your own though, choose something with less than
 
 # List of parameters
 
-<big>The following options are for VERSION 13 of OBS.Ninja.</big>
+<big>The following options are for VERSION 14 of OBS.Ninja.</big>
 
 Please report any info that is out of date or incorrect; I do try to keep it up-to-date and accurate, but things slip now and then.
 
