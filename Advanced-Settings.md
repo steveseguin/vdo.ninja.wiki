@@ -428,6 +428,16 @@ Disables the local self video preview.
 
 Disables the local settings button. You won't be able to change video or audio feeds after initially selecting them. This prevents guests accidentally changing their webcam or microphone after entering a room.
 
+### <a name="order"></a> `order={integer}`
+
+The order priority of a source video when added to the video mixer.
+
+* Default is 0 and the passed value needs to be an integer value.
+* The director can change this value remotely, changing the order of a video in a mixed scene of videos.
+* If two videos have the same order value, the mixer will decide on its own which is drawn first of the two.
+* If a video has a higher order value assigned to it, it will be drawn first in the order.
+* Order is Left to Right; Top to Bottom. 
+
 ### `compressor`
 
 Applies a generic audio compressor to the local microphone.
