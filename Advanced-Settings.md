@@ -253,7 +253,7 @@ Sets a label.
 * It might have a use in labeling people who join a video group chat in the future
 * If left blank, it will prompt the user for a Display Name on load.
 
-### <a name="showlabels"></a> `showlabels[=skype|ninjablyue|toprounded|fire|teams|zoom]`
+### <a name="showlabels"></a> `showlabels[=skype|ninjablue|toprounded|fire|teams|zoom]`
 
 * Aliases:
     * `showlabel`
