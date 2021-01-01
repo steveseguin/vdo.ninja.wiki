@@ -104,6 +104,17 @@ Sets the audio mode to stereo and changes default audio settings.
 * Stereo audio will not enable if echo-cancellation is turned on
 * If the parameter is used, but left without a value, it is treated as a special case. Please see follow link for more info: https://docs.google.com/spreadsheets/d/1onfIh1hNR1Gh_mthkhmezzWNUMYKMGKPrwx7T428_hc/edit?usp=sharing
 
+### `&noaudioprocessing`
+
+* Aliases:
+    * `noap`
+
+Disables all audio-processing pipelines
+
+* This will disable the audio processing pipelines of both inbound and outbound audio
+* This can help reduce audio distortion, echo-cancellation issues, and other audio problems, especially if your CPU is overloaded
+* Disabling audio processing will disable many features, such as audio-visualizers and loudness API functions.
+
 ### `obsoff`
 
 * Aliases:
@@ -241,6 +252,19 @@ Sets a label.
 * Show up in the Connection debug Stats window
 * It might have a use in labeling people who join a video group chat in the future
 * If left blank, it will prompt the user for a Display Name on load.
+
+### <a name="showlabels"></a> `showlabels[=skype|ninjablyue|toprounded|fire|teams|zoom]`
+
+* Aliases:
+    * `showlabel`
+
+Display labels as a video overlay.
+
+* Font-size of labels will adjust slightly based on the window size
+* Underscores "_" used in label values will be replaced by spaces, allowing for word separation.
+* CSS of the styles can be set via the OBS browser source stylesheet window. The CSS class name you can customize is called "video-label"
+* There are some "preset" styles you can use by passing skype, ninjablue, toprounded, fire, teams, OR zoom as a value.
+* If no preset is passed, a default generic style is used.
 
 ### <a name="mirror"></a> `mirror={0|1|2|3}`
 
@@ -403,6 +427,31 @@ Disables the local self video preview.
 ### `nosettings`
 
 Disables the local settings button. You won't be able to change video or audio feeds after initially selecting them. This prevents guests accidentally changing their webcam or microphone after entering a room.
+
+### `&compressor`
+
+Applies a generic audio compressor to the local microphone.
+
+* This will enable the audio processing pipeline.
+* A compressor can help reduce spikes in audio loudness
+
+### `&limiter `
+
+Applies a generic audio limiter to the local microphone.
+
+* This will enable the audio processing pipeline.
+* A limiter is like an aggressive compressor.
+* It cannot be used along with the &compressor option.
+
+### `&equalizer `
+
+* Aliases:
+    * `eq`
+
+Provides access to a generic audio equalizer that can be applied to the local microphone.
+
+* This will enable the audio processing pipeline.
+* If enabled, it can be accessed via the Settings page or the Director can remotely adjust it
 
 ### `autostart`
 
