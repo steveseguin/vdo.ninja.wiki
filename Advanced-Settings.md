@@ -444,9 +444,11 @@ Forces the screen-share button to appear for guests, even if they are on an inco
 
 ### `hands`
 
-Enables a "Raise Hands" button for guests.
+Enables a "Raise Hand" button for guests.
 
 * If pressed, and the user is in a room, the room's director will get a notification that the user pressed the button
+* It will do nothing if the room does not have a director in it.
+* The director can dismiss the user's action
 
 ### <a name="order"></a> `order={integer}`
 
