@@ -661,6 +661,18 @@ Manually sets the audio bitrate in kbps
 * If you do not disable [Echo-Cancellation (`aec`)](#aec) and [`denoise`](#denoise), audio quality will still be stuck at telephone quality.
 * For reference, Spotify uses around 96-kbps for stereo audio on mobile devices.
 
+### <a name="controlroombitrate"></a> `controlroombitrate={bitrate in kbps}`
+
+* Aliases:
+    * `crb`
+
+Allows a guest to control their total room video bitrate dynamically from the settings panel (under video settings)
+
+* When parameter added, a slider appears in the guest’s settings menu.
+* This feature could be useful for guests that have limited CPU or Network bandwidth to self-regulate.
+* Lowering this slider will reduce the video bitrate of incoming video streams.
+* It will not allow the guest to increase the room bitrate's limits; only lower them
+
 ### <a name="maxptime"></a> `maxptime={60}`
 
 Maximum packet size of audio in milliseconds. 60ms is common. 30ms is reasonable.
@@ -857,6 +869,7 @@ Sets a scene, used by a room's [director](#director).
 * Must be used in conjunction with a room parameter. 
 * `scene=1` by default has no videos added to the scene. Videos need to be added manually be the director.
 * `scene=0` by default has all videos in the room automatically added to the scene. They cannot be removed.
+* `scene=2` will have the last video added manually to the scene replace any previous video added to the scene.
 * When using a scene, if you manually specify a video via the &view parameter, it automatically is also added on load.
 * Audio of videos in scenes can be controlled by the director: volume and mute are options.
 
