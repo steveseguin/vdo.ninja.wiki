@@ -23,7 +23,7 @@ When using the built-in browser plugin of ([OBS Studio](http://obsproject.com)),
 
 Essentially, there are two URLs; an input and an output. The input URL is loaded onto the remote device, which obtains the user's permission to use the device's camera and microphone. The resulting output of this is another URL, which can be used to access the stream remotely. That URL can also be dropped directly into an OBS scene as a browser source element. The video will play automatically once the URL is added to OBS.
 
-*Please note: [MacOS](#MacOS) users currently need to generally use the provided [Electron Capture](https://github.com/steveseguin/electroncapture) application, rather than the OBS Browser Source plugin, to capture the video stream. This is due to an issue currently with macOS and Chromium (CEF).*
+*Please note: [MacOS](#MacOS) users currently need to generally use the provided [Electron Capture](https://github.com/steveseguin/electroncapture) application, rather than the OBS Browser Source plugin, to capture the video stream. This is due to an issue currently with macOS and Chromium (CEF). This issue is fixed in the upcoming OBS v26.2 release, [which can be downloaded here as a preview version](https://github.com/obsproject/obs-browser/issues/209#issuecomment-748683083)<br />*
 
 ## <a name="whywould"></a>Why would you need OBS.Ninja? (use cases)
 
