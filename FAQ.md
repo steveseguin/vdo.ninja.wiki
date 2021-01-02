@@ -312,11 +312,9 @@ Also, ideally the width/height in OBS Browser source should be the same aspect r
 ## <a name="MacOS"></a>Mac OS
 There are currently several known issues with using [OBS.Ninja](https://OBS.Ninja) on macOS.  Some of these issues are beyond the scope and control of [OBS.Ninja](https://OBS.Ninja) and require changes to be made to macOS or Chromium (CEF) itself. These issues are well-known and are being tracked by the community, but they are not within the control of OBS.Ninja to fix at this time.
 
-You can track progress on this macOS issue here: [https://github.com/obsproject/obs-browser/issues/209](https://github.com/obsproject/obs-browser/issues/209).  The Chrome embedded team needs to push a patch, and until they do, OBS on Mac is broken.
+You can track progress on this macOS issue here: [https://github.com/obsproject/obs-browser/issues/209](https://github.com/obsproject/obs-browser/issues/209).  Currently there is a PREVIEW version of OBS Studio that does work with macOS, [available for testing here](https://github.com/obsproject/obs-browser/issues/209#issuecomment-748683083).  Give it a shot I guess.
 
-In the interim, a possible workaround for *some* macOS users is to use <a href="https://github.com/obsproject/obs-studio/releases/tag/23.2.1">OBS v23 for macOS</a>, rather than the most recent release. I can't recommend it any more though, as it doesn't support native sound capture and crashes on newer macOS systems. (<a href="https://github.com/steveseguin/electroncapture/issues/21"> How to use OBS v23 on macOS /w OBSN </a>)
-
-As such, for the vast majority of macOS users, I recommend instead using the Electron Capture app instead: <a href="https://github.com/steveseguin/electroncapture">https://github.com/steveseguin/electroncapture</a>. Follow the link for instructions and files. This is the solution most macOS users go with while the bug within OBS for macOS exists.
+Until the updated OBS version is officially released though, for the vast majority of macOS users, I recommend instead using the Electron Capture app for now: <a href="https://github.com/steveseguin/electroncapture">https://github.com/steveseguin/electroncapture</a>. Follow the link for instructions and files. 
 
 #### A video guide for macOS users:
 
