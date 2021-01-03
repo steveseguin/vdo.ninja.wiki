@@ -741,9 +741,9 @@ The total bitrate a guest in a room can view video streams with; their combined 
 
 Has the inbound audio playback as mono audio
 
-* If using &proaudio, this will retain the benefits of &proaudio, while keeping the audio as mono instead of stereo
-* Will not work with Firefox
-* Not needed if you do &stereo=3 or &proaudio=mono
+* If using &proaudio, this will retain the publishing benefits of &proaudio, while keeping the audio as mono instead of stereo
+* Will not work with Firefox; Firefox will still be stereo if the source is stereo.
+* &proaudio=mono or &mono both will set the inbound audio bitrate to 128-kbps (unless specified otherwise)
 
 ### `vbr`
 
