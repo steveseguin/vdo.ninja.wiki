@@ -460,7 +460,7 @@ The order priority of a source video when added to the video mixer.
 * If a video has a higher order value assigned to it, it will be drawn first in the order.
 * Order is Left to Right; Top to Bottom. 
 
-### <a name="gain"></a> `device={integer}`
+### <a name="gain"></a> `gain={integer}`
 
 Applies a gain multiplier (as a percentage) to the local microphone.
 
