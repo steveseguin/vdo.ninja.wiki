@@ -460,12 +460,24 @@ The order priority of a source video when added to the video mixer.
 * If a video has a higher order value assigned to it, it will be drawn first in the order.
 * Order is Left to Right; Top to Bottom. 
 
+### <a name="gain"></a> `device={integer}`
+
+Applies a gain multiplier (as a percentage) to the local microphone.
+
+* This will enable the audio processing pipeline.
+* This can be remotely controlled by the Director if in a room.
+* &gain=0 mutes the microphone so that only the Director can unmute it; the guest cannot unmute.
+* Only applies to the first audio-source selected by a guest, if there is more than one selected.
+* &gain=100 is full-volume and is the default
+* If audio processing is on, then this should be available by default for the director to remotely control.
+
 ### `compressor`
 
 Applies a generic audio compressor to the local microphone.
 
 * This will enable the audio processing pipeline.
 * A compressor can help reduce spikes in audio loudness
+* The compressor is not on by default
 
 ### `limiter `
 
@@ -474,6 +486,7 @@ Applies a generic audio limiter to the local microphone.
 * This will enable the audio processing pipeline.
 * A limiter is like an aggressive compressor.
 * It cannot be used along with the &compressor option.
+* The limiter is not on by default
 
 ### `equalizer `
 
