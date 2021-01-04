@@ -433,7 +433,10 @@ Starts with the microphone muted by default.
 
 Forces the guest to have a self-preview, even if the &broadcast is set.
 
-### `preview`
+### `nopreview`
+
+* Aliases:
+    * `np`
 
 Disables the local self video preview.
 
