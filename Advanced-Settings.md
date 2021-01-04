@@ -583,14 +583,13 @@ Allows the user to select a video or audio FILE as a source for streaming.
 
 ### <a name="roombitrate"></a> `roombitrate={bitrate in kbps}`
 
-* Defaults to: `1200`
-
 Limits any guest viewer in the group chat room from pulling the video stream at more than the specified bitrate value.
 
 * Does not impact what the director sees and does not limit the quality of what OBS has access to.
 * If set to `0`, then it disables access to your video for other guests in a group room.
 * This is like [`maxbitrate`](#maxbitrate), but `roombitrate` only applies to fellow group room guests.
-* Default is already 1200-kbps; no point going higher than that.
+* Practically, a guest normally won't pull more than 1200-kbps and that's only if they click the HQ full-window button.
+* Set to 600-kbps, 200-kbps, or 80-kbps if the goal is to reduce CPU load. (2x, 3x, or 4x down-scaling is applied at those bitrate limits)
 
 ### <a name="maxbitrate"></a> `maxbitrate={bitrate in kbps}`
 
