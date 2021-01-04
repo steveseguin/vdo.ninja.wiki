@@ -426,7 +426,14 @@ Same as [`&audiodevice`](#audiodevice) or [`&videodevice`](#videodevice), but ap
 
 Starts with the microphone muted by default.
 
-### `nopreview`
+### `preview`
+
+* Aliases:
+    * `showpreview`
+
+Forces the guest to have a self-preview, even if the &broadcast is set.
+
+### `preview`
 
 Disables the local self video preview.
 
