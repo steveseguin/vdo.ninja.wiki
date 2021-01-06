@@ -26,7 +26,6 @@
 ### [Group Chat](https://github.com/steveseguin/obsninja/wiki/FAQ#groupchat)<br/>
 * [How does Group Chat work?](https://github.com/steveseguin/obsninja/wiki/FAQ#howgroup)
 * [How many people does the Group Chat support?](https://github.com/steveseguin/obsninja/wiki/FAQ#howmanygroup)
-* Known limitation: iOS devices will output audio only to others in group chat.
 * [How do I access independent streams for each room guest?](https://docs.google.com/document/d/e/2PACX-1vQQhCm32yoe4B6UnzoAK0FwKqj_k3Tbox71YZR1CMskGRt2-KejkIcVeHmiWQ_9AgZcjro5Gd09TXbA/pub)
 
 ### Common Errors and Known Issues
