@@ -89,6 +89,7 @@
 * [Slightly out of date guide to Troubleshooting Audio](https://docs.google.com/document/d/e/2PACX-1vSoNdCLYCuJylojEdEAkcMO9r5_c-RUBMl7eMl_dUtvc0-xet4KKD9AB7CcZbd7ISMIhIB3MxqOm9LT/pub)
 * [Steve's personal top 3 mic recommendations for podcasting](https://docs.google.com/document/d/e/2PACX-1vSNcKW88bFYg2kNl-3ufrvidhp9z139jH7nR7FC9rsaBRwCStvTJtE9rMa8RrzgTBw8WkAqbaN7o4fb/pub)
 * [How do I capture an Application's audio when screen-sharing on Windows?](https://docs.google.com/document/d/e/2PACX-1vQWAXQ-xHqU6vSdmavXPmnexZKArlA2RBGWrkfShhZeMyXGSZpxPjbRp9kIXk4nLElPE8uWeyxSQy_g/pub)
+* [OBS and OBS Ninja DJ Setup Guide - Community Written Guide](https://app.box.com/s/0wzs9cxcvi4jo114wfrsmwfrpfyhjcbi)
 
 
 ### [Video](#video)
