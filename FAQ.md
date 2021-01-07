@@ -19,11 +19,11 @@ In its simplest form, [OBS.Ninja](https://OBS.Ninja) brings live video from a sm
 ## <a name="howdoes"></a>How does it work?
 [OBS.Ninja](http://OBS.Ninja) relies heavily on webRTC, a secure peer-to-peer streaming technology that exists in most modern browsers. Most of the OBS.Ninja code runs completely within your browser, although some server-side components are hosted to help facilitate an initial ‘handshake’ between connecting peers. As video data is streamed directly from one peer to the other, server-based solution alternatives simply cannot offer the same low-latency and video quality.
 
-When using the built-in browser plugin of ([OBS Studio](http://obsproject.com)), OBS.Nijna makes it possible for you to bring this low-latency video directly into OBS Studio without any downloads or user accounts. It's possible to start streaming within seconds.
+When using the built-in browser plugin of ([OBS Studio](http://obsproject.com)), OBS.Ninja makes it possible for you to bring this low-latency video directly into OBS Studio without any downloads or user accounts. It's possible to start streaming within seconds.
 
 Essentially, there are two URLs; an input and an output. The input URL is loaded onto the remote device, which obtains the user's permission to use the device's camera and microphone. The resulting output of this is another URL, which can be used to access the stream remotely. That URL can also be dropped directly into an OBS scene as a browser source element. The video will play automatically once the URL is added to OBS.
 
-*Please note: [MacOS](#MacOS) users currently need to generally use the provided [Electron Capture](https://github.com/steveseguin/electroncapture) application, rather than the OBS Browser Source plugin, to capture the video stream. This is due to an issue currently with macOS and Chromium (CEF). This issue is fixed in the upcoming OBS v26.2 release, [which can be downloaded here as a preview version](https://github.com/obsproject/obs-browser/issues/209#issuecomment-748683083)<br />*
+*Please note: [MacOS](#MacOS) users currently need to generally use the provided [Electron Capture](https://github.com/steveseguin/electroncapture) application, rather than the OBS Browser Source plugin, to capture the video stream. This is due to an issue currently with macOS and Chromium (CEF). This issue is fixed in the upcoming OBS v26.2 release, [which can be downloaded here as a preview version](https://obsninja.s3.amazonaws.com/obs-studio-26.1.0-rc1-baef69954-macOS.dmg)<br />*
 
 ## <a name="whywould"></a>Why would you need OBS.Ninja? (use cases)
 
@@ -49,7 +49,7 @@ In some cases, the functionality of [OBS.Ninja](https://OBS.Ninja) may overlap w
 * Video does not go thru a server, so there is less latency as there is less distance to travel. I'm talking as low as 30ms, and normally it never goes higher than 200ms.
 * There are no downloads required for sharing video -- just send the web link to a guest and they can access the service on nearly any device.
 * Playback of video has been tested to even work on LG's CX OLED displays using Amazon Silk browser
-* No plugin additional plugins are needed for OBS -- just drag the selected link into OBS (v25 or newer on PC) and it auto generates the OBS Browser source with the correct resolution.  (* [MacOS](#MacOS) users may need to use the Electron Capture app)
+* No plugin additional plugins are needed for OBS -- just drag the selected link into OBS (v25 or newer on PC) and it auto generates the OBS Browser source with the correct resolution.  (* [MacOS](#MacOS) users may need to use the Electron Capture app or use the upcoming OBS v26.2 (?)
 * QR Code support for invite links, which allows for easy ingestion of mobile devices without needing to use the keyboard.
 * Reusable invite links, so OBS Browser sources don't need to be re-created or changed once created and shared.
 * Adjustable resolutions and bitrates (1920x1080p60 @ 30-mbps -- or even custom resolutions).  I've hit 4K @ 30fps in some testing, although it does require a fast computer in that case.
@@ -115,7 +115,7 @@ If this happens, there could be numerous reasons.
 
  - Check that you have hardware-acceleration turned on, within OBS, and have updated your graphic drivers
  - Ensure that you are not behind a VPN or firewall. Symmetrical firewalls may block OBS.Ninja traffic
- - If on macOS, use the Electron Capture application instead of the Browser source used by OBS
+ - If on macOS, use the Electron Capture application instead of the Browser source used by OBS (unless using OBS v26.2 or newer?)
  - Try using a VPN, such as Speedify, to bypass any networking firewalls that your ISP may have enabled.
  - Check [test.webrtc.org](https://test.webrtc.org/) 
  
@@ -312,7 +312,7 @@ Also, ideally the width/height in OBS Browser source should be the same aspect r
 ## <a name="MacOS"></a>Mac OS
 There are currently several known issues with using [OBS.Ninja](https://OBS.Ninja) on macOS.  Some of these issues are beyond the scope and control of [OBS.Ninja](https://OBS.Ninja) and require changes to be made to macOS or Chromium (CEF) itself. These issues are well-known and are being tracked by the community, but they are not within the control of OBS.Ninja to fix at this time.
 
-You can track progress on this macOS issue here: [https://github.com/obsproject/obs-browser/issues/209](https://github.com/obsproject/obs-browser/issues/209).  Currently there is a PREVIEW version of OBS Studio that does work with macOS, [available for testing here](https://github.com/obsproject/obs-browser/issues/209#issuecomment-748683083).  Give it a shot I guess.
+You can track progress on this macOS issue here: [https://github.com/obsproject/obs-browser/issues/209](https://github.com/obsproject/obs-browser/issues/209).  Currently there is a PREVIEW version of OBS Studio that does work with macOS, [available for testing here](https://obsninja.s3.amazonaws.com/obs-studio-26.1.0-rc1-baef69954-macOS.dmg).  Give it a shot I guess.
 
 Until the updated OBS version is officially released though, for the vast majority of macOS users, I recommend instead using the Electron Capture app for now: <a href="https://github.com/steveseguin/electroncapture">https://github.com/steveseguin/electroncapture</a>. Follow the link for instructions and files. 
 
