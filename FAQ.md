@@ -23,7 +23,7 @@ When using the built-in browser plugin of ([OBS Studio](http://obsproject.com)),
 
 Essentially, there are two URLs; an input and an output. The input URL is loaded onto the remote device, which obtains the user's permission to use the device's camera and microphone. The resulting output of this is another URL, which can be used to access the stream remotely. That URL can also be dropped directly into an OBS scene as a browser source element. The video will play automatically once the URL is added to OBS.
 
-*Please note: [MacOS](#MacOS) users currently need to generally use the provided [Electron Capture](https://github.com/steveseguin/electroncapture) application, rather than the OBS Browser Source plugin, to capture the video stream. This is due to an issue currently with macOS and Chromium (CEF). This issue is fixed in the upcoming OBS v26.2 release, [which can be downloaded here as a preview version](https://obsninja.s3.amazonaws.com/obs-studio-26.1.0-rc1-baef69954-macOS.dmg)<br />*
+*Please note: [MacOS](#MacOS) users currently need to generally use the provided [Electron Capture](https://github.com/steveseguin/electroncapture) application, rather than the OBS Browser Source plugin, to capture the video stream. This is due to an issue currently with macOS and Chromium (CEF). This issue is fixed in the upcoming OBS v26.2 release, [which can be downloaded here as a preview version](https://obsninja.s3.amazonaws.com/obs-studio-26.1.0-tech-preview-cef-4183.dmg)<br />*
 
 ## <a name="whywould"></a>Why would you need OBS.Ninja? (use cases)
 
@@ -312,7 +312,7 @@ Also, ideally the width/height in OBS Browser source should be the same aspect r
 ## <a name="MacOS"></a>Mac OS
 There are currently several known issues with using [OBS.Ninja](https://OBS.Ninja) on macOS.  Some of these issues are beyond the scope and control of [OBS.Ninja](https://OBS.Ninja) and require changes to be made to macOS or Chromium (CEF) itself. These issues are well-known and are being tracked by the community, but they are not within the control of OBS.Ninja to fix at this time.
 
-You can track progress on this macOS issue here: [https://github.com/obsproject/obs-browser/issues/209](https://github.com/obsproject/obs-browser/issues/209).  Currently there is a PREVIEW version of OBS Studio that does work with macOS, [available for testing here](https://obsninja.s3.amazonaws.com/obs-studio-26.1.0-rc1-baef69954-macOS.dmg).  Give it a shot I guess.
+You can track progress on this macOS issue here: [https://github.com/obsproject/obs-browser/issues/209](https://github.com/obsproject/obs-browser/issues/209).  Currently there is a PREVIEW version of OBS Studio that does work with macOS, [available for testing here](https://obsninja.s3.amazonaws.com/obs-studio-26.1.0-tech-preview-cef-4183.dmg).  Give it a shot I guess.
 
 Until the updated OBS version is officially released though, for the vast majority of macOS users, I recommend instead using the Electron Capture app for now: <a href="https://github.com/steveseguin/electroncapture">https://github.com/steveseguin/electroncapture</a>. Follow the link for instructions and files. 
 
