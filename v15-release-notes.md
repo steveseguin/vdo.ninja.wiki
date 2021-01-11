@@ -10,7 +10,7 @@
 * [Tools](#tools)
 
 ## macOS Support
-* macOS is now natively supported with OBS on macOS.  Update to v26.1.2 on macOS to access!
+* OBS.Ninja is now natively supported by OBS on macOS.  Update to v26.1.2 on macOS to access!
 
 ## Local recording
 * Remote control local-media recording as been added to the Director's room as an option -- experimental, but a great way to record remote guests for post-processing. (guest will need to upload the record file manually after the recording is stopped)
