@@ -33,6 +33,7 @@
 * improvements made to the stats debug window (CTRL + LeftClick).  More readable, hints for stereo provided, etc.
 * a guest of a room can no longer access the audio/video advanced settings, such as echo-cancellation. Only the Director can.
 * iOS devices now support &proaudio for the purpose of high quality audio playback on iOS.
+* The control bar can be dragged around on desktop.  I prefer this over making videos smaller.
 
 ## Director page
 * The Director can now STOP audio/video publishing after they have started it; screen share also now available for Directors.
