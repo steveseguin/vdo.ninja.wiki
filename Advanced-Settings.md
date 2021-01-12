@@ -474,7 +474,7 @@ The order priority of a source video when added to the video mixer.
 
 Adds a Record button to the control bar of guests that allows for video/audio recording of local feeds.
 
-* Default bitrate will record at around 6000-kbps.
+* Default bitrate will record at around 6000-kbps, but it will still prompt still for value if not set.
 * You can pass a value to the &record parameter that presets the capture bitrate (kbps)
 * The Director of a room will be notified if a user is recording and they can start/stop the recording
 * The Director of a room can trigger the record function remotely, even if the &record parameter has not been added
