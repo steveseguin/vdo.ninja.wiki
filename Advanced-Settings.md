@@ -470,6 +470,23 @@ The order priority of a source video when added to the video mixer.
 * If a video has a higher order value assigned to it, it will be drawn first in the order.
 * Order is Left to Right; Top to Bottom. 
 
+### `record`
+
+Adds a Record button to the control bar of guests that allows for video/audio recording of local feeds.
+
+* Default bitrate will record at around 6000-kbps.
+* You can pass a value to the &record parameter that presets the capture bitrate (kbps)
+* The Director of a room will be notified if a user is recording and they can start/stop the recording
+* The Director of a room can trigger the record function remotely, even if the &record parameter has not been added
+* The video/audio will be saved in real-time to the guest's local download folder
+* Do not close the browser or turn off the computer while it is recording; you may lose the file or have a partial capture.
+* The recording should stop automatically when the guest hangs-ups manually.
+* File format is WebM.  H264 or VP8 for video; OPUS or PCM for audio. Usually up to the browser.
+* If the bitrate is set to 0, no video will be recorded and the audio will try to be recorded as a 32bit PCM lossless file.
+* If the bitrate is set to negative, it will also be audio-only, but be recorded as OPUS at the target bitrate; max of around 150-kbps.
+* It will automatically capture with Stereo audio and echo cancellation off, if available.
+* You can use https://obs.ninja/convert to convert from WebM file formats to opus or wav file formats, without transcoding and without downloads.
+
 ### <a name="gain"></a> `gain={integer}`
 
 Applies a gain multiplier (as a percentage) to the local microphone.
