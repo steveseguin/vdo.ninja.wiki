@@ -39,6 +39,7 @@
 * iOS devices now support &proaudio for the purpose of high quality audio playback on iOS.
 * The control bar can be dragged around on desktop.  I prefer this over making videos smaller.
 * Support for non-Latin characters are supported now with custom guest labels, text messages, and with CC/transcriptions.
+* Made interface more accessible to the blind and those without a mouse. Tabbing around works with the main elements/buttons.
 
 ## Director page
 * The Director can now STOP audio/video publishing after they have started it; screen share also now available for Directors.
