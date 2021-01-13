@@ -23,7 +23,7 @@ When using the built-in browser plugin of ([OBS Studio](http://obsproject.com)),
 
 Essentially, there are two URLs; an input and an output. The input URL is loaded onto the remote device, which obtains the user's permission to use the device's camera and microphone. The resulting output of this is another URL, which can be used to access the stream remotely. That URL can also be dropped directly into an OBS scene as a browser source element. The video will play automatically once the URL is added to OBS.
 
-*Please note: [MacOS](#MacOS) users currently need to generally use the provided [Electron Capture](https://github.com/steveseguin/electroncapture) application, rather than the OBS Browser Source plugin, to capture the video stream. This is due to an issue currently with macOS and Chromium (CEF). This issue is fixed in the upcoming OBS v26.2 release, [which can be downloaded here as a preview version](https://obsninja.s3.amazonaws.com/obs-studio-26.1.0-tech-preview-cef-4183.dmg)<br />*
+*Please note: [MacOS](#MacOS) users need to update to OBS v26.1.2 or newer to access full OBS.Ninja support in OBS. For those running StreamLabs for macOS or older versions of OBS, consider using the [Electron Capture](https://github.com/steveseguin/electroncapture) instead.
 
 ## <a name="whywould"></a>Why would you need OBS.Ninja? (use cases)
 
@@ -49,7 +49,7 @@ In some cases, the functionality of [OBS.Ninja](https://OBS.Ninja) may overlap w
 * Video does not go thru a server, so there is less latency as there is less distance to travel. I'm talking as low as 30ms, and normally it never goes higher than 200ms.
 * There are no downloads required for sharing video -- just send the web link to a guest and they can access the service on nearly any device.
 * Playback of video has been tested to even work on LG's CX OLED displays using Amazon Silk browser
-* No plugin additional plugins are needed for OBS -- just drag the selected link into OBS (v25 or newer on PC) and it auto generates the OBS Browser source with the correct resolution.  (* [MacOS](#MacOS) users may need to use the Electron Capture app or use the upcoming OBS v26.2 (?)
+* No plugin additional plugins are needed for OBS -- just drag the selected link into OBS (v25 or newer on PC*) and it auto generates the OBS Browser source with the correct resolution.  (* [MacOS](#MacOS) users need to update to OBS v26.1.2 to access support for OBS.Ninja natively.)
 * QR Code support for invite links, which allows for easy ingestion of mobile devices without needing to use the keyboard.
 * Reusable invite links, so OBS Browser sources don't need to be re-created or changed once created and shared.
 * Adjustable resolutions and bitrates (1920x1080p60 @ 30-mbps -- or even custom resolutions).  I've hit 4K @ 30fps in some testing, although it does require a fast computer in that case.
@@ -115,7 +115,7 @@ If this happens, there could be numerous reasons.
 
  - Check that you have hardware-acceleration turned on, within OBS, and have updated your graphic drivers
  - Ensure that you are not behind a VPN or firewall. Symmetrical firewalls may block OBS.Ninja traffic
- - If on macOS, use the Electron Capture application instead of the Browser source used by OBS (unless using OBS v26.2 or newer?)
+ - If on macOS, use the Electron Capture application instead of the Browser source used by OBS (Also ensure you are running OBS v26.1.2 or newer!)
  - Try using a VPN, such as Speedify, to bypass any networking firewalls that your ISP may have enabled.
  - Check [test.webrtc.org](https://test.webrtc.org/) 
  
@@ -152,7 +152,8 @@ In the meantime, [OBS.Ninja/old](https://OBS.Ninja/old) is up, and will remain u
 - Bluetooth microphones can cause clicking/popping
 - OBS.Ninja uses 48kHz audio (48000hz), so any software you connect should also use 48-KHz
 - If you have the option with any software being connected, increase the buffer size of your audio pipeline.
-- If using a macOS system, ensure your computer is plugged into the power outlet and not on battery power
+- If using a macOS system, ensure your computer is plugged into the power outlet and not on battery power.
+- Consider reducing the resolution and bitrate of videos, as this can help free up CPU load.
 - Do not use Wi-Fi if streaming high-quality music; packet loss can cause clipping. Use wired Ethernet on both ends of the connection instead.
 
 # Hosted your own TURN server? <br/>
@@ -252,7 +253,7 @@ _original issue thread: [Reddit: Low Frame Rates](https://www.reddit.com/r/OBSNi
 
 There are several reasons you may be experiencing low frame rates, including:
 
-* If you are on MacOS using StreamLabs OBS, then the frame rates will be bad because of a bug in StreamLabs for Mac.
+* If you are on MacOS using StreamLabs OBS, then the frame rates will be bad because of a bug in StreamLabs for Mac. (consider the Electron Capture app instead)
 * Try switching on "Enable Browser Source Hardware Acceleration" on in Advanced settings of OBS.
 * If you are using Cellular / 4G, then the quality of the video may be poor due to the TURN server being in the USA or overloaded.
 * Lights in your room are too dim maybe; try to make your room much brighter
@@ -310,17 +311,16 @@ Also, ideally the width/height in OBS Browser source should be the same aspect r
 # <a name="platform"></a>Platform Specific Issues
 
 ## <a name="MacOS"></a>Mac OS
-There are currently several known issues with using [OBS.Ninja](https://OBS.Ninja) on macOS.  Some of these issues are beyond the scope and control of [OBS.Ninja](https://OBS.Ninja) and require changes to be made to macOS or Chromium (CEF) itself. These issues are well-known and are being tracked by the community, but they are not within the control of OBS.Ninja to fix at this time.
 
-You can track progress on this macOS issue here: [https://github.com/obsproject/obs-browser/issues/209](https://github.com/obsproject/obs-browser/issues/209).  Currently there is a PREVIEW version of OBS Studio that does work with macOS, [available for testing here](https://obsninja.s3.amazonaws.com/obs-studio-26.1.0-tech-preview-cef-4183.dmg).  Give it a shot I guess.
+As of January 2021, OBS for macOS now supports OBS.Ninja natively.  Update to OBS v26.1.2 for macOS to obtain access.
 
-Until the updated OBS version is officially released though, for the vast majority of macOS users, I recommend instead using the Electron Capture app for now: <a href="https://github.com/steveseguin/electroncapture">https://github.com/steveseguin/electroncapture</a>. Follow the link for instructions and files. 
+Please not that only H264 hardware decoding is supported, so you may wish to specify &codec=h264 in your OBS view links to reduce CPU load.
 
-#### A video guide for macOS users:
-
-[![Everything Is AWESOME](https://yt-embed.herokuapp.com/embed?v=z3uDpGMzHCg)](https://www.youtube.com/watch?v=z3uDpGMzHCg "Everything Is AWESOME")
+For those using older versions of OBS or StreamLabs, I recommend instead using the Electron Capture app to assist: <a href="https://github.com/steveseguin/electroncapture">https://github.com/steveseguin/electroncapture</a>. Follow the link for instructions and files. 
 
 ### <a name="macaudio"></a>How to capture audio on Mac?
+
+Please note: This section is obsolete now, unless you are still using the Electron Capture app on macOS.  For other users, update to OBS v26.1.2 to obtain audio capture support directly in OBS itself.  (Be sure to select "Control audio via OBS" when setting up your browser source in OBS to allow for this)
 
 To capture audio on macOS at present you'll need a virtual audio cable; something to loopback the audio-output back into the system as an input source. Some software options include:
 
@@ -332,7 +332,7 @@ To capture audio on macOS at present you'll need a virtual audio cable; somethin
 
 With the above software, you can also share and stream your macOS desktop audio: [Guide Here](https://kast.zendesk.com/hc/en-us/articles/360031463111-How-to-stream-computer-audio-on-a-Mac)
 
-Another solution is to either run Bootcamp on your Apple device, or use the cloud to host OBS remotely.
+If your mac is unable to handle OBS and OBS.NInja, another solution use the cloud to host OBS remotely.
 
 Here is an example of a pay-by-the-hour cloud server you can rent for a few dollars: https://console.cloud.google.com/marketplace/details/nvidia/nvidia-gaming-windows-server-2019  It works great, but takes some time to setup for novices. You can also use Paperspace or AWS Workstations as a remote Windows options; Paperspace is easier to get going with. When picking a VM to use, you'll want a machine with a dozen or more vCPU cores, and/or a system with an Nvidia GPU.  A GPU works quite well to accelerate RTMP video encoding and OBS.Ninja video decoding.
 
