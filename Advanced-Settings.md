@@ -441,6 +441,7 @@ Forces the guest to have a self-preview, even if the &broadcast is set.
 Disables the local self video preview.
 
 * If you don't want to see yourself when in a group chat, this will hide your video.
+* This flag will break iPad or iPhones; they will just send black video. You must have a preview if using those devices and wanting to publish.
 
 ### `nosettings`
 
