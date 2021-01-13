@@ -5,7 +5,7 @@
 * [Transcription](#transcription)
 * [UI/UX updates](#ui-ux)
 * [Director page](#director-page)
-* [New parameters](#new-parameters)
+* [New parameters](#other-new-parameters)
 * [More device data available](#more-device-data-available)
 
 ## macOS Support
