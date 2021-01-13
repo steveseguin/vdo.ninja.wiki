@@ -7,7 +7,6 @@
 * [Director page](#director-page)
 * [New parameters](#new-parameters)
 * [More device data available](#more-device-data-available)
-* [Tools](#tools)
 
 ## macOS Support
 * OBS.Ninja is now natively supported by OBS on macOS.  Update to v26.1.2 on macOS to access!
