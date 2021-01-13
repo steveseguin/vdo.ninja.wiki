@@ -15,6 +15,10 @@
 ## Local recording
 * Remote control local-media recording as been added to the Director's room as an option -- experimental, but a great way to record remote guests for post-processing. (guest will need to upload the record file manually after the recording is stopped)
 * The &record flag is available now, which lets a guest record their own video by providing a RECORD button to their control bar.
+* The default recording bitrate is 6000-kbps /w 130-kbps OPUS audio, but it can be set by the director remotely or passed as a value to &record=NNN
+* Setting the recording bitrate to 0 will enable Audio-only 32-bit PCM recording (webM container); negative values will record OPUS audio (no video).
+* Supports Chrome, Firefox, Android, but not yet Safari.
+* https://obs.ninja/convert has been created to allow for quick conversion of WebM container formats to other formats, such as MP4 or WAV. Attempts to also support videos with variable resolutions.
 
 ## Transcription
 * Transcription /w Closed Captioning overlay has been added, although experimental. Uses default system mic as a source and cannot be muted.
@@ -34,6 +38,7 @@
 * a guest of a room can no longer access the audio/video advanced settings, such as echo-cancellation. Only the Director can.
 * iOS devices now support &proaudio for the purpose of high quality audio playback on iOS.
 * The control bar can be dragged around on desktop.  I prefer this over making videos smaller.
+* Support for non-Latin characters are supported now with custom guest labels, text messages, and with CC/transcriptions.
 
 ## Director page
 * The Director can now STOP audio/video publishing after they have started it; screen share also now available for Directors.
@@ -41,7 +46,7 @@
 * Link obfuscation is available as a toggle now in the Director's room and create-reusable invite link page (invite.cam)
 * Director's room has been stylized; invite and scene link options have been consolidated a bit.
 
-## New parameters
+## Other New parameters
 * &mono flag added.  Lets a viewer force mono even if the &proaudio flag is set.
 * &cleanish flag is added; same as &clean, except shows the playbutton
 * more short-code aliases for common URL Parameters have been created.
@@ -49,9 +54,5 @@
 
 ## More device data available
 * Gyroscopic, accelerometer, magnetometer data is accessible now. Enable with &sensor=30 (30hz).  Results show up in the remote stats log or the remote IFRAME API.  Useful for VR live streaming support, where you want to capture a smartphone's movement, as well as video.
-
-## Tools
-* https://obs.ninja/convert  was created to help users convert from WebM/MKV to MP4.  Useful is doing recording as a director, where dynamic resolutions cause problems for some users.
-
 
 
