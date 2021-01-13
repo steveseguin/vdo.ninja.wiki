@@ -854,7 +854,10 @@ Video bitrates reduced to 600-kpbs when the video is not visible in OBS.
 
 ### `streamlabs`
 
-Does not block OBS.Ninja from attempting to run with Streamlabs OBS for macOS.
+Tells OBS.Ninja to not block OBS.Ninja from attempting to run when using Streamlabs OBS for macOS.
+
+* For normal OBS users, update to OBS 26.1.2 on macOS to obtain native support for OBS.Ninja in OBS.
+* StreamLabs for OBS doesn't yet have full support for OBS.Ninja; consider the Electron Capture app if it fails to work well.
 
 ### <a name="obsfix"></a> `obsfix={int|off}`
 
