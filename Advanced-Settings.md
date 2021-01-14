@@ -42,6 +42,7 @@ To make up a valid stream ID of your own though, choose something with less than
 
 - [Printable Cheat-Sheets](https://github.com/steveseguin/obsninja/blob/quickstart/README.md) with these options
 - [Wizard-style Link Generator](http://linkgen.obs.ninja/)
+- [Toggle-style Link Generator](https://invite.obs.ninja/)
 
 # List of parameters
 
