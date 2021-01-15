@@ -544,7 +544,7 @@ Auto starts when the camera/audio device is ready.
 
 Sets whether echo-cancellation is ON or OFF.
 
-* Must be disabled to use with Stereo audio
+* May need to be disabled to use Stereo on some older browsers
 
 ### <a name="autogain"></a> `autogain={1|0}`
 
