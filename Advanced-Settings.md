@@ -106,7 +106,6 @@ Sets the audio mode to stereo and changes default audio settings.
   * Turns off noise-cancellation (default it is on) when publishing
   * Turns off echo-cancellation (default it is on) when publishing
   * Enables higher audio bitrate playback (up to 256-kbps) when listening
-* Stereo audio will not enable if echo-cancellation is turned on
 * If the parameter is used, but left without a value, it is treated as a special case. Please see follow link for more info: https://docs.google.com/spreadsheets/d/1onfIh1hNR1Gh_mthkhmezzWNUMYKMGKPrwx7T428_hc/edit?usp=sharing
 
 ### `noaudioprocessing`
