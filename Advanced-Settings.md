@@ -90,11 +90,11 @@ Sets a password to view a stream or to join a room.
 * Aliases:
     * `s`
     * `proaudio`
-* Defaults to: `0`
+* Defaults to either 3 or 1, depending on if a room guest or not.
 
 Sets the audio mode to stereo and changes default audio settings.
 
-* `0` disables stereo.
+* `0` disables stereo (tries to force 1-audio channel output)
 * `1` enables it for both push and view (if used on both links).
 * `2` enables it just for viewing requests and not publishing requests.
 * `3` enables it for just publishing requests and not viewing requests.
