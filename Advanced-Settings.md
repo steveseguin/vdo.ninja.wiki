@@ -92,21 +92,27 @@ Sets a password to view a stream or to join a room.
     * `proaudio`
 * Defaults to either 3 or 1, depending on if a room guest or not.
 
-Sets the audio mode to stereo and changes default audio settings.
+Sets the audio mode to stereo and changes default audio settings to improve audio quality. 
 
 * `0` will try to down-mix your mic to mono. Does not enable any pro-audio settings.
 * `1` enables it for both push and view (if used on both links).
 * `2` enables it just for viewing requests and not publishing requests.
 * `3` enables it for just publishing requests and not viewing requests.
 * `4` enables 5.1-multichannel audio support (Experimental and may require a Chrome flag to be set).
-* The viewer AND the listener of a stream both to enable Stereo for two-channel audio to function.
-* If `stereo` is enabled:
+
+* With some browsers the viewer AND the listener of a stream both need to enable Stereo for two-channel audio to function. Not all though; some just need the viewer to enable it.
+* This is generally for advanced users who understand the consequences of enabling this.
+* Enabling this could reduce your audio mic level to be quite low, and it can also introduce audio-feedback if in a group call without headphones.
+* You can customize things further using &aec, &ag, &dn, &ab and &mono.
+
+* If `stereo=1` is enabled:
   * It disables all audio enhancements and effects when publishing.
   * Turns off audio normalization or auto-gain (default it is on) when publishing
   * Turns off noise-cancellation (default it is on) when publishing
   * Turns off echo-cancellation (default it is on) when publishing
-  * Enables higher audio bitrate playback (up to 256-kbps) when listening
-* If the parameter is used, but left without a value, it is treated as a special case. Please see follow link for more info: https://docs.google.com/spreadsheets/d/1onfIh1hNR1Gh_mthkhmezzWNUMYKMGKPrwx7T428_hc/edit?usp=sharing
+  * Enables higher audio bitrate playback (up to 256-kbps) when listening (viewing)
+
+* If the parameter is used, but left without a value, it is treated as a special case (either 1 or 3). Please see follow link for more info: https://docs.google.com/spreadsheets/d/1onfIh1hNR1Gh_mthkhmezzWNUMYKMGKPrwx7T428_hc/edit?usp=sharing
 
 ### `noaudioprocessing`
 
