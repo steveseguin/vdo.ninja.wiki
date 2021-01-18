@@ -46,6 +46,7 @@
 * [How do I set up a persistent stream that can be disconnected and reconnected, without generating a new URL?](https://github.com/steveseguin/obsninja/wiki/FAQ#persistent)
 * [There are black borders around the video in OBS.](https://github.com/steveseguin/obsninja/wiki/FAQ#blackborder)
 * [Video doesn't mirror anymore when going full-screen](https://github.com/steveseguin/obsninja/issues/325)
+* [Not all external microphones will work with iOS Safari; some do tho](https://www.reddit.com/r/OBSNinja/comments/gmwhxz/using_external_audio_interface_as_an_audio_source/fryu9ew/)
 
 ### [Fail-Safes and Backup options offered by OBS.Ninja](https://github.com/steveseguin/obsninja/wiki/When-things-don't-work---Fail-safes-and-backups)
 * [the Backup version of OBS.Ninja](https://backup.obs.ninja)
