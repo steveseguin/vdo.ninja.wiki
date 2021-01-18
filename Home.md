@@ -108,6 +108,8 @@
 
 ### [Self hosted](#self-hosted)
 * [How to deploy your own TURN (relay) server](https://github.com/steveseguin/obsninja/blob/master/turnserver.md)
+* [Alternative domain names and other white-labelled options](https://github.com/steveseguin/obsninja/blob/master/install.md)
+* [Consider the IFRAME API as an alternative to self-hosting OBS.Ninja](https://github.com/steveseguin/obsninja/blob/master/IFRAME.md)
 
 ### [Network](#network)
 * [Test your Internet connection quality with a video-echo test, here](https://obs.ninja/speedtest)
