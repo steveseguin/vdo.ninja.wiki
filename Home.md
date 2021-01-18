@@ -104,7 +104,7 @@
 * [Info on using "chrome.exe --autoplay-policy=no-user-gesture-required" to force Auto-play in Chrome](https://developers.google.com/web/updates/2017/09/autoplay-policy-changes)
 
 ### [Captions](#captions)
-* [How do I add automatic Closed-Captioning to OBS?](https://caption.ninja)
+* [How do I add automatic Closed-Captioning to OBS?  (now built-into OBS.Ninja!)](https://caption.ninja)
 
 ### [Self hosted](#self-hosted)
 * [How to deploy your own TURN (relay) server](https://github.com/steveseguin/obsninja/blob/master/turnserver.md)
