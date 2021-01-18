@@ -16,6 +16,7 @@
 * [Push-side Options](https://github.com/steveseguin/obsninja/wiki/Advanced-Settings#source-side-options)
 * [View-side Options](https://github.com/steveseguin/obsninja/wiki/Advanced-Settings#viewers-obs-link-options)
 * [Wizard-style Link Generator](http://linkgen.obs.ninja/)
+* [Toggle-style Link Generator](http://invite.obs.ninja/)
 * [Cheat Sheet for Advanced Settings](https://github.com/steveseguin/obsninja/blob/quickstart/README.md)
 * [Excel-based Link Configuration Tool - user made](https://github.com/knmurphy/show-manager-obsn)
 ### APIs, IFRAME messaging, and third-party development
