@@ -123,3 +123,4 @@
 * [How to stream to a Raspberry Pi and use as a remote monitor](https://awesomeopensource.com/project/futurice/chilipie-kiosk)
 * [3rd-party written How-To Guide for OBS.Ninja](https://photography.tutsplus.com/articles/how-to-easily-add-a-remote-source-to-streaming-video-with-obs-and-obsninja--cms-35885)
 * [A tool to create editable URL invite links](https://short.io/)
+* [A version of OBS.Ninja that works in Mainland China (中国)](https://insecure.cam/)
