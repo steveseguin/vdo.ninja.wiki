@@ -103,6 +103,7 @@
 * [See your camera's max resolution limit, and if it supports manual focus/zoom](https://obs.ninja/supports)
 * [If you want to send output of your webcam only and not the entire output from OBS into OBS.Ninja](https://github.com/exeldro/obs-virtual-cam-filter)
 * [Info on using "chrome.exe --autoplay-policy=no-user-gesture-required" to force Auto-play in Chrome](https://developers.google.com/web/updates/2017/09/autoplay-policy-changes)
+* [How do I apply a green screen to OBS.Ninja streams](https://medium.com/@lordfloofen/free-virtual-green-screen-4c27d04fc731)
 
 ### [Captions](#captions)
 * [How do I add automatic Closed-Captioning to OBS?  (now built-into OBS.Ninja!)](https://caption.ninja)
