@@ -1,7 +1,7 @@
 # WIP
 # New features at a glance
 
-* [New Queuing System](#new-queueing-system)
+* [New Queuing System](#new-queueing-system-)
 * [Global Hotkey Support via MIDI controllers](#global-hotkey-support-via-midi-controllers)
 * [Screen Sharing Updates](#screen-sharing-updates)
 * [UI/UX updates](#ui-ux)
