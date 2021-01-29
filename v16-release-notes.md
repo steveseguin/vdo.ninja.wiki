@@ -163,6 +163,6 @@ The previous method of switching video sources to that of a screen share ( rathe
 * Ability to blind and deafen guests  
 ![](https://imgur.com/YBfJdCR.png)
 * The gain can now be set to 0 to 200 (instead of 1 to 100). It also has a visual value indicator now, so setting it exactly is easier.  
-![](https://imgur.com/YBfJdCR.png)
+![](https://imgur.com/fKQfHyz.png)
 * Add a low-cut filter by adding &lowcut=100   The value passed is the cut off frequency and defaults to 100. This can help reduce background hum or fan noise.
 ![](https://imgur.com/vmmHoWE.png)
