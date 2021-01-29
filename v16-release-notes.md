@@ -11,7 +11,7 @@
 ## New Queueing System 🕟
 Made a feature for Queuing up users in a green room. Makes the process easy and relatively more secure than how I see others currently doing it. 
 
-Activate it by adding &queue to the URL for both the director and the guests. 
+Activate it by adding `&queue` to the URL for both the director and the guests. 
 
 Such as, 
 https://obs.ninja?director=xxxx&queue  and   https://obs.ninja/?room=xxxx&queue 
@@ -24,7 +24,7 @@ There will be a new button added to the director's view, which when pressed, loa
 
 Added Global hotkey support via MIDI input. This is an experimental first draft of the hotkey specification and will see continued development and tweaking.
 
-You can enable the MIDI hotkey support by adding &midi to the URL. For different key layouts, you can pass 1 or 2 or 3 (etc) as a value to the &midi parameter. 
+You can enable the MIDI hotkey support by adding `&midi` to the URL. For different key layouts, you can pass 1 or 2 or 3 (etc) as a value to the `&midi` parameter. 
 
 For reference at this time, available sets are:
 
@@ -100,7 +100,7 @@ When screen sharing as a guest in a group room, the screen share will now create
 
 Screen sharing reuses the first bit of the parent's stream ID, to help directors identify who they belong to.
 
-You can use &ssid=XXXXX or &screenshareid=XXXX to specify a screen share stream ID ahead of time. (if you don't use it, one will be generated for you, as mentioned above)
+You can use `&ssid=XXXXX` or `&screenshareid=XXXX` to specify a screen share stream ID ahead of time. (if you don't use it, one will be generated for you, as mentioned above)
 
 The previous method of switching video sources to that of a screen share ( rather than adding a new stream) is accessible still via the Settings menu under video sources. This will still be the default screen sharing behaviour if not in a group room.
 
@@ -122,11 +122,11 @@ The previous method of switching video sources to that of a screen share ( rathe
 * Chrome on iOS 14.3 now works I think, and this option should be available without any error popup now.
 * Improved the way I try to deal with a Google Pixel video glitch.
 * I am hiding the mouse cursor when it's over the QR code now. The mouse cursor was sometimes in the way.
-* Improved the stats page UI; it is now a bit more explicit about details and issues.
+* Improved the stats page UI; it is now a bit more explicit about details and issues.  
 ![](https://imgur.com/fuCyD8L.png)
 * Users who do not have access to the control room will get an error message in the header; no longer just a popup.
 ![](https://imgur.com/iCALGcU.png)
-* When playing with sliders, I provide as an on-hover popup the initial setting’s value. I do not have access to the actual default values, but hopefully this helps a bit with undoing changes.
+* When playing with sliders, I provide as an on-hover popup the initial setting’s value. I do not have access to the actual default values, but hopefully this helps a bit with undoing changes.  
 ![](https://imgur.com/rFckN4C.png)
 * Fixed a bug where 7 videos on screen sometimes broke the auto mixer
 * Channel Count is now hidden as a dynamic GUI setting. It was just too confusing for most users.
@@ -137,8 +137,8 @@ The previous method of switching video sources to that of a screen share ( rathe
 
 * If using macOS with OBS, h264 is the default video codec used. You can still manually set a different one, but this should help improve performance for macOS users.
 * The resolution of videos in a group room or scene layout will scale down dynamically to match their container sizes exactly. While something akin to this already took place for guests, this logic has been improved and extended to even the OSB scenes. This should reduce the CPU load on both OBS and users in large group rooms. It will not impact things greatly if using Solo view links within OBS though.
-* You can disable this dynamic resolution control by setting &scale=0 (no scripted scaling at all) or manually specifying another scale value.
-* &portrait ( or &916 or &vertical) will optimize the auto-mixer to work with video streams that are in portrait mode (versus landscape). Until I can make the mixing logic smarter, hoping this helps.
+* You can disable this dynamic resolution control by setting `&scale=0` (no scripted scaling at all) or manually specifying another scale value.
+* `&portrait` ( or `&916` or `&vertical`) will optimize the auto-mixer to work with video streams that are in portrait mode (versus landscape). Until I can make the mixing logic smarter, hoping this helps.
 ![](https://imgur.com/ahqCruN.png)
 * Added more DoS prevention logic and a bit of load balancing.
 * The last traces of JQuery have been removed. The webapp loads abouts 15-percent faster now.
@@ -149,20 +149,20 @@ The previous method of switching video sources to that of a screen share ( rathe
 
 ## New features 🆕
 
-* &channelcount=N (or &ac=N) tells the audio capture device explicitly to select N-number of audio channels. This shouldn’t be needed often, but may help with debugging or advanced use canses.  Setting &stereo=0 will set &channecount=1 by default.
-* Added the &speakermute, (&mutespeaker, &ms, &sm) parameter. Sets the speaker to be muted by default for a guest.
-* Added &chatbutton={ 1 | 0 | true | false }, aka &chat or &cb. Shows the chat button or hides the chat button. You can use this on view links I guess, if you happen to want chat with view-only links. Or if you want to hide chat for some reason, like with push only links.
+* `&channelcount=N` (or `&ac=N`) tells the audio capture device explicitly to select N-number of audio channels. This shouldn’t be needed often, but may help with debugging or advanced use canses.  Setting `&stereo=0` will set `&channecount=1` by default.
+* Added the `&speakermute`, (`&mutespeaker`, `&ms`, `&sm`) parameter. Sets the speaker to be muted by default for a guest.
+* Added `&chatbutton`={ 1 | 0 | true | false }, aka `&chat` or `&cb`. Shows the chat button or hides the chat button. You can use this on view links I guess, if you happen to want chat with view-only links. Or if you want to hide chat for some reason, like with push only links.
 * I have hosted a fully-isolated version of OBS.Ninja in HongKong (AWS) ; I'm trying to see if I can expand access into mainland china. We'll see if it works or not. It uses 'compromised' TLS encryption, so to reflect this, I named it: https://insecure.cam/
 * Added the ability to send custom commands to the IFRAME; not just what has been pre-configured. This uses post-messaging + eval. Not sure I see a huge problem with this, but I'll revisit as needed. This gives IFRAME developers full control to do whatever they want, even if CORS blocks their creativity. Sample button of it working on beta: https://obs.ninja/iframe
-* Added 'beep' noises as an optional URL flag for raised-hand and chat messages. &beep or &notify or &tone or &r2d2.
-* Added &showdirector, which lets scenes see a director's feed. (add to the director's URL to enable for everyone).
+* Added 'beep' noises as an optional URL flag for raised-hand and chat messages. `&beep` or `&notify` or `&tone` or `&r2d2`.
+* Added `&showdirector`, which lets scenes see a director's feed. (add to the director's URL to enable for everyone).
 * Added the ability via a button for the Director to SOLO talk with a guest. The director must enable their microphone first before using.  
 ![](https://imgur.com/9OeYGhy.png)
-* Made the option to be a performer+director as a checkbox
+* Made the option to be a performer+director as a checkbox  
 ![](https://imgur.com/KNjjKnv.png)
 * Ability to blind and deafen guests  
 ![](https://imgur.com/YBfJdCR.png)
 * The gain can now be set to 0 to 200 (instead of 1 to 100). It also has a visual value indicator now, so setting it exactly is easier.  
 ![](https://imgur.com/fKQfHyz.png)
-* Add a low-cut filter by adding &lowcut=100   The value passed is the cut off frequency and defaults to 100. This can help reduce background hum or fan noise.
+* Add a low-cut filter by adding `&lowcut=100`   The value passed is the cut off frequency and defaults to 100. This can help reduce background hum or fan noise.
 ![](https://imgur.com/vmmHoWE.png)
