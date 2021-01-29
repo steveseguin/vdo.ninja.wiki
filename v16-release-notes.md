@@ -1,4 +1,3 @@
-# WIP
 # New features at a glance
 
 * [New Queueing System](#new-queueing-system-)
