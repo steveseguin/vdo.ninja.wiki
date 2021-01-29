@@ -8,7 +8,7 @@
 * [Optimizations](#optimizations)
 * [New features](#new-features)
 
-## New Queuing System
+## New Queuing System 🕟
 Made a feature for Queuing up users in a green room. Makes the process easy and relatively more secure than how I see others currently doing it. 
 
 Activate it by adding &queue to the URL for both the director and the guests. 
