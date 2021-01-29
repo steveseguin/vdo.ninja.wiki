@@ -140,6 +140,7 @@ The previous method of switching video sources to that of a screen share ( rathe
 * `&portrait` ( or `&916` or `&vertical`) will optimize the auto-mixer to work with video streams that are in portrait mode (versus landscape). Until I can make the mixing logic smarter, hoping this helps.
 ![](https://imgur.com/ahqCruN.png)
 * Added more DoS prevention logic and a bit of load balancing.
+* &dir is an alias of &director now
 * The last traces of JQuery have been removed. 🎆 🥳  The webapp loads abouts 15-percent faster now.
 * Increased the default 'starting' bitrate for inactive videos in manual scenes to 400-kbps. (up from 200-kbps). 
 * Only the 3 closest TURN servers are accessed now (based on the user’s timezone).  This logic is needed to help OBS.Ninja scale up to support more TURN servers and to ensure users use an appropriate TURN server if required.
