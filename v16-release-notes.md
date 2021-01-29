@@ -111,7 +111,7 @@ The previous method of switching video sources to that of a screen share ( rathe
 * The method of joining a room via the top-left input field will now ask for a password (optional).
 * Asks for camera permissions now when you open the settings menu and no previous permissions were granted.
 * TEST audio button works with rtc.ninja and with Firefox now
-* Added some warning symbols  to the more dangerous toggles
+* Added some warning symbols  to the more dangerous toggles ⚠
 * Updated language files to be more comprehensive. Removed the mention of macOS v23 from all language files and several language translations were improved by community contributions.
 * Added a workaround for a bug with iOS devices where the video bitrate wouldn’t increase in some cases, when told to do so.
 * Chrome on iOS 14.3 now works I think, and this option should be available without any error popup now.
