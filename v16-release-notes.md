@@ -2,11 +2,11 @@
 # New features at a glance
 
 * [New Queueing System](#new-queueing-system-)
-* [Global Hotkey Support via MIDI controllers](#global-hotkey-support-via-midi-controllers)
-* [Screen Sharing Updates](#screen-sharing-updates)
-* [UI/UX updates](#ui-ux)
-* [Optimizations](#optimizations)
-* [New features](#new-features)
+* [Global Hotkey Support via MIDI controllers](#global-hotkey-support-via-midi-controllers-)
+* [Screen Sharing Updates](#screen-sharing-updates-)
+* [UI/UX updates](#uiux-)
+* [Optimizations](#optimizations-)
+* [New features](#new-features-)
 
 ## New Queueing System 🕟
 Made a feature for Queuing up users in a green room. Makes the process easy and relatively more secure than how I see others currently doing it. 
