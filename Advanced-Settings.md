@@ -890,6 +890,9 @@ This tells the remote publishers to send keyframes at a specified rate
 
 ### <a name="director"></a> `director={room name}`
 
+* Aliases:
+    * `dir`
+
 Enters a room as the director, instead of a guest.
 
 * First director to join a room claims the room
@@ -897,7 +900,7 @@ Enters a room as the director, instead of a guest.
 * If the first director refreshes, they will likely still claim the room even if other faux-directors are already connected.
 * Directors have powers over some aspects of those in a group room and its scenes, such as the ability to hangup remote guests
 
-### <a name="turn"></a> `turn={false|off|username;password;turnserveraddress`
+### <a name="turn"></a> `turn={ false | off | username;password;turnserveraddress}`
 
 Passes details on related to the TURN server (if in use).
 
