@@ -18,6 +18,8 @@ https://obs.ninja?director=xxxx&queue  and   https://obs.ninja/?room=xxxx&queue
 
 There will be a new button added to the director's view, which when pressed, loads a guest into the director's room. The guest will be able to see the director and only the director then. The director can add more guests this way, kicking out those they don't want, and continue to cycle thru the queue of guests as they join the room. The director can then Transfer the guest(s) to another room, and when transferred, the guests are no longer considered in 'a queue' and will be able to see everyone in that new room, and vice versa.
 
+![](https://imgur.com/oTfrAbd.png)
+
 ## Global Hotkey Support via MIDI controllers 🎹
 
 Added Global hotkey support via MIDI input. This is an experimental first draft of the hotkey specification and will see continued development and tweaking.
@@ -108,10 +110,13 @@ The previous method of switching video sources to that of a screen share ( rathe
 * iOS devices will no longer auto-capitalize room and password fields
 * If I detect the site is within an IFRAME, I now hide the info-button, the report-error button, and I clear the chat's welcome message. This also applies to obfuscated links via invite.cam and the rtc.ninja debranded website.
 * If a guest mutes, it shows a little mute icon to signify that; appears for both guests and the director.
+![](https://imgur.com/mz8vhHW.png)
 * The method of joining a room via the top-left input field will now ask for a password (optional).
+![](https://imgur.com/5gXCcqq.png)
 * Asks for camera permissions now when you open the settings menu and no previous permissions were granted.
 * TEST audio button works with rtc.ninja and with Firefox now
 * Added some warning symbols  to the more dangerous toggles ⚠
+![](https://imgur.com/3MI1dDm.png)
 * Updated language files to be more comprehensive. Removed the mention of macOS v23 from all language files and several language translations were improved by community contributions.
 * Added a workaround for a bug with iOS devices where the video bitrate wouldn’t increase in some cases, when told to do so.
 * Chrome on iOS 14.3 now works I think, and this option should be available without any error popup now.
@@ -120,7 +125,9 @@ The previous method of switching video sources to that of a screen share ( rathe
 * Improved the stats page UI; it is now a bit more explicit about details and issues.
 ![](https://imgur.com/fuCyD8L.png)
 * Users who do not have access to the control room will get an error message in the header; no longer just a popup.
+![](https://imgur.com/iCALGcU.png)
 * When playing with sliders, I provide as an on-hover popup the initial setting’s value. I do not have access to the actual default values, but hopefully this helps a bit with undoing changes.
+![](https://imgur.com/rFckN4C.png)
 * Fixed a bug where 7 videos on screen sometimes broke the auto mixer
 * Channel Count is now hidden as a dynamic GUI setting. It was just too confusing for most users.
 * The recording function now adds your stream ID or label value as a prefix to the file recordings. It is still followed by the timestamp. 
@@ -132,6 +139,7 @@ The previous method of switching video sources to that of a screen share ( rathe
 * The resolution of videos in a group room or scene layout will scale down dynamically to match their container sizes exactly. While something akin to this already took place for guests, this logic has been improved and extended to even the OSB scenes. This should reduce the CPU load on both OBS and users in large group rooms. It will not impact things greatly if using Solo view links within OBS though.
 * You can disable this dynamic resolution control by setting &scale=0 (no scripted scaling at all) or manually specifying another scale value.
 * &portrait ( or &916 or &vertical) will optimize the auto-mixer to work with video streams that are in portrait mode (versus landscape). Until I can make the mixing logic smarter, hoping this helps.
+![](https://imgur.com/ahqCruN.png)
 * Added more DoS prevention logic and a bit of load balancing.
 * The last traces of JQuery have been removed. The webapp loads abouts 15-percent faster now.
 * Increased the default 'starting' bitrate for inactive videos in manual scenes to 400-kbps. (up from 200-kbps). 
@@ -154,3 +162,7 @@ The previous method of switching video sources to that of a screen share ( rathe
 ![](https://imgur.com/KNjjKnv.png)
 * Ability to blind and deafen guests
 ![](https://imgur.com/YBfJdCR.png)
+* The gain can now be set to 0 to 200 (instead of 1 to 100). It also has a visual value indicator now, so setting it exactly is easier.
+![](https://imgur.com/YBfJdCR.png)
+* Add a low-cut filter by adding &lowcut=100   The value passed is the cut off frequency and defaults to 100. This can help reduce background hum or fan noise.
+![](https://imgur.com/vmmHoWE.png)
