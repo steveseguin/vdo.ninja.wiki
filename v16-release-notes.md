@@ -108,13 +108,13 @@ The previous method of switching video sources to that of a screen share ( rathe
 ## UI/UX ☑
 
 * iOS devices will no longer auto-capitalize room and password fields
-* If I detect the site is within an IFRAME, I now hide the info-button, the report-error button, and I clear the chat's welcome message. This also applies to obfuscated links via invite.cam and the rtc.ninja debranded website.
+* If I detect the site is within an IFRAME, I now hide the info-button, the report-error button, and I clear the chat's welcome message. This also applies to obfuscated links via invite.cam and the [rtc.ninja](https://rtc.ninja) debranded website.
 * If a guest mutes, it shows a little mute icon to signify that; appears for both guests and the director.
 ![](https://imgur.com/mz8vhHW.png)
 * The method of joining a room via the top-left input field will now ask for a password (optional).
 ![](https://imgur.com/5gXCcqq.png)
 * Asks for camera permissions now when you open the settings menu and no previous permissions were granted.
-* TEST audio button works with rtc.ninja and with Firefox now
+* TEST audio button works with [rtc.ninja](https://rtc.ninja) and with Firefox now
 * Added some warning symbols  to the more dangerous toggles ⚠
 ![](https://imgur.com/3MI1dDm.png)
 * Updated language files to be more comprehensive. Removed the mention of macOS v23 from all language files and several language translations were improved by community contributions.
@@ -141,7 +141,7 @@ The previous method of switching video sources to that of a screen share ( rathe
 * `&portrait` ( or `&916` or `&vertical`) will optimize the auto-mixer to work with video streams that are in portrait mode (versus landscape). Until I can make the mixing logic smarter, hoping this helps.
 ![](https://imgur.com/ahqCruN.png)
 * Added more DoS prevention logic and a bit of load balancing.
-* The last traces of JQuery have been removed. The webapp loads abouts 15-percent faster now.
+* The last traces of JQuery have been removed. 🎆 🥳  The webapp loads abouts 15-percent faster now.
 * Increased the default 'starting' bitrate for inactive videos in manual scenes to 400-kbps. (up from 200-kbps). 
 * Only the 3 closest TURN servers are accessed now (based on the user’s timezone).  This logic is needed to help OBS.Ninja scale up to support more TURN servers and to ensure users use an appropriate TURN server if required.
 * Modified the iOS guest logic a bit; the first couple guests in a room will get 2.5x higher bitrates from remote iOS devices. (3fps vs 1fps). I don't suggest trying to make rooms larger than 7 or 8 people with an iPhone 11 in it, unless you disable their video output. Hopefully this logic improves the experience for 1:1 guest calls without breaking things too much for older iPhones.
