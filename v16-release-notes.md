@@ -156,7 +156,7 @@ The previous method of switching video sources to that of a screen share ( rathe
 * Added the ability to send custom commands to the IFRAME; not just what has been pre-configured. This uses post-messaging + eval. Not sure I see a huge problem with this, but I'll revisit as needed. This gives IFRAME developers full control to do whatever they want, even if CORS blocks their creativity. Sample button of it working on beta: https://obs.ninja/iframe
 * Added 'beep' noises as an optional URL flag for raised-hand and chat messages. &beep or &notify or &tone or &r2d2.
 * Added &showdirector, which lets scenes see a director's feed. (add to the director's URL to enable for everyone).
-* Added the ability via a button for the Director to SOLO talk with a guest. The director must enable their microphone first before using.
+* Added the ability via a button for the Director to SOLO talk with a guest. The director must enable their microphone first before using.  
 ![](https://imgur.com/9OeYGhy.png)
 * Made the option to be a performer+director as a checkbox
 ![](https://imgur.com/KNjjKnv.png)
