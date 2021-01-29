@@ -1,1 +1,0 @@
-(Thank you to @jcalado for the help with the release notes)
