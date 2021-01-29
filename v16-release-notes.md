@@ -1,14 +1,14 @@
 # WIP
 # New features at a glance
 
-* [New Queuing System](#new-queueing-system-)
+* [New Queueing System](#new-queueing-system-)
 * [Global Hotkey Support via MIDI controllers](#global-hotkey-support-via-midi-controllers)
 * [Screen Sharing Updates](#screen-sharing-updates)
 * [UI/UX updates](#ui-ux)
 * [Optimizations](#optimizations)
 * [New features](#new-features)
 
-## New Queuing System 🕟
+## New Queueing System 🕟
 Made a feature for Queuing up users in a green room. Makes the process easy and relatively more secure than how I see others currently doing it. 
 
 Activate it by adding &queue to the URL for both the director and the guests. 
