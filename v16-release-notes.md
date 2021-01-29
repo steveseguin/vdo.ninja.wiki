@@ -118,6 +118,7 @@ The previous method of switching video sources to that of a screen share ( rathe
 * Improved the way I try to deal with a Google Pixel video glitch.
 * I am hiding the mouse cursor when it's over the QR code now. The mouse cursor was sometimes in the way.
 * Improved the stats page UI; it is now a bit more explicit about details and issues.
+![](https://imgur.com/fuCyD8L.png)
 * Users who do not have access to the control room will get an error message in the header; no longer just a popup.
 * When playing with sliders, I provide as an on-hover popup the initial setting’s value. I do not have access to the actual default values, but hopefully this helps a bit with undoing changes.
 * Fixed a bug where 7 videos on screen sometimes broke the auto mixer
@@ -148,3 +149,8 @@ The previous method of switching video sources to that of a screen share ( rathe
 * Added 'beep' noises as an optional URL flag for raised-hand and chat messages. &beep or &notify or &tone or &r2d2.
 * Added &showdirector, which lets scenes see a director's feed. (add to the director's URL to enable for everyone).
 * Added the ability via a button for the Director to SOLO talk with a guest. The director must enable their microphone first before using.
+![](https://imgur.com/9OeYGhy.png)
+* Made the option to be a performer+director as a checkbox
+![](https://imgur.com/KNjjKnv.png)
+* Ability to blind and deafen guests
+![](https://imgur.com/YBfJdCR.png)
