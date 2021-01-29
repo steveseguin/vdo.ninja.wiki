@@ -18,7 +18,7 @@ https://obs.ninja?director=xxxx&queue  and   https://obs.ninja/?room=xxxx&queue
 
 There will be a new button added to the director's view, which when pressed, loads a guest into the director's room. The guest will be able to see the director and only the director then. The director can add more guests this way, kicking out those they don't want, and continue to cycle thru the queue of guests as they join the room. The director can then Transfer the guest(s) to another room, and when transferred, the guests are no longer considered in 'a queue' and will be able to see everyone in that new room, and vice versa.
 
-## Global Hotkey Support via MIDI controllers
+## Global Hotkey Support via MIDI controllers 🎹
 
 Added Global hotkey support via MIDI input. This is an experimental first draft of the hotkey specification and will see continued development and tweaking.
 
@@ -90,7 +90,7 @@ In this case, for hotkeying remote guests as a director:
 All the above hotkey mappings are purely experimental at this time and will change based on user feedback. These mappings should allow a user to use a StreamDeck with OBS.Ninja.
 
 
-## Screen sharing updates
+## Screen sharing updates 💻
 
 When stopping screen share, it will now default back to the previous video device, if there was one.
 
@@ -103,7 +103,7 @@ You can use &ssid=XXXXX or &screenshareid=XXXX to specify a screen share stream 
 The previous method of switching video sources to that of a screen share ( rather than adding a new stream) is accessible still via the Settings menu under video sources. This will still be the default screen sharing behaviour if not in a group room.
 
 
-## UI/UX
+## UI/UX ☑
 
 * iOS devices will no longer auto-capitalize room and password fields
 * If I detect the site is within an IFRAME, I now hide the info-button, the report-error button, and I clear the chat's welcome message. This also applies to obfuscated links via invite.cam and the rtc.ninja debranded website.
@@ -125,7 +125,7 @@ The previous method of switching video sources to that of a screen share ( rathe
 * The recording function now adds your stream ID or label value as a prefix to the file recordings. It is still followed by the timestamp. 
 
 
-## Optimizations
+## Optimizations 📈
 
 * If using macOS with OBS, h264 is the default video codec used. You can still manually set a different one, but this should help improve performance for macOS users.
 * The resolution of videos in a group room or scene layout will scale down dynamically to match their container sizes exactly. While something akin to this already took place for guests, this logic has been improved and extended to even the OSB scenes. This should reduce the CPU load on both OBS and users in large group rooms. It will not impact things greatly if using Solo view links within OBS though.
@@ -138,7 +138,7 @@ The previous method of switching video sources to that of a screen share ( rathe
 * Modified the iOS guest logic a bit; the first couple guests in a room will get 2.5x higher bitrates from remote iOS devices. (3fps vs 1fps). I don't suggest trying to make rooms larger than 7 or 8 people with an iPhone 11 in it, unless you disable their video output. Hopefully this logic improves the experience for 1:1 guest calls without breaking things too much for older iPhones.
 
 
-## New features
+## New features 🆕
 
 * &channelcount=N (or &ac=N) tells the audio capture device explicitly to select N-number of audio channels. This shouldn’t be needed often, but may help with debugging or advanced use canses.  Setting &stereo=0 will set &channecount=1 by default.
 * Added the &speakermute, (&mutespeaker, &ms, &sm) parameter. Sets the speaker to be muted by default for a guest.
