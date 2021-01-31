@@ -51,7 +51,7 @@
 
 ### [Fail-Safes and Backup options offered by OBS.Ninja](https://github.com/steveseguin/obsninja/wiki/When-things-don't-work---Fail-safes-and-backups)
 * [the Backup version of OBS.Ninja](https://backup.obs.ninja)
-* [Previous version of OBS.Ninja](https://obs.ninja/v13)
+* [Previous versions of OBS.Ninja](https://github.com/steveseguin/obsninja/wiki/Older-versions)
 * [Diagnostic Speedtest hosted by OBS.Ninja](https://obs.ninja/speedtest)
 * [Live Support via Discord Chat](https://discord.gg/sk4caKg)
 * [Generic Alternative Domain Name of OBS.Ninja](https://rtc.ninja)
