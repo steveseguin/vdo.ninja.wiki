@@ -403,7 +403,7 @@ Pre-configures the selected video device.
 * `0` will disable the video camera automatically. No option to change it during setup is provided.
 * It can be changed after the connection has been established though
 * Useful for helping a remote guest skip-past the complex setup of their camera/audio.
-* You can pass a string name, with underscores in place of spaces, to auto-select a video device that has a label containing that same string.
+* You can pass a string name to auto-select a video device that has a label containing that same string.
 
 ### <a name="audiodevice"></a> `audiodevice={0|1|a string_name}`
 
@@ -417,7 +417,7 @@ Pre-configures the selected audio device.
 * `0` will disable audio source automatically. No option to change it during setup is provided.
 * It can be changed after the connection has been established though
 * Useful for helping a remote guest skip-past the complex setup of their camera/audio.
-* You can pass a string name, with underscores in place of spaces, to auto-select an audio device that has a label containing that same string.
+* You can pass a string name to auto-select an audio device that has a label containing that same string.
 
 ### <a name="device"></a> `device={0|1|string_name}`
 
