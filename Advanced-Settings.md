@@ -206,6 +206,10 @@ Hides the mouse cursor over videos at a CSS level; useful for Electron Capture w
 
 Hides many of the UI elements and pop-ups that may cause unwanted visual elements not desired in a high-stakes live stream.
 
+### `cleanish`
+
+Same as `&clean`, except it still shows the play button that allows handling gesture requirements in chrome.
+
 ### `cleandirector`
 
 Hides the invite URL options in the Director's room, allowing for a cleaner looking interface. Useful if using IFRAMES I maybe.
