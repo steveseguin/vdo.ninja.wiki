@@ -597,6 +597,13 @@ Disables Webcam-sharing as an option.
 
 * Full-screens the Screenshare selection window
 
+### <a name="screenshareid"></a> `screenshareid={id}`
+* Aliases
+    * `ssid`
+
+When screen sharing as a guest in a group room, the screen share will now create a second stream for the screen share, keeping your webcam also.
+This will preset the ID the screenshare will have.
+
 ### `fileshare`
 
 * Aliases:
