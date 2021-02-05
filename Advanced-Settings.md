@@ -663,6 +663,15 @@ Limits the number of viewers allowed.
 * Useful for iOS devices that might explode if more than 3 video viewers connect
 * Useful to prevent publicly shared guest links from being crashed due to too many viewer requests
 
+
+### <a name="transcribe"></a> `transcribe={en-US}`
+
+* Aliases:
+    * `trans`
+
+Enables transcription and closed captioning. Uses default system mic as a source and cannot be muted.
+
+
 ## Viewer's (OBS Link) options
 
 These options are what you'd add to the URL if pulling or viewing a stream, such as on the end of the links you are adding to an OBS Browser Source.
@@ -995,3 +1004,11 @@ Shifts audio channels 0 and 1 up channels, based on the offset value.
 * Does not work with all audio output devices and may require experimentation
 
 Please see here for detailed testing results with different audio devices: https://docs.google.com/spreadsheets/d/1R-y7xZ2BCn-GzTlwqq63H8lorXecO02DU9Hu4twuhuA/
+
+### <a name="cc"></a> `cc`
+
+Enables displaying of closed captioning text, pushed from the source with [`&transcribe`](#transcribe).
+
+### <a name="fontsize"></a> `fontsize={value}`
+
+Let you set font-size of the closed captions [`show them with &cc`](#cc)
