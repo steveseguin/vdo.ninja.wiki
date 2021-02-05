@@ -672,6 +672,11 @@ Limits the number of viewers allowed.
 Enables transcription and closed captioning. Uses default system mic as a source and cannot be muted.  
 ⚠️ **WARNING:** Does not work in Safari! ⚠️
 
+
+### <a name="sensor"></a> `sensor={value}`
+
+Gyroscopic, accelerometer, magnetometer data can be pushed out. Enable with &sensor=30 (30hz). Results show up in the remote stats log or the remote IFRAME API. Useful for VR live streaming support, where you want to capture a smartphone's movement, as well as video.
+
 ## Viewer's (OBS Link) options
 
 These options are what you'd add to the URL if pulling or viewing a stream, such as on the end of the links you are adding to an OBS Browser Source.
