@@ -669,7 +669,7 @@ Limits the number of viewers allowed.
 * Aliases:
     * `trans`
 
-Enables transcription and closed captioning. Uses default system mic as a source and cannot be muted.
+Enables transcription and closed captioning. Uses default system mic as a source and cannot be muted.  
 ⚠️ **WARNING:** Does not work in Safari! ⚠️
 
 ## Viewer's (OBS Link) options
