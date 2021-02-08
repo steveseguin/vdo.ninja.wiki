@@ -940,6 +940,14 @@ Enters a room as the director, instead of a guest.
 * If the first director refreshes, they will likely still claim the room even if other faux-directors are already connected.
 * Directors have powers over some aspects of those in a group room and its scenes, such as the ability to hangup remote guests
 
+### <a name="rooms"></a> `rooms=[room1,room2,...]`
+
+Adds buttons to the directors control centre control bar for each room listed under this parameter. Pressing any of these buttons will arm the transfer buttons beneath each caller with the chosen room name, allowing callers to be quickly moved from one room to another.
+
+* Arming can be disabled by clicking the room name again
+* If the current room is in the list it will be ignored
+* If <a href="#cleanoutput">&cleanoutput</a> is enabled, rooms parameter is ignored
+
 ### <a name="turn"></a> `turn={ false | off | username;password;turnserveraddress}`
 
 Passes details on related to the TURN server (if in use).
