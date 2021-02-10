@@ -104,6 +104,7 @@
 * [If you want to send output of your webcam only and not the entire output from OBS into OBS.Ninja](https://github.com/exeldro/obs-virtual-cam-filter)
 * [Info on using "chrome.exe --autoplay-policy=no-user-gesture-required" to force Auto-play in Chrome](https://developers.google.com/web/updates/2017/09/autoplay-policy-changes)
 * [How to apply a green screen to OBS.Ninja streams](https://medium.com/@lordfloofen/free-virtual-green-screen-4c27d04fc731)
+* [How do I get iPhones to output 1080p video?](https://docs.google.com/document/d/e/2PACX-1vT19aHm0ZCQtdT8rNvn8czoOOz2tQbqMyA-Ooa1do4RTKfmqvPpb7zb5f8LXDfsTTjmxOitcRjrlYlT/pub)
 
 ### [Captions](#captions)
 * [How do I add automatic Closed-Captioning to OBS?  (now built-into OBS.Ninja!)](https://caption.ninja)
