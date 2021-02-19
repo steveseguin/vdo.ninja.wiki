@@ -57,11 +57,13 @@
 * [Generic Alternative Domain Name of OBS.Ninja](https://rtc.ninja)
 * [VMIX related Domain Name of OBS.Ninja](https://vmix.ninja)
 * [Source Code for Self-hosting the Website](https://github.com/steveseguin/obsninja)
+
 ### [Platform Specific Issues](https://github.com/steveseguin/obsninja/wiki/FAQ#platform)  
 * [MacOS](https://github.com/steveseguin/obsninja/wiki/FAQ#MacOS)
   * [How to capture audio on Mac?](https://github.com/steveseguin/obsninja/wiki/FAQ#macaudio)
 * [iOS](https://github.com/steveseguin/obsninja/wiki/FAQ#ios)
 * [Firefox](https://github.com/steveseguin/obsninja/wiki/FAQ#firefox)
+* [Android](https://github.com/steveseguin/obsninja/wiki/FAQ#android)
 
 # Guide's and How-to's
 
