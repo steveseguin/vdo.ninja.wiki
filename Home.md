@@ -128,3 +128,4 @@
 * [3rd-party written How-To Guide for OBS.Ninja](https://photography.tutsplus.com/articles/how-to-easily-add-a-remote-source-to-streaming-video-with-obs-and-obsninja--cms-35885)
 * [A tool to create editable URL invite links](https://short.io/)
 * [A version of OBS.Ninja that works in Mainland China (中国)](https://insecure.cam/)
+* [There is a very basic native Android app for download here](https://drive.google.com/file/d/1B3WfNEW-HHA4tg22V-Gl1Kx4X8mDfSMv/view?usp=sharing)
