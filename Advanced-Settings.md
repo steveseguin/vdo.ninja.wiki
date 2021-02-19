@@ -947,6 +947,7 @@ Adds buttons to the directors control centre control bar for each room listed un
 * Arming can be disabled by clicking the room name again
 * If the current room is in the list it will be ignored
 * If <a href="#cleanoutput">&cleanoutput</a> is enabled, rooms parameter is ignored
+* Currently on beta https://obs.ninja/beta/ only as of Feb 19th, but will be on production soon.
 
 ### <a name="turn"></a> `turn={ false | off | username;password;turnserveraddress}`
 
