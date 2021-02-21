@@ -319,6 +319,12 @@ There will be a new button added to the director's view, which when pressed, loa
     * `vertical`
 
 Optimize the auto-mixer to work with video streams that are in portrait mode (versus landscape).
+
+### `midi={1|2|3|4}`
+
+Global hotkey support via MIDI input. This is experimental and is liable to be changed/tweaked in future versions. The four different options allow shortcuts to different functions to be used, these are currently described under the v16 release notes:
+
+https://github.com/steveseguin/obsninja/wiki/v16-release-notes#global-hotkey-support-via-midi-controllers-
  
 ## Source-side options
 
