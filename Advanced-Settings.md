@@ -430,6 +430,7 @@ Pre-configures the selected video device.
 * It can be changed after the connection has been established though
 * Useful for helping a remote guest skip-past the complex setup of their camera/audio.
 * You can pass a string name to auto-select a video device that has a label containing that same string.
+* You can pass a device ID as well; see obs.ninja/devices to see the device IDs (specific to obs.ninja's domain)
 
 ### <a name="audiodevice"></a> `audiodevice={0|1|a string_name}`
 
@@ -444,6 +445,7 @@ Pre-configures the selected audio device.
 * It can be changed after the connection has been established though
 * Useful for helping a remote guest skip-past the complex setup of their camera/audio.
 * You can pass a string name to auto-select an audio device that has a label containing that same string.
+* You can pass a device ID as well; see obs.ninja/devices to see the device IDs (specific to obs.ninja's domain)
 
 ### <a name="device"></a> `device={0|1|string_name}`
 
