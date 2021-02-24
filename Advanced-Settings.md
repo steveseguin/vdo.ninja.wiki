@@ -7,7 +7,7 @@
     1. [General options (parameters for both Viewers and Publishers)](#general-options)
     1. [Source-side options (parameters for just Senders)](#source-side-options)
     1. [Viewer's (OBS Link) options (parameters for just Viewers)](#viewers-obs-link-options)
-    1. [Director-specific options](#director-obs-link-options)
+    1. [Director-specific options](#director-specific-options)
 
 # Overview
 
