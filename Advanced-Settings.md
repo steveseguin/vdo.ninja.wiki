@@ -7,6 +7,7 @@
     1. [General options (parameters for both Viewers and Publishers)](#general-options)
     1. [Source-side options (parameters for just Senders)](#source-side-options)
     1. [Viewer's (OBS Link) options (parameters for just Viewers)](#viewers-obs-link-options)
+    1. [Director-specific options](#director-obs-link-options)
 
 # Overview
 
@@ -1031,3 +1032,28 @@ Enables displaying of closed captioning text, pushed from the source with [`&tra
 ### <a name="fontsize"></a> `fontsize={value}`
 
 Let you set font-size of the closed captions [`show them with &cc`](#cc)
+
+
+## Director-specific options
+
+### `scenes`
+
+Will show a new set of buttons to let a director control what scene a guest video appears in.
+
+* Scene=2 is still quite special, as it will only show the last video added, so keep that in mind currently
+* You can create custom view links for these new scene options; these links are not provided for you.
+* An example link might be, https://obs.ninja/?room=xxxx&scene=4 , which correlates to button "S4".
+
+### `channels`
+
+Shows buttons to let the director select which audio channel output a video will output to. 
+
+* Left and right is available for most users; channels 1 and 2
+* Up to 8-channels is possible, if your output device supports it.
+* On Windows, you might need to select 7.1 surround sound with your device in the Windows audio settings
+* On macOS, you might want to consider using SoundFlower, as it seems the most correct with its routing.
+* Clicking button "00" will set things back to the defaults.
+
+### <a name="rooms"></a> `rooms={ROOM1,ROOM6,ROOM3,ROOMX}`
+
+Provides buttons that let the director switch between pre-determined rooms to transfer guests to.
