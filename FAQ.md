@@ -340,7 +340,7 @@ For those using older versions of OBS or StreamLabs, I recommend instead using t
 
 ### <a name="macaudio"></a>How to capture audio on Mac?
 
-[ Please note: This section is obsolete now, unless you are still using the Electron Capture app on macOS.  For other users, update to OBS v26.1.2 to obtain audio capture support directly in OBS itself.  (Be sure to select "Control audio via OBS" when setting up your browser source in OBS to allow for this) ]
+_Please note: This section is obsolete now, unless you are still using the Electron Capture app on macOS.  For other users, update to OBS v26.1.2 to obtain audio capture support directly in OBS itself.  (Be sure to select "Control audio via OBS" when setting up your browser source in OBS to allow for this)_ 
 
 To capture audio on macOS using the Electron Capture app, you'll need a virtual audio cable; something to loopback the audio-output back into the system as an input source. Some software options include:
 
