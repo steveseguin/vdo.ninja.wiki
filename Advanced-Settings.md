@@ -330,6 +330,7 @@ https://github.com/steveseguin/obsninja/wiki/v16-release-notes#global-hotkey-sup
 Video Guides on setting it up:
 
 https://www.youtube.com/watch?v=uidN3bLLiVk
+
 https://www.youtube.com/watch?v=mdAzAZo65Mc
  
 ## Source-side options
