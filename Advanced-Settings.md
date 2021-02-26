@@ -326,6 +326,11 @@ Optimize the auto-mixer to work with video streams that are in portrait mode (ve
 Global hotkey support via MIDI input. This is experimental and is liable to be changed/tweaked in future versions. The four different options allow shortcuts to different functions to be used, these are currently described under the v16 release notes:
 
 https://github.com/steveseguin/obsninja/wiki/v16-release-notes#global-hotkey-support-via-midi-controllers-
+
+Video Guides on setting it up:
+
+https://www.youtube.com/watch?v=uidN3bLLiVk
+https://www.youtube.com/watch?v=mdAzAZo65Mc
  
 ## Source-side options
 
