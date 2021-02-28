@@ -921,7 +921,7 @@ Tells OBS.Ninja to not block OBS.Ninja from attempting to run when using Streaml
 * For normal OBS users, update to OBS 26.1.2 on macOS to obtain native support for OBS.Ninja in OBS.
 * StreamLabs for OBS doesn't yet have full support for OBS.Ninja; consider the Electron Capture app if it fails to work well.
 
-### <a name="obsfix"></a> `obsfix={int|off}`
+### <a name="obsfix"></a> `obsfix={some-positive-integer|off}`
 
 Disables or adjusts the sensitivity of the VP8/VP9 Codec packet loss 'fix' for OBS.
 
