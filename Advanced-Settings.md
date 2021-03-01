@@ -719,21 +719,26 @@ Same concept as &view, except does the opposite. Any stream ID listed as a value
 
 * Excluding a stream ID will prevent even a peer connection, so video, audio, or chat can be had.
 
-### <a name="codec"></a> `codec={vp8|vp9|h264}`
+### <a name="codec"></a> `codec={vp8|vp9|h264|av1}`
 
 Sets the codec to encode the video.
 
-* VP8 is the default in most cases; Apple devices may default to H264.
-  * OBS does not handle packet loss well when using VP8.
-  * The [Electron Capture](https://github.com/steveseguin/electroncapture) app handles VP8 very well. Consider using this combo for problem guests.
-  * iOS devices can sometimes stream at 1920x1080 when using VP8, but they get warm.
+* VP8 is the default in most cases, even though Apple devices may default to H264.
+  * OBS on PC does not handle packet loss well when using VP8.
+  * The [Electron Capture](https://github.com/steveseguin/electroncapture) app handles VP8 very well.
+  * iOS devices can stream at 1080p30 or 720p60 when using VP8, but they get warm in doing so
 
 * H264 may offer hardware encoding for better battery life with mobile and embedded devices
-  * iOS devices should generally use H264, but the max resolution supported then is 1280x720.
+  * iOS devices should generally use H264, but the max resolution supported then is 1280x720.|
+  * macOS systems generally prefer H264 and will sometimes hardware-encode
 
-* VP9 is the most advanced codec, but also the most CPU-intensive to use.
-  * VP9 seems to reduce the chance of "rainbow puke" video problems in OBS Studio
+* VP9 offers better compression than VP8, but is also more CPU-intensive to use.
+  * VP9 seems to reduce the chance of "rainbow puke" video problems in OBS Studio vs VP8
   * Do not feel compelled to stream at HD resolutions; even 540p can look good and runs much cooler.
+
+* AV1 is the most advanced codec, but also the most CPU-intensive to use.
+  * Requires Chrome v90 or newer on both publisher and viewer to work
+  * Experimental at this point in time; may not perform well.
 
 ### <a name="bitrate"></a> `bitrate={bitrate in kbps}`
 
