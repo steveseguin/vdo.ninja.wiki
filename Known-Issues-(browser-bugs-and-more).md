@@ -25,6 +25,6 @@ Try adding &scale=100 and remove any bitrate limits set. If the issue persists, 
 
 * Bluetooth headphones on macOS, especially when using battery power, can cause audio-clicking on outbound audio.
 
-Twilio maintains a pretty comprehensive list of known WebRTC related bugs in common browsers and hardware.
+For some other possible bugs/issues, Twilio maintains a pretty comprehensive list of known WebRTC related bugs in common browsers and hardware.
 https://github.com/twilio/twilio-video.js/blob/master/COMMON_ISSUES.md
 
