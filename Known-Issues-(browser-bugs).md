@@ -1,0 +1,24 @@
+* Grey video loaded from guest in room.
+Try adding &scale=100 and remove any bitrate limits set. If the issue persists, try a different video codec (&codec=vp9, for example) or ask the guest to connect with &q=2 (smooth and cool).
+
+* All green or all purple video from a mobile device (Pixel, Samsung Galaxy) can sometimes happen with certain resolutions or orientations. Using &scale=100 or &scale=95 can sometimes help (viewer side), but also changing the video codec to &codec=vp8 might help.
+
+* Some browser-extensions will cause webRTC to fail. Try loading OBS.Ninja in incognito mode or try using the Electron Capture app instead.
+
+* On most modern browsers, a user will need to click the browser window before the video will play. This goes for VMIX and for Firefox/Chrome.  This is not the case for OBS or the Electron Capture app, however.
+
+* Android 11 users using Chrome may need to push the app to the background, and then foreground it again, to unfreeze the video camera when it loads or changes camera sources.
+
+* iOS (iPhone) users using Safari 13 may sometimes not send audio.
+
+* iOS (iPhone) users sometimes cannot access their camera until they close all other Safari browser tabs.
+
+* Firefox on Android has numerous bugs that may cause connections to not always work; more prone to happen in larger group rooms.
+
+* Setting an audio bitrate to 64-kbps or higher can cause video to get stuck at near-zero bitrate. I've tried to account for this bug, but setting a higher video bitrate seems to help avoid the issue as well.
+
+* Bluetooth headphones on macOS, especially when using battery power, can cause audio-clicking on outbound audio.
+
+Twilio maintains a pretty comprehensive list of known WebRTC related bugs in common browsers and hardware.
+https://github.com/twilio/twilio-video.js/blob/master/COMMON_ISSUES.md
+
