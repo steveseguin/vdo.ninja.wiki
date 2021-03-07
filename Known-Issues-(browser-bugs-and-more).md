@@ -17,7 +17,11 @@ Try adding &scale=100 and remove any bitrate limits set. If the issue persists, 
 
 * iOS (iPhone) users using Safari 13 may sometimes not send audio.
 
-* iOS (iPhone) users sometimes cannot access their camera until they close all other Safari browser tabs.
+* iOS (iPhone) users sometimes cannot access their camera until they close all other Safari browser tabs. If it still does not work, using the native iOS app on the App Store may work; "Capture for OBS.Ninja".
+
+* Chrome on iOS only works for iOS 14.3 and newer. It will not work with OBS.Ninja on older iOS versions.
+
+* iOS 12 and newer is required for OBS.Ninja to work; older iPads may not work as a result.
 
 * Firefox on Android has numerous bugs that may cause connections to not always work; more prone to happen in larger group rooms.
 
