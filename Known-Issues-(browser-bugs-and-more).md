@@ -3,6 +3,12 @@ Try adding &scale=100 and remove any bitrate limits set. If the issue persists, 
 
 * All green or all purple video from a mobile device (Pixel, Samsung Galaxy) can sometimes happen with certain resolutions or orientations. Using &scale=100 or &scale=95 can sometimes help (viewer side), but also changing the video codec to &codec=vp8 might help.
 
+* OBS on PC can have video become corrupted if there is moderate or heavy packet loss.  Changing the video codec to vp9 or h264 can fix it for moderate packet loss, but for heavy packet loss using the Electron Capture app is suggested. You can also issue keyframes with the rainbow puke button in the Director's room or refresh the viewing page, but it's a temporary fix. Ideally, fixing the packet loss itself is the ideal solution.
+
+* OBS Streamlabs (SLOBS) on macOS does not currently support OBS.Ninja directly; you'll need to use the Electron Capture app or the normal OBS version instead.
+
+* OBS on PC can sometimes run into a Max Buffer Limit Reached error, which can cause the audio to become delayed by seconds or simply stop being captured at all.  Using the Electron Capture app to capture audio can avoid this problem.
+
 * Some browser-extensions will cause webRTC to fail. Try loading OBS.Ninja in incognito mode or try using the Electron Capture app instead.
 
 * On most modern browsers, a user will need to click the browser window before the video will play. This goes for VMIX and for Firefox/Chrome.  This is not the case for OBS or the Electron Capture app, however.
