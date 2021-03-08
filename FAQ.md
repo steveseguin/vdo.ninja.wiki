@@ -226,7 +226,7 @@ The Screen sharing feature is highly dependent on the operating system of the de
 * Safari on iOS does not yet support it officially, although it does support it with the "technical builds" designed for developers. Until Apple officially supports, there isn't much I can do there easily.
 * Android does not support it and it is doubtful that it will in the near future.
 
-In either case, you can use Native mobile apps to solve this problem, but I have not made one yet to do so. 
+In either case, you can use Native mobile apps to solve this problem, but the native apps created so far do not yet support screen-sharing either. Working on it though.
 
 ## <a name="screenshare-audio"></a>Why can't I capture an application's audio when screen-sharing?
 Chrome only supports audio capture from a TAB or from the DESKTOP.  If you would like to capture the audio from a desktop application, use VB Virtual Cable for Windows or Loopback for macOS.
@@ -360,11 +360,13 @@ Here is an example of a pay-by-the-hour cloud server you can rent for a few doll
 
 OBS.Ninja has been tested with iOS v12, v13, and v14, but iOS v10 and under is strictly not supported. Older iPad devices as a result are not compatible and likely never will be.
 
+There is a very basic native iOS app available for OBS.Ninja, but it does not support group rooms. Find it here: https://apps.apple.com/ca/app/capture-for-obs-ninja/id1553645446
+
 iOS users, please upgrade your iOS to at least v13.4 to avoid some critical bugs, although even newer is generally better.
 
 Another issue with iOS is that you need to close ALL OLD browser tabs in iOS Safari that have made use of the camera, including old [OBS.Ninja](https://OBS.Ninja) tabs.  If not, the camera will not load/appear.
 
-OBS.Ninja is only compatible with Safari on iOS. Chrome or other browsers are NOT supported by OBS.Ninja on iOS as Apple has disabled proper video streaming support for them.
+OBS.Ninja is only compatible with Safari on iOS before iOS v14.3. Chrome or other browsers are NOT supported by OBS.Ninja on iOS before iOS v14.3 as Apple has seemingly disabled proper video streaming support for them.
 
 iOS users will be able to view other guests in the Group Rooms, but they will not publish video to other guests. This is due to limitation of iOS devices. You can force attempted access to view a stream though by adding &forceios to your URL, but this might break someone else's stream.
 
