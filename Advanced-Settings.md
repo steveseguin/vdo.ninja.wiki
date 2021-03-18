@@ -275,7 +275,7 @@ Sets a label.
 ### <a name="showlabels"></a> `showlabels[=skype|ninjablue|toprounded|fire|teams|zoom]`
 
 * Aliases:
-    * `showlabel`
+    * `showlabel`, `sl`
 
 Display labels as a video overlay.
 
@@ -801,6 +801,16 @@ Minimum packet size of audio in ms. 10ms is lowest that you can set in Chromium 
 Audio packet size of audio in ms.
 
 * If you do not know what this is, you definitely don't want to touch it.
+
+### <a name="samplerate"></a> `samplerate={Integer}`
+
+* Aliases:
+    * `sr`
+
+Audio playback sample-rate, in Hz. (not capture or transmission sample-rate)
+
+* This is mainly for debugging audio distortion or clicking issues
+* Sometimes it can remove clicking when used, even if set to the typical 48000 value
 
 ### `enhance`
 
