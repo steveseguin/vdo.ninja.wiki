@@ -890,6 +890,7 @@ Sets the video buffer.
 * Adding a buffer > ~ 100 will add a time delay to the video
 * Adding a buffer > ~ 100 can help reduce video problems, such as frame jitter
 * Works well with the [Electron Capture](https://github.com/steveseguin/electroncapture) app
+* Using may stopEcho Cancellation from working
 
 ### <a name="sync"></a> `sync={added audio delay to add in milliseconds}`
 
@@ -900,6 +901,7 @@ Sets an offset (in ms) for the automatic audio sync fix node.
 * No clue if it is supported in OBS or not; works in Chromium/Chrome v76 or newer tho.
 * Useful if the video device has a large delay that needs compensating for that isn't fixed automatically
 * `&sync=500` without the `&buffer` command also will only add an audio delay; there will be no additional video buffer or delay.
+* Using may stopEcho Cancellation from working
 
 ### <a name="scale"></a> `scale={0..100}`
 
