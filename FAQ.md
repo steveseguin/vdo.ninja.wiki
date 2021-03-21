@@ -357,6 +357,10 @@ If your mac is unable to handle OBS and OBS.NInja, another solution use the clou
 
 Here is an example of a pay-by-the-hour cloud server you can rent for a few dollars: https://console.cloud.google.com/marketplace/details/nvidia/nvidia-gaming-windows-server-2019  It works great, but takes some time to setup for novices. You can also use Paperspace or AWS Workstations as a remote Windows options; Paperspace is easier to get going with. When picking a VM to use, you'll want a machine with a dozen or more vCPU cores, and/or a system with an Nvidia GPU.  A GPU works quite well to accelerate RTMP video encoding and OBS.Ninja video decoding.
 
+### <a name="safari"></a>Safari on macOS
+
+While Safari may work with OBS.Ninja, it is generally advised to not use Safari with macOS.  The microphone may become muted if the tab is minimized, echo-cancellation doesn't quite work as well as with Chromium-based browsers, video/audio issues are more common, and many of the advanced features offered by OBS.Ninja are not supported on non-Chromium-based Browsers. Consider using the Electron Capture app if adverse to installing or using Chrome, as it is based no Chromium but community created specifically for OBS.Ninja.
+
 ## <a name="ios"></a>iOS
 
 OBS.Ninja has been tested with iOS v12, v13, and v14, but iOS v10 and under is strictly not supported. Older iPad devices as a result are not compatible and likely never will be.
