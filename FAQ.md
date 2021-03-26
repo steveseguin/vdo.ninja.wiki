@@ -157,6 +157,19 @@ In the meantime, [OBS.Ninja/old](https://OBS.Ninja/old) is up, and will remain u
 - Do not use Wi-Fi if streaming high-quality music; packet loss can cause clipping. Use wired Ethernet on both ends of the connection instead.
 - For either the sender or viewer of a stream, make sure you are not using up more than ~80% of your total upload bandwidth. Using 100% of your bandwidth will cause packets to stall and possibly be skipped, leading to missed frames and audio clicking
 
+## <a name="packetloss"></a>Packet Loss
+Packet loss can cause audio distortion, clicking, and is the cause for numerous video problems.
+Wi-fi is often the main contributor to packet loss. Virtually any low-latency audio streaming application will recommend not using WiFi is possible for this very reason. Ethernet is preferable and worth investing in an Ethernet cable and adapter.
+
+That said, there are things to try still if Wifi is needed or packet loss persists:
+
+- Make sure the guest is plugged in and powered; battery mode can cause issues.- try to sit closer to the WiFi router and try to limit the traffic on the network; the more that's going through the air, the more packet loss.- If the guest can use the 4G LTE instead of WiFi (tethered via USB) , that will often be much better than WiFi.- The guest can also Tether their 4G LTE /w their WiFi using bonding apps like Speedify (https://speedify.com/)
+- Try to have the guest use Chrome or Edge rather than Safari -- preferably in Incognito mode.- Disable any Anti-virus software
+- Turning down the audio bitrate (&ab=128) will be less prone to issues vs something high, like 256kbps.- You can add &enhance on the viewer side to try to prioritize the audio over the video.
+- Host your OBS and OBS.Ninja on a cloud server, like Amazon AWS Workspaces or Google GCP.
+
+I have a video talking about packet loss, with details on how to setup Speedify as well:  https://www.youtube.com/watch?v=je2ljlvLzlYAnd there is a speedtest that the user can try out here to give them feedback on their packet loss: https://obs.ninja/speedtest 
+
 # Hosted your own TURN server? <br/>
 
 For a guide on deploying your own TURN server on a Ubuntu server, see the below link:
