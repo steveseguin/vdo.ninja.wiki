@@ -38,6 +38,7 @@
 * [Browser source doesn't load when source is a mobile phone or on a cellular network](https://github.com/steveseguin/obsninja/wiki/FAQ#browserload)
 * [Video is pixelated](https://github.com/steveseguin/obsninja/wiki/FAQ#pixelated)
 * [Video freezes mid-stream](https://github.com/steveseguin/obsninja/wiki/FAQ#freezes)
+* [Packet Loss problems](https://github.com/steveseguin/obsninja/wiki/FAQ#packet-loss)
 * [Is the OBS.ninja server down?](https://github.com/steveseguin/obsninja/wiki/FAQ#down)
 * [Why can't I screenshare from certain devices?](https://github.com/steveseguin/obsninja/wiki/FAQ#screenshare)
 * [I get "Overconstrained" camera error when using OBS.ninja](https://github.com/steveseguin/obsninja/wiki/FAQ#overconstrained)
