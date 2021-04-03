@@ -749,10 +749,11 @@ Sets the codec to encode the video.
 Sets the "desired target" bitrate in kbps.
 
 * Value is an integer reflecting kilobits per second
-* Default maxes out at around 2500 (or around 100 if in a chat room)
-* Maximum suggested bitrate is around 40000
-* Lower bitrates can reduce CPU load and bandwidth issues
+* Default value will target around around 2500 to 4000.
+* The maximum achievable bitrate is around 60,000-kbps (60000)
+* Lowering the bitrate can sometimes reduce CPU load, bandwidth, and stuttering issues
 * You might want to increase the bitrate for game streams, to ensure smooth frame rates.
+* Not compatible with Firefox browsers.
 
 ### <a name="audiobitrate"></a> `audiobitrate={bitrate in kbps}`
 
@@ -762,12 +763,12 @@ Sets the "desired target" bitrate in kbps.
 Manually sets the audio bitrate in kbps
 
 * The default is around 32-kbps per track with a mono-channel (VBR on by default)
-* When stereo-channels are used, the default is 256-kbps.
 * The audio codec used is OPUS and the target sample rate is 48khz
 * 510-kbps is the highest value allowed, with around 300-kbps the highest value for a mono-channel track.
 * When an audio bitrate is manually specified, CBR is enabled by default.
 * If you do not disable [Echo-Cancellation (`aec`)](#aec) and [`denoise`](#denoise), audio quality will still be stuck at telephone quality.
-* For reference, Spotify uses around 96-kbps for stereo audio on mobile devices.
+* Setting the audio bitrate to be very high can sometimes cause video bitrates on weak connections to become stuck at around 30-kbps.
+* For reference, Spotify uses around 96-kbps for stereo audio on mobile devices
 
 ### <a name="controlroombitrate"></a> `controlroombitrate={bitrate in kbps}`
 
