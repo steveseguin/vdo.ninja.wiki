@@ -828,7 +828,8 @@ For advanced users, this sets the following:
 `networkPriority = "high";`
 `priority = "high";`
 `adaptivePtime = true;`
-For details, please see: https://www.w3.org/TR/webrtc-priority/#dom-rtcrtpencodingparameters-networkpriority
+
+For more details, please see: https://www.w3.org/TR/webrtc-priority/#dom-rtcrtpencodingparameters-networkpriority
 
 
 ### <a href="maxpublishers"></a> `maxpublishers={int}`
