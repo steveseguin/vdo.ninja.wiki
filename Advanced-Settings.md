@@ -824,6 +824,13 @@ Tells the remote source of a video that you would like them to priority the audi
 * May override custom ptime values.
 * This option may be useful in reducing audio 'clicking', but likely will be just as effective as a placebo
 
+For advanced users, this sets the following:
+`networkPriority = "high";`
+`priority = "high";`
+`adaptivePtime = true;`
+For details, please see: https://www.w3.org/TR/webrtc-priority/#dom-rtcrtpencodingparameters-networkpriority
+
+
 ### <a href="maxpublishers"></a> `maxpublishers={int}`
 
 * Aliases:
