@@ -125,6 +125,7 @@ Disables all audio-processing pipelines
 * This will disable the audio processing pipelines of both inbound and outbound audio
 * This can help reduce audio distortion, echo-cancellation issues, and other audio problems, especially if your CPU is overloaded
 * Disabling audio processing will disable many features, such as audio-visualizers and loudness API functions.
+* The ability to remotely mute a guest as a director (along with &gain=0) will not work if audio processing is disabled.
 
 ### `obsoff`
 
