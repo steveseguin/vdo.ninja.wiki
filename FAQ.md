@@ -56,7 +56,7 @@ In some cases, the functionality of [OBS.Ninja](https://OBS.Ninja) may overlap w
 * There is a browser-based video control room for managing feeds and control videos within scenes of OBS.
 * There are no overlays and no windows to crop -- OBS.Ninja auto-fills the window an if there is a black border, it becomes a transparent layer.
 * Control over audio denoise, echo-cancellation, and auto-gain is available, along with custom audio bitrates, and stereo-sound. It is an exceptional tool for podcasters and live streaming DJs.
-* In group chat there is an "auto-mix" mode, making for easy management of dynamic group chat sessions.
+* In group chat (rooms) there is an "auto-mix" mode, making for easy management of dynamic group chat sessions.
 * Free TURN servers are hosted for OBS.Ninja users, which normally are quite costly, but are kindly subsidized by community sponsors and by Steve, the developer of the application.
 * Group rooms and streams can be password protected and given extra security.
 * Tally-light support is offered when OBS.Ninja is used in conjunction with OBS.
@@ -77,12 +77,11 @@ The technologies used in the creation of [OBS.Ninja](https://OBS.Ninja) are appl
 
 Please note though, [OBS.Ninja](https://OBS.Ninja) is only officially tested using OBS ([obsproject.com](http://obsproject.com)), and there are some OBS-specific features included with OBS.Ninja that may not work elsewhere. (tally-lights, for example)
 
-# <a name="groupchat"></a>Group Chat
+# <a name="groupchat"></a>Group Chat (aka, a room)
 
-The ‘Group Chat’ feature creates a virtual room where multiple devices can connect to share audio and video. It offers echo-cancellation and text-chat support as well. A room ‘director’ can manage the group rooms as well, easily accessing individual sources for integration into OBS.
+The group chat feature creates a virtual room where multiple devices can connect to share audio and video. It offers echo-cancellation and text-chat support as well. A room's ‘director’ can manage the guests from the control room, easily accessing individual sources for integration into OBS.
 
 ## <a name="howgroup"></a>How does Group Chat work?
-Group chat is a work in progress, and features are actively being added/updated.  Currently, this is how it is implemented: 
 
 * Guests have their own link to join the chat room. They will be able to see all of those in the chatroom, including themselves. Settings to restrict what sources each group member can see or hear are also available. 
 * The "director" will be able to view the chat room, without joining it themselves, and they will have controls provided that will let them modify aspects of how the room shows up in their OBS. For example, they will be able to mute certain people so they can't be heard or seen in OBS.
@@ -95,10 +94,10 @@ Group chat is a work in progress, and features are actively being added/updated.
 
 Using OBS Virtualcam (or the Mac equivalent), you can even let your guests view the OBS live stream with sub-100ms of latency. In this case, each guest only needs to view one video stream, the main mixed OBS stream, freeing up group resources to allow for even larger group rooms.
 
-## <a name="howmanygroup"></a>How many people does the Group chat support?
-There is no technical limit restricting the number of ‘people’ in a group chat.  The limitation is more a function of video decoding processor power on the host computer and (to a lesser degree) network bandwidth. 
+## <a name="howmanygroup"></a>How many people can a room support?
+There is no technical limit restricting the number of ‘people’ in a room. The limitation is more a function of video decoding processor power on the host computer and (to a lesser degree) network bandwidth. 
 
-Currently it is designed to accommodate at least four (4) people; it might be able to do more, but the weakest link in the group will likely cause it to fail before then.  If you want a group chat that can handle, (lets say 30 people even), it can be done, but everyone in the group needs good internet, a fast computer, or the room needs video previews disabled for guests.
+Currently it is designed to accommodate at least four (4) people; it might be able to do more, but the weakest link in the group will likely cause it to fail before then.  If you want group chat that can handle, (lets say 30 people even), it can be done, but everyone in the group needs good internet, a fast computer, or the room needs video previews disabled for guests. The &broadcast feature can help accomplish this, for example.
 
 For very large groups, >40, it is generally advised that you use regular server-based chatting service, like Google Meets, and send an [OBS.Ninja](https://OBS.Ninja) invite links to each person individually. This way, you can record the individual streams of those in the Google Meet at a high resolution, but still have all the guests be able to see and hear each other.
 
