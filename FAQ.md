@@ -73,9 +73,9 @@ The preferred support mechanism is via [Reddit](https://www.reddit.com/r/obsninj
 It is most helpful to report bugs via the official [Github](https://github.com/steveseguin/obsninja).  While we monitor the [Reddit](https://www.reddit.com/r/obsninja) and [Discord](https://discord.gg/6RqafB) channels, it is easy to miss issues/details that occur in comments and older threads. 
 
 ## <a name="justobs"></a>Can I use OBS.Ninja with other broadcast software?
-The technologies used in the creation of [OBS.Ninja](https://OBS.Ninja) are application agnostic.  It doesn’t know how the output URL is being used.  To that end, any software that can use a browser-based source or has window-capture capabilities should be compatible with OBS.Ninja.
+The technologies used in the creation of [OBS.Ninja](https://OBS.Ninja) are application agnostic.  It doesn’t know how the output URL is being used.  To that end, any software that can use a browser-based source or has window-capture capabilities should be compatible with OBS.Ninja. This includes VMix, ManyCam, custom Electron.js-based applications, and more.
 
-Please note though, [OBS.Ninja](https://OBS.Ninja) is only officially tested using OBS ([obsproject.com](http://obsproject.com)), and there are some OBS-specific features included with OBS.Ninja that may not work elsewhere. (tally-lights, for example)
+Please note though, [OBS.Ninja](https://OBS.Ninja) is only officially tested using OBS ([obsproject.com](http://obsproject.com)), and there are some OBS-specific features included with OBS.Ninja that may not work elsewhere. (tally-lights and bitrate optimizations for inactive scenes, for example)
 
 # <a name="groupchat"></a>Group Chat (aka, a room)
 
