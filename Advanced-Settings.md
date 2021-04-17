@@ -934,13 +934,16 @@ Scales the video resolution of the inbound video by the given percent.
 * This can help a viewer reduce frame stuttering, cpu load, and improve frame rates, without having to have the guest rejoin the stream.
 * Requires the publisher of the stream to support dynamic scaling; Firefox and Chrome should be supported.
 
-### `optimize`
+### `optimize`= {a bitrate in kbps}
 
-Video bitrates reduced to 600-kpbs when the video is not visible in OBS.
+Video bitrate reduced when the video is not visible in OBS (not active in a scene).
 
-* this is mainly there to help with reducing load for OBS and for guests.
-* this does not work with iPhone-sourced video streams.
-* You can change the default from 600-kbps to something else by passing your own value to it. optimize=0 might even let you disable it if not active?
+* Default bitrate is 600-kbps unless specified.
+* This is mainly there to help with reducing load for OBS and for guests.
+* This does not work with iPhone-sourced video streams.
+* Can take a few seconds for the bitrate to ramp back up after it becomes active again.
+* You can change the default from 600-kbps to something else by passing your own value to it. 
+* optimize=0 will disable the video track when not considered visible in OBS.
 
 ### `streamlabs`
 
