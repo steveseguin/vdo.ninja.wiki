@@ -2,6 +2,10 @@
 
 The rooms feature creates a virtual room where multiple devices can connect to share audio and video. It offers echo-cancellation and text-chat support as well. A room's ‘director’ can manage the guests from the control room, easily accessing individual sources for integration into OBS.
 
+:recycle: If a room isn't already in use, you can use and reuse it forever.  
+:key: Adding a password will allow you to use your room, even if the same room name is already in use.  
+:label: You can change the room name anytime; just modify the URL.  
+:airplane: If the director transfers a user to a new room, that's a temporary transfer; the user will be moved back to the original room if they reconnect/refresh.
 ## How does it work?
 
 ### How many people can a room support? 📈
