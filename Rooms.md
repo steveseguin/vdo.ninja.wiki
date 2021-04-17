@@ -9,9 +9,10 @@ The rooms feature creates a virtual room where multiple devices can connect to s
 ## How does it work?
 
 ### How many people can a room support? 📈
-**There is no technical limit restricting the number of ‘people’ in a room.** The limitation is more a function of video decoding processor power on the host computer and (to a lesser degree) network bandwidth. 
+* There is Chrome-imposed limit of about 128 peers while using video and chat connections.~
+* You will probably bump into limits sooner, as a function of video decoding processor power on the host computer and (to a lesser degree) network bandwidth. 
 
-Currently it is designed to accommodate at least four (4) people; it might be able to do more, but the weakest link in the group will likely cause it to fail before then.  If you want group chat that can handle, (lets say 30 people even), it can be done, but everyone in the group needs good internet, a fast computer, or the room needs video previews disabled for guests. The &broadcast feature can help accomplish this, for example.
+If you want a room that can handle, (lets say 30 people even), it can be done, but everyone in the group needs good internet, a fast computer, or the room needs video previews disabled for guests. The `&broadcast` feature can help accomplish this, for example.
 
 For very large groups, >40, it is generally advised that you use regular server-based chatting service, like Google Meets, and send an [OBS.Ninja](https://OBS.Ninja) invite links to each person individually. This way, you can record the individual streams of those in the Google Meet at a high resolution, but still have all the guests be able to see and hear each other.
 
