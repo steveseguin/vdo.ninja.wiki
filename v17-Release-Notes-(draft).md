@@ -4,11 +4,9 @@
 * [Custom Low-CPU broadcasting video codec](#-------------)
 * [Enhanced Director's Controls](#-----------------)
 * [Active Speaker functionality](#------)
-* [Electron app supports screenshare]
+* [Electron app supports screen-share]
 
-## DRAFT OF FEATURES LIST
-
-
+## Miscellaneous 
 
 - An `active speaker' mixing mode has been added.  It auto-hides remote guests videos when added, if those guests are not speaking actively.
 &activespeaker ( or &as )
@@ -69,7 +67,6 @@ ie:
 - total round trip time is a browser stat; the sender didn't have any sort of latency stat, so I added this in.  Judge for yourself how well it works; this will not include the viewer's buffer delay I believe. Just transport delay?
 -available outgoing bandwidth, which is the value the browser uses to judge how much upload room it has. By default, Chrome seems to have this max out at around 4500 or so; my guess is Chrome just doesn't see a need to test higher if the default video bitrate is around 2500.  The &bitrate= command of course forces Chrome to test much higher. I suppose you could use this value to get an estimate on what the total bandwidth of a connection is, and then you'd be best served keep the &bitrate target to be no more than 80% of that.
 - added audio bitrate to the director's stats
-
 - fixed a screensharing bug, where the screenshare didn't go away always when it was stopped using the browser-force stop option.
 - Safari desktop users get a hint now to switch to something else when connecting as a guest
 - broadcast mode will now use the &minipreview option by default, with the slight twist; the guest will see themselves full screen if the broadcast hasn't started yet. &nopreview can disable it and &minipreview can force always-pip for the preview. 
@@ -99,7 +96,6 @@ On beta.
 - created a basic chat-overlay based on the OBSN chat.   https://obs.ninja/chat?room=asdfasfdsdf
 you can add room, password, or/and view as parameters.  Other parameters are pre-configured to make it work as a faceless chat listener.
 (it's pretty ugly right now, so some styling and easier css styling options are probably needed -- but the code is easy to modify as well. mostly just a template for those to customize it to meet their needs)
--
 
 ## Scene changes
 
@@ -148,7 +144,6 @@ https://obs.ninja/alpha/?effects=5  (image; guest can select an image on joining
 - green screen doesn't require SIMD support to work, although it won't work as well without it on. I leave a little warning info icon (!) if SIMD is not enabled. 
 - Drop down menus created for the virtual/digital background effects.  You can select a preload image also or upload your own custom one.  Change it via settings of use &effects to pick on startup.  
 
-
 ## Remote monitoring support added
 - multiple graphs per viewer of stream are visible
 
@@ -156,8 +151,17 @@ https://obs.ninja/speedtest?sid=xxxxxxx
 https://obs.ninja/monitor?sid=xxxxxxx
 
 or for a direct link
+
 https://obs.ninja/beta/?push=xxxxxxx&remote=privateKey
+
 https://obs.ninja/beta/monitor?sid=xxxxxxx&remote=privateKey
 
-Feedback welcomed
+## Community highlights
+
+- https://github.com/rse/vingester is a community created tool to help turn OBS.Ninja feeds into NDI output feeds
+
+## Thank you 
+
+Thank you to those in the community who have contributed both time and resources.  It's not always possible for me to help everyone as OBS.Ninja grows, so the community support has been quite appreciated.
+
 
