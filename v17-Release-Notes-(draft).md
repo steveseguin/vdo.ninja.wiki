@@ -1,10 +1,18 @@
 # New features at a glance
 
-* [Virtual Backgrounds](#virtual-backgrounds-)
-* [Custom Low-CPU broadcasting video codec](#-------------)
-* [Enhanced Director's Controls](#-----------------)
-* [Active Speaker functionality](#------)
-* [Electron app supports screen-share]
+* [Director's control room updates](#directors-control-room-updates)
+* [WebP Custom Codec for reduced CPU-load broadcasting](#webp-custom-codec-for-reduced-cpu-load-broadcasting)
+* [Greenscreen and virtual backgrounds](#greenscreen-and-virtual-backgrounds)
+* [Guest List](#list-of-hidden-guests-now-appears-by-default)
+* [Scene changes](#scene-changes)
+* [New Stats](#new-stats-added)
+* [Custom CSS via URL](#custom-css-stylesheet-support)
+* [Chat-only Overlay](#chat-only-overlay)
+* [Recording Changes](#changes-to-recording-functionality)
+* [Remote monitoring support added](#remote-monitoring-support-added)
+* [Miscellaneous](#miscellaneous)
+* [Chat Commands](#chat-commands)
+* [Community highlights](#community-highlights)
 
 ## Miscellaneous 
 
