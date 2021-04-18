@@ -79,13 +79,13 @@ you can add room, password, or/and view as parameters.  Other parameters are pre
 - If using scene=2 or greater, for performance reasons, videos won't load immediately in the background when the scene becomes active; only once the video has been added to the scene will the video stream be loaded.  Videos will still preload however if using &scene=1, (up to 500kbps anyways).   This is a required performance optimization, imo, and it shouldn't impact existing use cases of OBS.NInja.
 
 ## Changes to recording functionality
-- when recording video as a director ("local record"), the system will now increase the inbound audio bitrate dynamically as well to match the request. (if no audio bitrate is set via the URL)  Before you had to specify the audio bitrate via the URL, regardless of the recording setting.  (local dev)
+- when recording video as a director ("local record"), the system will now increase the inbound audio bitrate dynamically as well to match the request. (if no audio bitrate is set via the URL)  Before you had to specify the audio bitrate via the URL, regardless of the recording setting.
 
 General logic:
-~ over 4mbps video bitrate, and audio will be 128kbps inbound and record
-~ over 2.5mbps, audio bitrate around 80kbps inbound, with a 128kbps record bitrate.
-~ Recording with PCM, inbound audio will be at 256kbps. (regardless of video bitrate)
-~ otherwise, audio inbound bitrates will be set as specified or as defaults
+- over 4mbps video bitrate, and audio will be 128kbps inbound and record
+- over 2.5mbps, audio bitrate around 80kbps inbound, with a 128kbps record bitrate.
+- Recording with PCM, inbound audio will be at 256kbps. (regardless of video bitrate)
+- otherwise, audio inbound bitrates will be set as specified or as defaults
 
 ## Director's control room updates
 - &transparent will make the Director's room even more transparent now, for better or worse.
@@ -107,15 +107,17 @@ General logic:
 - added the ability to 'highlight' a guest's video, which essentially just means it makes it full-screen everywhere
 
 ## WebP Custom Codec for reduced CPU-load broadcasting
-- Attempting to solve the CPU issue when broadcasting to many guests in a room, I created a bit of a custom video codec that bypasses the issues I've been having with WebRTC.  This codec uses under 1mbps upload per connection, strives to be as low latency as possible, and uses very little CPU even with many viewers connected.   It's quite experimental, not the greatest quality, and still needs the publisher to be 'visible' on the desktop (else it freezes), but it can be enabled while in a group room by adding &broadcast&webp URL parameter to the guest links.  ie:) https://obs.ninja/?room=xxx123&broadcast&webp (The director just needs to go live with their camera after that.)
+- Attempting to solve the CPU issue when broadcasting to many guests in a room, I created a bit of a custom video codec that bypasses the issues I've been having with WebRTC.  This codec uses under 1mbps upload per connection, strives to be as low latency as possible, and uses very little CPU even with many viewers connected.   It's quite experimental, not the greatest quality, and still needs the publisher to be 'visible' on the desktop (else it freezes), but it can be enabled while in a group room by adding &broadcast&webp URL parameter to the guest links.  
+ie:) `https://obs.ninja/?room=xxx123&broadcast&webp` 
+(The director just needs to go live with their camera after that.)
 - added &webpquality (&webpq / &wq) , where you can pass a value from 0 to 5. You add the param to the director and it then sets the the quality target for the &webp mode. 5 (default) = 270p @ ~15fps ; 4 = ~30fps, 3 = ~50fps, 2 = 360p, 1 = 720p, 0 = 1080p.  Based on my testing, the webp mode is only efficient if you are keeping the bitrates under like 2mbps, so the higher qualities make little sense IMO outside of some niche use cases as they use up a lot of bandwidth.  Still, I wanted to give the option.
 
 ## Greenscreen and virtual backgrounds
 - added the new virtual background functionality; you can allow a guest to select their own effect by adding &effect to the guest invite URL. 
 - you can manually specify a virtual background effect via URL with the following options:
-https://obs.ninja/?effects=3   (bokeh blur)
-https://obs.ninja/?effects=4  (greenscreen)
-https://obs.ninja/?effects=5  (image; guest can select an image on joining; a sunset image is used by default)
+`https://obs.ninja/?effects=3`  (bokeh blur)
+`https://obs.ninja/?effects=4`  (greenscreen)
+`https://obs.ninja/?effects=5`  (image; guest can select an image on joining; a sunset image is used by default)
 - green screen doesn't require SIMD support to work, although it won't work as well without it on. I leave a little warning info icon (!) if SIMD is not enabled. 
 - Drop down menus created for the virtual/digital background effects.  You can select a preload image also or upload your own custom one.  Change it via settings of use &effects to pick on startup.  
 
@@ -131,7 +133,7 @@ https://obs.ninja/?effects=5  (image; guest can select an image on joining; a su
 - added the &noremb command, which deletes the flag for Google' bandwidth estimation tool.  Doesn't seem to do much though.
 - fixed a really annoying Android 11 bug that causes the screen to freeze on camera change.
 - fixed an annoying issue where when you disable the camera, the last image sometimes freezes in the preview. 
-- added the &delay={milliseconds} parameter , which is guest-side, and delays the microphone by specified time in milliseconds.  alias &micdelay and &md   I already had a &latency= parameter, but that used a buffer-node and not a delay node.  I am finding the buffer node to cause clicking, and the delay node does not.  This is also not the same as the &sync or &buffer commands, as those are viewer-side delays. (local dev for now)
+- added the &delay={milliseconds} parameter , which is guest-side, and delays the microphone by specified time in milliseconds.  alias &micdelay and &md   I already had a &latency= parameter, but that used a buffer-node and not a delay node.  I am finding the buffer node to cause clicking, and the delay node does not.  This is also not the same as the &sync or &buffer commands, as those are viewer-side delays.
 - added local video/mic state changes to the IFRAME API
 - improved re-reconnection logic ; should help reconnect things if there is an IP address change. 
 - fixed an issue where audio wouldn't un-mute if the video was already already muted also
@@ -160,14 +162,13 @@ Added a mini-preview option;  &mini or &minipreview will enable it.  Auto-forces
 ## Remote monitoring support added
 - multiple graphs per viewer of stream are visible
 
-https://obs.ninja/speedtest?sid=xxxxxxx
-https://obs.ninja/monitor?sid=xxxxxxx
+`https://obs.ninja/speedtest?sid=xxxxxxx`
+`https://obs.ninja/monitor?sid=xxxxxxx`
 
 or for a direct link
 
-https://obs.ninja/?push=xxxxxxx&remote=privateKey
-
-https://obs.ninja/monitor?sid=xxxxxxx&remote=privateKey
+`https://obs.ninja/?push=xxxxxxx&remote=privateKey`
+`https://obs.ninja/monitor?sid=xxxxxxx&remote=privateKey`
 
 ## Community highlights
 
