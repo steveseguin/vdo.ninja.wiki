@@ -58,9 +58,11 @@ Mainly did this work to allow for more control over audio bitrates in the &broad
 
 ## Custom CSS stylesheet support
 - added the ability to link to a remotely hosted CSS style sheet via the URL using the new &css parameter. You can stylize OBS.Ninja without needing to host anything more than a CSS file.
+```
 &css=https://SOMEDOMAIN.com/STYLESHEET.css
+```
+example:  `https://obs.ninja/?css=https%3A%2F%2Fs10.fun%2Fmain.css`
 
-example:  https://obs.ninja/?css=https%3A%2F%2Fs10.fun%2Fmain.css
 You can use this tool to encode the URL you want to link to https://meyerweb.com/eric/tools/dencoder/
 
 - The page elements are not visible until the remote style sheet has been loaded
