@@ -3,7 +3,162 @@
 * [Virtual Backgrounds](#virtual-backgrounds-)
 * [Custom Low-CPU broadcasting video codec](#-------------)
 * [Enhanced Director's Controls](#-----------------)
+* [Active Speaker functionality](#------)
+* [Electron app supports screenshare]
 
 ## DRAFT OF FEATURES LIST
 
+
+
+- An `active speaker' mixing mode has been added.  It auto-hides remote guests videos when added, if those guests are not speaking actively.
+&activespeaker ( or &as )
+- Green volume meter dot has a black outline to help make it more visible
+- Devices page (https://obs.ninja/devices) will generate an appropriate &outputdevice value for URL-based audio output device selection.
+- Translation files updated to be more aligned with V16/v17 changes
+- &optimize=0 will disable video tracks (video bitrate=0) when the video track is not in an active OBS Scene
+- Added more MIDI control-change-based commands, including support for per guest-volume.
+- &nvb or &novideobutton hides the video button for guests (unable to mute their video) ; &nmb and &nomicbutton also added
+- Electron Capture app updated for Windows PC, including now functional screen-share and optimized virtual-background support.
+- added the &noremb command, which deletes the flag for Google' bandwidth estimation tool.  Doesn't seem to do much though.
+- fixed a really annoying Android 11 bug that causes the screen to freeze on camera change.
+- fixed an annoying issue where when you disable the camera, the last image sometimes freezes in the preview. 
+- added the &delay={milliseconds} parameter , which is guest-side, and delays the microphone by specified time in milliseconds.  alias &micdelay and &md   I already had a &latency= parameter, but that used a buffer-node and not a delay node.  I am finding the buffer node to cause clicking, and the delay node does not.  This is also not the same as the &sync or &buffer commands, as those are viewer-side delays. (local dev for now)
+- added local video/mic state changes to the IFRAME API
+- improved re-reconnection logic ; should help reconnect things if there is an IP address change. 
+- fixed an issue where audio wouldn't un-mute if the video was already already muted also
+- &nonacks, &codec=red , &codec=fec , and &nopli have been added as a viewer-side parameters. They don't seem to do much it seems, but for advanced webRTC testing, they can maybe help override default webRTC behaviors, like potentially some bitrate throttling.
+- If a user disconnects without using the hangup button, there's a 50/50 chance they will have a lingering frozen 'last frame' on screen.  Well, I got this frozen frame to clear after 8-seconds now (/w a 250ms fade out), versus 18-seconds, so 2.2x faster now. The video will fade-back in if it was just a connection issue that manages to reconnect though, as I do still wait the full 18-seconds or so before I hangup. Slightly less awkward I hope. 
+- applied some more patches in an attempt to fix issues with some Samsung devices that glitch at certain resolutions; causing odd coloring. I'm applying the fix to all Android devices, just to be safe. May not eliminate the issue, but should reduce it.
+- using &pip on the view side will force the system-based PIP to trigger on the first video that loads. This was a user request.
+- updated the initial connection logic so it's compatible with asynchronous server-hosted TURN server credentials. (for self-hosted TURN server users)
+- &maxframerate (&mfps &mfr) , which is like &framerate, except it will allow for lower frame rates if the specific frame rate requested failed.  Happy to add more options here, or to make the &framerate=XX option not fail (but go up or down), but i think the feedback that a frame rate isn't supported is helpful. You will still get an error if the only supported frame rate is higher than the specified frame rate; with either URL.
+- updated the error message for SLOBS on macOS, as StreamLabs on macOS is still not natively supported
+- the "no internet connection' error message won't show up in scenes or view links anymore
+- Screenshares will try to provide higher quality resolutions despite still limited bitrates;  I am treating the bitrate control code differently now for screenshares vs webcams. Might use up more CPU, but seems worthwhile.
+- the mute button pulsates when it's pressed now. I hope this helps users notice that they are mute; the header bar turns red when muted also
+- Added the command &ptz, which can be added to a push link, which enables the pan/tilt control of the camera, if compatible.  This will trigger a new permission popup though (Chrome only)
+- https://obs.ninja/supports This camera settings tool now properly supports pan/tilt detection. (Chrome only)
+- When using &cleanish and &record, you'll get the Record button showing, but nothing else
+- wrote up some WebHID code for the streamdeck -- TEST code here: https://obs.ninja/webhid   I'll eventually add this all as hotkey support, though I have little idea how to let users customize what does what so far.
+- clicking anywhere outside a popup alert window will close the window now
+- updated the speedtest to only test with UDP and with the closest server (TCP connections rejected)
+- The &tcp as a flag will force TCP mode *if* connected to a TURN server, versus the default, which may be UDP or TCP. 
+- More UDP-based TURN servers available, especially in Europe.
+- the mini preview can now be maximized by clicking on it; it can also be minimized again by clicking on the Compress-icon that's normally there if a video is 'in focus'.  Compatible with mobile/iOS.
+- added a link to less common known issues on the main site
+Added a mini-preview option;  &mini or &minipreview will enable it.  Auto-forces the preview on.  
+
+## Chat commands
+- I felt like it would be fun to add "command" options to the chat box, turning the chat window into a bit of a console. 
+- "/list" will list those connected peers, in format:  UUID : user label
+
+- "/msg userid some message here" lets you send private messages to other users.  You can use partial strings, and I'll do what I can to guess the user based on those partial strings.  Use the UUID value or the user's label name. not-case sensitive.
+
+ie: 
+/list
+/msg 25e HellllOOo
+
+
+## List of Hidden guests now appears by default
+- should list user's labels in a list, along with whether they are video-muted or not, etc. 
+- includes mic mute states and voice activity meters in the list
+
+## New Stats added
+- time since connected and a "total" bitrate value.  This includes data-channel and overhead data ; not just audio/video.
+- the browser type used by a guest is more clearly stated
+- total round trip time is a browser stat; the sender didn't have any sort of latency stat, so I added this in.  Judge for yourself how well it works; this will not include the viewer's buffer delay I believe. Just transport delay?
+-available outgoing bandwidth, which is the value the browser uses to judge how much upload room it has. By default, Chrome seems to have this max out at around 4500 or so; my guess is Chrome just doesn't see a need to test higher if the default video bitrate is around 2500.  The &bitrate= command of course forces Chrome to test much higher. I suppose you could use this value to get an estimate on what the total bandwidth of a connection is, and then you'd be best served keep the &bitrate target to be no more than 80% of that.
+- added audio bitrate to the director's stats
+
+- fixed a screensharing bug, where the screenshare didn't go away always when it was stopped using the browser-force stop option.
+- Safari desktop users get a hint now to switch to something else when connecting as a guest
+- broadcast mode will now use the &minipreview option by default, with the slight twist; the guest will see themselves full screen if the broadcast hasn't started yet. &nopreview can disable it and &minipreview can force always-pip for the preview. 
+- added a couple new bitrate commands that should be quite valuable when using the &broadcast option.
+
+&outboundaudiobitrate or &oab, along with &outboundvideobitrate or &ovb.
+
+These can be applied to the PUBLISHER's end, and they will set a default target bitrate and max bitrate for outgoing audio and video streams.
+
+For audio, it was added to allow the Director to set their outbound audio bitrate to be shared with guests at something like 160-kbps, while having the guests still be able to share their audio between other guests at the default audio bitrate of around 32-kbps. If the guest sets the audio bitrate (&stereo=1 or &ab=200), it will override the publisher's &oab parameter. 
+
+For video, the &ovb is similar, except if set it sets the viewer's bitrate and overrides the &vb parameter.  It won't override the room's total bitrate parameter, as that's a dynamically set bitrate, so to get higher bitrate in group rooms you still need to use &trb. 
+
+Mainly did this work to allow for more control over audio bitrates in the &broadcast situation, where guest to guest you might want to have a different audio bitrate versus the director's audio bitrate output.
+-
+
+## Custom CSS stylesheet support
+- added the ability to link to a remotely hosted CSS style sheet via the URL using the new &css parameter. You can stylize OBS.Ninja without needing to host anything more than a CSS file.
+&css=https://SOMEDOMAIN.com/STYLESHEET.css
+
+example:  https://obs.ninja/beta/?css=https%3A%2F%2Fs10.fun%2Fmain.css
+You can use this tool to encode the URL you want to link to https://meyerweb.com/eric/tools/dencoder/
+On beta.
+
+- The page elements are not visible until the remote style sheet has been loaded
+
+## Chat-only overlay
+- created a basic chat-overlay based on the OBSN chat.   https://obs.ninja/chat?room=asdfasfdsdf
+you can add room, password, or/and view as parameters.  Other parameters are pre-configured to make it work as a faceless chat listener.
+(it's pretty ugly right now, so some styling and easier css styling options are probably needed -- but the code is easy to modify as well. mostly just a template for those to customize it to meet their needs)
+-
+
+## Scene changes
+
+- Added &scenetype (aka, &type) .  This is replacing &scene=2 with &scenetype=2.   &scenetype=2 just shows the last guest that was added in the scene; it does a basic mute of the last guest also.  &scenetype=1 does the same thing, but doesn't mute. It's not super sophisticated logic, but it should work in a pinch.
+- Director has access to more scene types by default (scene=5 , etc). You must manually create scene links for OBS to use these extended scene options, as links for scene=0 and scene=1 are the only ones provided by default still.  You can use these added scene links to create dedicated "slots" for guests in an OBS layout. 
+- If using scene=2 or greater, for performance reasons, videos won't load immediately in the background when the scene becomes active; only once the video has been added to the scene will the video stream be loaded.  Videos will still preload however if using &scene=1, (up to 500kbps anyways).   This is a required performance optimization, imo, and it shouldn't impact existing use cases of OBS.NInja.
+
+## Changes to recording functionality
+- when recording video as a director ("local record"), the system will now increase the inbound audio bitrate dynamically as well to match the request. (if no audio bitrate is set via the URL)  Before you had to specify the audio bitrate via the URL, regardless of the recording setting.  (local dev)
+
+General logic:
+~ over 4mbps video bitrate, and audio will be 128kbps inbound and record
+~ over 2.5mbps, audio bitrate around 80kbps inbound, with a 128kbps record bitrate.
+~ Recording with PCM, inbound audio will be at 256kbps. (regardless of video bitrate)
+~ otherwise, audio inbound bitrates will be set as specified or as defaults
+
+## Director's control room updates
+- &transparent will make the Director's room even more transparent now, for better or worse.
+- added the ability for the director to select audio or video devices via the URL, like how guests can do it using &vd=xxx / &ad=yyy 
+- added a few more toggles for the director to use to customize links
+- Re-arranged how the director buttons appear and function, including making the the audio output channels and extended scene buttons available by default
+- The director now can set different resolutions for their camera via the settings ; gear icon appears.
+- if you enable &showdirector as a director, you will now appear as a performer kind of like other performers.  add/remove from scene, highlight, record, order, and the solo-link is easy to access.   
+- if pressing the "Solo talk" in OBS as the director, it will now un-mute you automatically.  it will return you to the previous mute state after you un-solo talk.   On alpha and probably in need of heavy testing.
+- Director can now change the URL of a guest remotely, sending them to any website or changing URL parameters. 
+- &beep will now go off for the director each time a guest joins the room (with audio/video tracks added )
+- Director gets a chat notice that someone (label name used if available) raised their hand via the chat.  Its on local dev for now, but I'll push it to alpha or beta at some point.
+- added some initial state synchronization for the director (finally);  auto-updates newly created scene/guests with existing state.  (scene=1 + highlight state synced)
+- Added a button to get a glance of the stats for a video (shows the stats for the scene the video is in; nothing else)
+- added the ability to create Calendar invite links to the director's room.  Apple calendar doesn't seem to offer an option to create a calendar invite easily, so I just support Google, Outlook, and Yahoo for now.  (Bottom right of director's room)
+- You can use chrome's picture-in-picture within the director's room. This lets you increase the size of the preview's and move it around the screen.
+- hide/show guest's video can now be armed with CTRL (plus state is correct after director reloads)
+- added the ability to "hide" a guest's video -- this applies everywhere, in scenes and for group room guests. 
+- added the ability to 'highlight' a guest's video, which essentially just means it makes it full-screen everywhere
+
+## WebP Custom Codec for reduced CPU-load broadcasting
+- Attempting to solve the CPU issue when broadcasting to many guests in a room, I created a bit of a custom video codec that bypasses the issues I've been having with WebRTC.  This codec uses under 1mbps upload per connection, strives to be as low latency as possible, and uses very little CPU even with many viewers connected.   It's quite experimental, not the greatest quality, and still needs the publisher to be 'visible' on the desktop (else it freezes), but it can be enabled while in a group room by adding &broadcast&webp URL parameter to the guest links.  ie:) https://obs.ninja/?room=xxx123&broadcast&webp (The director just needs to go live with their camera after that.)
+- added &webpquality (&webpq / &wq) , where you can pass a value from 0 to 5. You add the param to the director and it then sets the the quality target for the &webp mode. 5 (default) = 270p @ ~15fps ; 4 = ~30fps, 3 = ~50fps, 2 = 360p, 1 = 720p, 0 = 1080p.  Based on my testing, the webp mode is only efficient if you are keeping the bitrates under like 2mbps, so the higher qualities make little sense IMO outside of some niche use cases as they use up a lot of bandwidth.  Still, I wanted to give the option.
+
+## Greenscreen and virtual backgrounds
+- added the new virtual background functionality; you can allow a guest to select their own effect by adding &effect to the guest invite URL. 
+- you can manually specify a virtual background effect via URL with the following options:
+https://obs.ninja/alpha/?effects=3   (bokeh blur)
+https://obs.ninja/alpha/?effects=4  (greenscreen)
+https://obs.ninja/alpha/?effects=5  (image; guest can select an image on joining; a sunset image is used by default)
+- green screen doesn't require SIMD support to work, although it won't work as well without it on. I leave a little warning info icon (!) if SIMD is not enabled. 
+- Drop down menus created for the virtual/digital background effects.  You can select a preload image also or upload your own custom one.  Change it via settings of use &effects to pick on startup.  
+
+
+## Remote monitoring support added
+- multiple graphs per viewer of stream are visible
+
+https://obs.ninja/speedtest?sid=xxxxxxx
+https://obs.ninja/monitor?sid=xxxxxxx
+
+or for a direct link
+https://obs.ninja/beta/?push=xxxxxxx&remote=privateKey
+https://obs.ninja/beta/monitor?sid=xxxxxxx&remote=privateKey
+
+Feedback welcomed
 
