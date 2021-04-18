@@ -27,8 +27,8 @@
 - "/msg userid some message here" lets you send private messages to other users.  You can use partial strings, and I'll do what I can to guess the user based on those partial strings.  Use the UUID value or the user's label name. not-case sensitive.
 
 ie: 
-/list
-/msg 25e HellllOOo
+`/list`
+`/msg 25e HellllOOo`
 
 
 ## List of Hidden guests now appears by default
