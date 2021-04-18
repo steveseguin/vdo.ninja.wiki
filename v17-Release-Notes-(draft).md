@@ -81,10 +81,9 @@ These can be applied to the PUBLISHER's end, and they will set a default target 
 
 For audio, it was added to allow the Director to set their outbound audio bitrate to be shared with guests at something like 160-kbps, while having the guests still be able to share their audio between other guests at the default audio bitrate of around 32-kbps. If the guest sets the audio bitrate (&stereo=1 or &ab=200), it will override the publisher's &oab parameter. 
 
-For video, the &ovb is similar, except if set it sets the viewer's bitrate and overrides the &vb parameter.  It won't override the room's total bitrate parameter, as that's a dynamically set bitrate, so to get higher bitrate in group rooms you still need to use &trb. 
+For video, the &ovb is similar, except if set it sets the viewer's bitrate and overrides the &vb parameter.  It won't override the room's total bitrate parameter, as that's a dynamically set bitrate, so to get higher bitrate in group rooms you still need to use &trb.
 
 Mainly did this work to allow for more control over audio bitrates in the &broadcast situation, where guest to guest you might want to have a different audio bitrate versus the director's audio bitrate output.
--
 
 ## Custom CSS stylesheet support
 - added the ability to link to a remotely hosted CSS style sheet via the URL using the new &css parameter. You can stylize OBS.Ninja without needing to host anything more than a CSS file.
