@@ -13,46 +13,12 @@
 * [Miscellaneous](#miscellaneous)
 * [Chat Commands](#chat-commands)
 * [Community highlights](#community-highlights)
+* [Active Speaker](#active-speaker)
 
-## Miscellaneous 
 
+## Active Speaker
 - An `active speaker' mixing mode has been added.  It auto-hides remote guests videos when added, if those guests are not speaking actively.
 &activespeaker ( or &as )
-- Green volume meter dot has a black outline to help make it more visible
-- Devices page (https://obs.ninja/devices) will generate an appropriate &outputdevice value for URL-based audio output device selection.
-- Translation files updated to be more aligned with V16/v17 changes
-- &optimize=0 will disable video tracks (video bitrate=0) when the video track is not in an active OBS Scene
-- Added more MIDI control-change-based commands, including support for per guest-volume.
-- &nvb or &novideobutton hides the video button for guests (unable to mute their video) ; &nmb and &nomicbutton also added
-- Electron Capture app updated for Windows PC, including now functional screen-share and optimized virtual-background support.
-- added the &noremb command, which deletes the flag for Google' bandwidth estimation tool.  Doesn't seem to do much though.
-- fixed a really annoying Android 11 bug that causes the screen to freeze on camera change.
-- fixed an annoying issue where when you disable the camera, the last image sometimes freezes in the preview. 
-- added the &delay={milliseconds} parameter , which is guest-side, and delays the microphone by specified time in milliseconds.  alias &micdelay and &md   I already had a &latency= parameter, but that used a buffer-node and not a delay node.  I am finding the buffer node to cause clicking, and the delay node does not.  This is also not the same as the &sync or &buffer commands, as those are viewer-side delays. (local dev for now)
-- added local video/mic state changes to the IFRAME API
-- improved re-reconnection logic ; should help reconnect things if there is an IP address change. 
-- fixed an issue where audio wouldn't un-mute if the video was already already muted also
-- &nonacks, &codec=red , &codec=fec , and &nopli have been added as a viewer-side parameters. They don't seem to do much it seems, but for advanced webRTC testing, they can maybe help override default webRTC behaviors, like potentially some bitrate throttling.
-- If a user disconnects without using the hangup button, there's a 50/50 chance they will have a lingering frozen 'last frame' on screen.  Well, I got this frozen frame to clear after 8-seconds now (/w a 250ms fade out), versus 18-seconds, so 2.2x faster now. The video will fade-back in if it was just a connection issue that manages to reconnect though, as I do still wait the full 18-seconds or so before I hangup. Slightly less awkward I hope. 
-- applied some more patches in an attempt to fix issues with some Samsung devices that glitch at certain resolutions; causing odd coloring. I'm applying the fix to all Android devices, just to be safe. May not eliminate the issue, but should reduce it.
-- using &pip on the view side will force the system-based PIP to trigger on the first video that loads. This was a user request.
-- updated the initial connection logic so it's compatible with asynchronous server-hosted TURN server credentials. (for self-hosted TURN server users)
-- &maxframerate (&mfps &mfr) , which is like &framerate, except it will allow for lower frame rates if the specific frame rate requested failed.  Happy to add more options here, or to make the &framerate=XX option not fail (but go up or down), but i think the feedback that a frame rate isn't supported is helpful. You will still get an error if the only supported frame rate is higher than the specified frame rate; with either URL.
-- updated the error message for SLOBS on macOS, as StreamLabs on macOS is still not natively supported
-- the "no internet connection' error message won't show up in scenes or view links anymore
-- Screenshares will try to provide higher quality resolutions despite still limited bitrates;  I am treating the bitrate control code differently now for screenshares vs webcams. Might use up more CPU, but seems worthwhile.
-- the mute button pulsates when it's pressed now. I hope this helps users notice that they are mute; the header bar turns red when muted also
-- Added the command &ptz, which can be added to a push link, which enables the pan/tilt control of the camera, if compatible.  This will trigger a new permission popup though (Chrome only)
-- https://obs.ninja/supports This camera settings tool now properly supports pan/tilt detection. (Chrome only)
-- When using &cleanish and &record, you'll get the Record button showing, but nothing else
-- wrote up some WebHID code for the streamdeck -- TEST code here: https://obs.ninja/webhid   I'll eventually add this all as hotkey support, though I have little idea how to let users customize what does what so far.
-- clicking anywhere outside a popup alert window will close the window now
-- updated the speedtest to only test with UDP and with the closest server (TCP connections rejected)
-- The &tcp as a flag will force TCP mode *if* connected to a TURN server, versus the default, which may be UDP or TCP. 
-- More UDP-based TURN servers available, especially in Europe.
-- the mini preview can now be maximized by clicking on it; it can also be minimized again by clicking on the Compress-icon that's normally there if a video is 'in focus'.  Compatible with mobile/iOS.
-- added a link to less common known issues on the main site
-Added a mini-preview option;  &mini or &minipreview will enable it.  Auto-forces the preview on.  
 
 ## Chat commands
 - I felt like it would be fun to add "command" options to the chat box, turning the chat window into a bit of a console. 
@@ -152,6 +118,44 @@ https://obs.ninja/alpha/?effects=5  (image; guest can select an image on joining
 - green screen doesn't require SIMD support to work, although it won't work as well without it on. I leave a little warning info icon (!) if SIMD is not enabled. 
 - Drop down menus created for the virtual/digital background effects.  You can select a preload image also or upload your own custom one.  Change it via settings of use &effects to pick on startup.  
 
+## Miscellaneous 
+
+- Green volume meter dot has a black outline to help make it more visible
+- Devices page (https://obs.ninja/devices) will generate an appropriate &outputdevice value for URL-based audio output device selection.
+- Translation files updated to be more aligned with V16/v17 changes
+- &optimize=0 will disable video tracks (video bitrate=0) when the video track is not in an active OBS Scene
+- Added more MIDI control-change-based commands, including support for per guest-volume.
+- &nvb or &novideobutton hides the video button for guests (unable to mute their video) ; &nmb and &nomicbutton also added
+- Electron Capture app updated for Windows PC, including now functional screen-share and optimized virtual-background support.
+- added the &noremb command, which deletes the flag for Google' bandwidth estimation tool.  Doesn't seem to do much though.
+- fixed a really annoying Android 11 bug that causes the screen to freeze on camera change.
+- fixed an annoying issue where when you disable the camera, the last image sometimes freezes in the preview. 
+- added the &delay={milliseconds} parameter , which is guest-side, and delays the microphone by specified time in milliseconds.  alias &micdelay and &md   I already had a &latency= parameter, but that used a buffer-node and not a delay node.  I am finding the buffer node to cause clicking, and the delay node does not.  This is also not the same as the &sync or &buffer commands, as those are viewer-side delays. (local dev for now)
+- added local video/mic state changes to the IFRAME API
+- improved re-reconnection logic ; should help reconnect things if there is an IP address change. 
+- fixed an issue where audio wouldn't un-mute if the video was already already muted also
+- &nonacks, &codec=red , &codec=fec , and &nopli have been added as a viewer-side parameters. They don't seem to do much it seems, but for advanced webRTC testing, they can maybe help override default webRTC behaviors, like potentially some bitrate throttling.
+- If a user disconnects without using the hangup button, there's a 50/50 chance they will have a lingering frozen 'last frame' on screen.  Well, I got this frozen frame to clear after 8-seconds now (/w a 250ms fade out), versus 18-seconds, so 2.2x faster now. The video will fade-back in if it was just a connection issue that manages to reconnect though, as I do still wait the full 18-seconds or so before I hangup. Slightly less awkward I hope. 
+- applied some more patches in an attempt to fix issues with some Samsung devices that glitch at certain resolutions; causing odd coloring. I'm applying the fix to all Android devices, just to be safe. May not eliminate the issue, but should reduce it.
+- using &pip on the view side will force the system-based PIP to trigger on the first video that loads. This was a user request.
+- updated the initial connection logic so it's compatible with asynchronous server-hosted TURN server credentials. (for self-hosted TURN server users)
+- &maxframerate (&mfps &mfr) , which is like &framerate, except it will allow for lower frame rates if the specific frame rate requested failed.  Happy to add more options here, or to make the &framerate=XX option not fail (but go up or down), but i think the feedback that a frame rate isn't supported is helpful. You will still get an error if the only supported frame rate is higher than the specified frame rate; with either URL.
+- updated the error message for SLOBS on macOS, as StreamLabs on macOS is still not natively supported
+- the "no internet connection' error message won't show up in scenes or view links anymore
+- Screenshares will try to provide higher quality resolutions despite still limited bitrates;  I am treating the bitrate control code differently now for screenshares vs webcams. Might use up more CPU, but seems worthwhile.
+- the mute button pulsates when it's pressed now. I hope this helps users notice that they are mute; the header bar turns red when muted also
+- Added the command &ptz, which can be added to a push link, which enables the pan/tilt control of the camera, if compatible.  This will trigger a new permission popup though (Chrome only)
+- https://obs.ninja/supports This camera settings tool now properly supports pan/tilt detection. (Chrome only)
+- When using &cleanish and &record, you'll get the Record button showing, but nothing else
+- wrote up some WebHID code for the streamdeck -- TEST code here: https://obs.ninja/webhid   I'll eventually add this all as hotkey support, though I have little idea how to let users customize what does what so far.
+- clicking anywhere outside a popup alert window will close the window now
+- updated the speedtest to only test with UDP and with the closest server (TCP connections rejected)
+- The &tcp as a flag will force TCP mode *if* connected to a TURN server, versus the default, which may be UDP or TCP. 
+- More UDP-based TURN servers available, especially in Europe.
+- the mini preview can now be maximized by clicking on it; it can also be minimized again by clicking on the Compress-icon that's normally there if a video is 'in focus'.  Compatible with mobile/iOS.
+- added a link to less common known issues on the main site
+Added a mini-preview option;  &mini or &minipreview will enable it.  Auto-forces the preview on.  
+
 ## Remote monitoring support added
 - multiple graphs per viewer of stream are visible
 
@@ -175,7 +179,6 @@ Version 16.3 and 16.4 release notes were not published to Reddit, as they were n
 https://github.com/steveseguin/obsninja/wiki/v16.3-update-notes
 
 https://github.com/steveseguin/obsninja/wiki/v16.4-update-notes
-
 
 You can find a list of all previous release notes at https://github.com/steveseguin/obsninja/wiki/Older-releases
 
