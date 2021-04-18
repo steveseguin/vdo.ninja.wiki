@@ -60,9 +60,8 @@ Mainly did this work to allow for more control over audio bitrates in the &broad
 - added the ability to link to a remotely hosted CSS style sheet via the URL using the new &css parameter. You can stylize OBS.Ninja without needing to host anything more than a CSS file.
 &css=https://SOMEDOMAIN.com/STYLESHEET.css
 
-example:  https://obs.ninja/beta/?css=https%3A%2F%2Fs10.fun%2Fmain.css
+example:  https://obs.ninja/?css=https%3A%2F%2Fs10.fun%2Fmain.css
 You can use this tool to encode the URL you want to link to https://meyerweb.com/eric/tools/dencoder/
-On beta.
 
 - The page elements are not visible until the remote style sheet has been loaded
 
@@ -93,10 +92,10 @@ General logic:
 - Re-arranged how the director buttons appear and function, including making the the audio output channels and extended scene buttons available by default
 - The director now can set different resolutions for their camera via the settings ; gear icon appears.
 - if you enable &showdirector as a director, you will now appear as a performer kind of like other performers.  add/remove from scene, highlight, record, order, and the solo-link is easy to access.   
-- if pressing the "Solo talk" in OBS as the director, it will now un-mute you automatically.  it will return you to the previous mute state after you un-solo talk.   On alpha and probably in need of heavy testing.
+- if pressing the "Solo talk" in OBS as the director, it will now un-mute you automatically.  it will return you to the previous mute state after you un-solo talk.
 - Director can now change the URL of a guest remotely, sending them to any website or changing URL parameters. 
 - &beep will now go off for the director each time a guest joins the room (with audio/video tracks added )
-- Director gets a chat notice that someone (label name used if available) raised their hand via the chat.  Its on local dev for now, but I'll push it to alpha or beta at some point.
+- Director gets a chat notice that someone (label name used if available) raised their hand via the chat
 - added some initial state synchronization for the director (finally);  auto-updates newly created scene/guests with existing state.  (scene=1 + highlight state synced)
 - Added a button to get a glance of the stats for a video (shows the stats for the scene the video is in; nothing else)
 - added the ability to create Calendar invite links to the director's room.  Apple calendar doesn't seem to offer an option to create a calendar invite easily, so I just support Google, Outlook, and Yahoo for now.  (Bottom right of director's room)
@@ -112,9 +111,9 @@ General logic:
 ## Greenscreen and virtual backgrounds
 - added the new virtual background functionality; you can allow a guest to select their own effect by adding &effect to the guest invite URL. 
 - you can manually specify a virtual background effect via URL with the following options:
-https://obs.ninja/alpha/?effects=3   (bokeh blur)
-https://obs.ninja/alpha/?effects=4  (greenscreen)
-https://obs.ninja/alpha/?effects=5  (image; guest can select an image on joining; a sunset image is used by default)
+https://obs.ninja/?effects=3   (bokeh blur)
+https://obs.ninja/?effects=4  (greenscreen)
+https://obs.ninja/?effects=5  (image; guest can select an image on joining; a sunset image is used by default)
 - green screen doesn't require SIMD support to work, although it won't work as well without it on. I leave a little warning info icon (!) if SIMD is not enabled. 
 - Drop down menus created for the virtual/digital background effects.  You can select a preload image also or upload your own custom one.  Change it via settings of use &effects to pick on startup.  
 
@@ -164,9 +163,9 @@ https://obs.ninja/monitor?sid=xxxxxxx
 
 or for a direct link
 
-https://obs.ninja/beta/?push=xxxxxxx&remote=privateKey
+https://obs.ninja/?push=xxxxxxx&remote=privateKey
 
-https://obs.ninja/beta/monitor?sid=xxxxxxx&remote=privateKey
+https://obs.ninja/monitor?sid=xxxxxxx&remote=privateKey
 
 ## Community highlights
 
