@@ -1,3 +1,6 @@
+* V16.4 (updated March 1st 2021) https://obs.ninja/v16 **[(release notes)](https://github.com/steveseguin/obsninja/wiki/v16.4-update-notes)**
+* V16.3 (updated Feb 24th 2021) **[(release notes)](https://github.com/steveseguin/obsninja/wiki/v16.3-update-notes)**
+* V16.0 (updated January 30th 2021) **[(release notes)](https://github.com/steveseguin/obsninja/wiki/v16-release-notes)**
 * V15 (updated January 12th 2021) https://obs.ninja/v15 **[(release notes)](https://github.com/steveseguin/obsninja/wiki/v15-release-notes)**
 * V14 (updated January 2nd 2021) https://obs.ninja/v14 [(release notes)](https://github.com/steveseguin/obsninja/wiki/v14-release-notes)
 * V13.4 https://obs.ninja/v134 [(release notes)](https://www.reddit.com/r/OBSNinja/comments/k02enh/version_134_of_obsninja_released_change_log_here/)
