@@ -160,6 +160,14 @@ https://obs.ninja/beta/monitor?sid=xxxxxxx&remote=privateKey
 
 - https://github.com/rse/vingester is a community created tool to help turn OBS.Ninja feeds into NDI output feeds
 
+## Preview release Notes
+
+Version 16.3 and 16.4 release notes were not published to Reddit, as they were not major updates, but they are still worth reviewing too. Find them here:
+https://github.com/steveseguin/obsninja/wiki/v16.3-update-notes
+https://github.com/steveseguin/obsninja/wiki/v16.4-update-notes
+
+You can find a list of all previous release notes at https://github.com/steveseguin/obsninja/wiki/Older-releases
+
 ## Thank you 
 
 Thank you to those in the community who have contributed both time and resources.  It's not always possible for me to help everyone as OBS.Ninja grows, so the community support has been quite appreciated.
