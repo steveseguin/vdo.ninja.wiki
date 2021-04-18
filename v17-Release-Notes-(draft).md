@@ -163,8 +163,11 @@ https://obs.ninja/beta/monitor?sid=xxxxxxx&remote=privateKey
 ## Preview release Notes
 
 Version 16.3 and 16.4 release notes were not published to Reddit, as they were not major updates, but they are still worth reviewing too. Find them here:
+
 https://github.com/steveseguin/obsninja/wiki/v16.3-update-notes
+
 https://github.com/steveseguin/obsninja/wiki/v16.4-update-notes
+
 
 You can find a list of all previous release notes at https://github.com/steveseguin/obsninja/wiki/Older-releases
 
