@@ -44,10 +44,18 @@ One new feature that I'd like to highlight in v17 is a [new custom video mode](#
 &activespeaker ( or &as )
 
 ## WebP Custom Codec for reduced CPU-load broadcasting
-- Attempting to solve the CPU issue when broadcasting to many guests in a room, I created a bit of a custom video codec that bypasses the issues I've been having with WebRTC.  This codec uses under 1mbps upload per connection, strives to be as low latency as possible, and uses very little CPU even with many viewers connected.   It's quite experimental, not the greatest quality, and still needs the publisher to be 'visible' on the desktop (else it freezes), but it can be enabled while in a group room by adding &broadcast&webp URL parameter to the guest links.  
+- Attempting to solve the CPU issue when broadcasting to many guests in a room, I created a bit of a custom video codec that bypasses the issues I've been having with WebRTC.  This codec uses under 1mbps upload per connection, strives to be as low latency as possible, and uses very little CPU even with many viewers connected.  It's quite experimental, not the greatest quality, and still needs the publisher to be 'visible' on the desktop (else it freezes), but it can be enabled while in a group room by adding `&broadcast&webp` URL parameter to the guest links.  
 ie:) `https://obs.ninja/?room=xxx123&broadcast&webp` 
 (The director just needs to go live with their camera after that.)
-- added &webpquality (&webpq / &wq) , where you can pass a value from 0 to 5. You add the param to the director and it then sets the the quality target for the &webp mode. 5 (default) = 270p @ ~15fps ; 4 = ~30fps, 3 = ~50fps, 2 = 360p, 1 = 720p, 0 = 1080p.  Based on my testing, the webp mode is only efficient if you are keeping the bitrates under like 2mbps, so the higher qualities make little sense IMO outside of some niche use cases as they use up a lot of bandwidth.  Still, I wanted to give the option.
+- it must be used in conjunction with broadcast mode, but the director doesn't need to be the designated broadcaster.
+- the Electron Capture app should work to allow for webp-based broadcasting even if the tab is not visible, as tab throttling is disabled with that application.
+- This usese a custom video codec, which is essentially a stream of webp-based images sent over the webRTC data-channels
+- The quality by default is limited in both frame rate and resolution, as this custom video codec is very inefficient at higher resolutions and frame-rates.
+- the URL paramter `&webpquality` (&webpq / &wq) can adjust the quality, where you can pass a value from 0 to 5. You add this parameter to the director (or designated broadcaster) and it then sets the the quality target for the &webp mode. 
+
+`5 (default) = 270p @ ~15fps ; 4 = ~30fps, 3 = ~50fps, 2 = 360p, 1 = 720p, 0 = 1080p.`
+
+Based on my testing, the webp mode is only efficient if you are keeping the bitrates under like 2mbps, so the higher qualities make little sense IMO outside of some niche use cases as they use up a lot of bandwidth.  Still, I wanted to give the option.
 
 ## Chat commands
 - I felt like it would be fun to add "command" options to the chat box, turning the chat window into a bit of a console. 
