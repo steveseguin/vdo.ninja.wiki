@@ -188,7 +188,11 @@ General logic:
 Added a mini-preview option;  &mini or &minipreview will enable it.  Auto-forces the preview on.  
 
 ## Remote monitoring support added
-- multiple graphs per viewer of stream are visible
+This pretty much lets you remotely monitor a publisher's outbound video stats.
+- works with and without rooms
+- multiple graphs per viewer of stream are visible remotely
+- `&remote=privateKey` allows for sharing of stats with remote connections; privateKey value is optional.
+- Feel free to make contributions to Github with improvements to the `monitor.html` page
 
 `https://obs.ninja/speedtest?sid=xxxxxxx`
 `https://obs.ninja/monitor?sid=xxxxxxx`
