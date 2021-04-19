@@ -122,6 +122,11 @@ General logic:
 - added the ability to 'highlight' a guest's video, which essentially just means it makes it full-screen everywhere
 ![image](https://user-images.githubusercontent.com/2575698/115188551-12353880-a0b3-11eb-80fa-6607442c6599.png)
 
+## Electron Capture app
+- Electron Capture app updated for Windows PC, including now functional screen-share and optimized virtual-background support.
+- For those not familiar with the Electron Capture app, it's a free tool that replaces the OBS Browser source with a standalone-version. It is more reliable, uses less CPU, and offers better audio/video quality in general. It still is used in conjunction with OBS, but uses the OBS Window capture mode.
+- The Electron capture app can be found here: https://github.com/steveseguin/electroncapture (an updated macOS release is in the works)
+
 ## Miscellaneous 
 
 - Green volume meter dot has a black outline to help make it more visible
@@ -130,7 +135,7 @@ General logic:
 - &optimize=0 will disable video tracks (video bitrate=0) when the video track is not in an active OBS Scene
 - Added more MIDI control-change-based commands, including support for per guest-volume.
 - &nvb or &novideobutton hides the video button for guests (unable to mute their video) ; &nmb and &nomicbutton also added
-- Electron Capture app updated for Windows PC, including now functional screen-share and optimized virtual-background support.
+
 - added the &noremb command, which deletes the flag for Google' bandwidth estimation tool.  Doesn't seem to do much though.
 - fixed a really annoying Android 11 bug that causes the screen to freeze on camera change.
 - fixed an annoying issue where when you disable the camera, the last image sometimes freezes in the preview. 
