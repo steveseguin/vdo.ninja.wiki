@@ -1,4 +1,4 @@
-Version 17 mainly focused on user feature requests. Apologies that I didn't get all requested features included this time around, but please be sure to keep the requests coming. As always, please be sure to report bugs and feedback, as it is critical to ensure development continues in a health direction.
+Version 17 mainly focuses on user feature requests. Apologies that I didn't get all requested features included this time around, but please be sure to keep the requests coming. As always, please be sure to report bugs and feedback, as it is critical to ensure development continues in a health direction.
 
 If there are problems with version 17, the previous version of OBS.Ninja can still be found at [https://obs.ninja/v164 ](https://obs.ninja/v164 )
 
