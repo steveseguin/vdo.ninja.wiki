@@ -1,3 +1,9 @@
+Version 17 mainly focused on user feature requests. Apologies that I didn't get all requested features included this time around, but please be sure to keep the requests coming. As always, please be sure to report bugs and feedback, as it is critical to ensure development continues in a health direction.
+
+If there are problems with version 17, the previous version of OBS.Ninja can still be found at [https://obs.ninja/v164 ](https://obs.ninja/v164 )
+
+One new feature that I'd like to highlight in v17 is a [new custom video mode](#webp-custom-codec-for-reduced-cpu-load-broadcasting) that can be used in combination with the director's broadcast-to-room mode. With this setup, the designated broadcaster will encode just a single video stream, and then reuse that encoded stream for all the viewers, dropping frames as needed if bandwidth is limited. Since only a single video stream is encoded, much less CPU is needed to share video with a large group of guests. It's an experimental feature, but I'd love to hear feedback on if it works for you.
+
 # New features at a glance
 
 * [Director's control room updates](#directors-control-room-updates)
