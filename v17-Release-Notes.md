@@ -68,7 +68,7 @@ ie:
 - broadcast mode will now use the &minipreview option by default, with the slight twist; the guest will see themselves full screen if the broadcast hasn't started yet. &nopreview can disable it and &minipreview can force always-pip for the preview. 
 - added a couple new bitrate commands that should be quite valuable when using the &broadcast option.
 
-&outboundaudiobitrate or &oab, along with &outboundvideobitrate or &ovb.
+`&outboundaudiobitrate` or `&oab`, along with `&outboundvideobitrate` or `&ovb`.
 
 These can be applied to the PUBLISHER's end, and they will set a default target bitrate and max bitrate for outgoing audio and video streams.
 
@@ -112,7 +112,7 @@ General logic:
 - added a few more toggles for the director to use to customize links
 - Re-arranged how the director buttons appear and function, including making the the audio output channels and extended scene buttons available by default
 - The director now can set different resolutions for their camera via the settings ; gear icon appears.
-- if you enable &showdirector as a director, you will now appear as a performer kind of like other performers.  add/remove from scene, highlight, record, order, and the solo-link is easy to access.   
+- if you enable `&showdirector` as a director, you will now appear as a performer kind of like other performers.  add/remove from scene, highlight, record, order, and the solo-link is easy to access.   
 - if pressing the "Solo talk" in OBS as the director, it will now un-mute you automatically.  it will return you to the previous mute state after you un-solo talk.
 - Director can now change the URL of a guest remotely, sending them to any website or changing URL parameters. 
 - &beep will now go off for the director each time a guest joins the room (with audio/video tracks added )
@@ -139,8 +139,7 @@ General logic:
 - Translation files updated to be more aligned with V16/v17 changes
 - &optimize=0 will disable video tracks (video bitrate=0) when the video track is not in an active OBS Scene
 - Added more MIDI control-change-based commands, including support for per guest-volume.
-- &nvb or &novideobutton hides the video button for guests (unable to mute their video) ; &nmb and &nomicbutton also added
-
+-` &nvb or &novideobutton` hides the video button for guests (unable to mute their video) ; `&nmb and &nomicbutton` also added
 - added the &noremb command, which deletes the flag for Google' bandwidth estimation tool.  Doesn't seem to do much though.
 - fixed a really annoying Android 11 bug that causes the screen to freeze on camera change.
 - fixed an annoying issue where when you disable the camera, the last image sometimes freezes in the preview. 
@@ -153,18 +152,18 @@ General logic:
 - applied some more patches in an attempt to fix issues with some Samsung devices that glitch at certain resolutions; causing odd coloring. I'm applying the fix to all Android devices, just to be safe. May not eliminate the issue, but should reduce it.
 - using &pip on the view side will force the system-based PIP to trigger on the first video that loads. This was a user request.
 - updated the initial connection logic so it's compatible with asynchronous server-hosted TURN server credentials. (for self-hosted TURN server users)
-- &maxframerate (&mfps &mfr) , which is like &framerate, except it will allow for lower frame rates if the specific frame rate requested failed.  Happy to add more options here, or to make the &framerate=XX option not fail (but go up or down), but i think the feedback that a frame rate isn't supported is helpful. You will still get an error if the only supported frame rate is higher than the specified frame rate; with either URL.
+- `&maxframerate` (&mfps &mfr) , which is like &framerate, except it will allow for lower frame rates if the specific frame rate requested failed.  Happy to add more options here, or to make the &framerate=XX option not fail (but go up or down), but i think the feedback that a frame rate isn't supported is helpful. You will still get an error if the only supported frame rate is higher than the specified frame rate; with either URL.
 - updated the error message for SLOBS on macOS, as StreamLabs on macOS is still not natively supported
 - the "no internet connection' error message won't show up in scenes or view links anymore
 - Screenshares will try to provide higher quality resolutions despite still limited bitrates;  I am treating the bitrate control code differently now for screenshares vs webcams. Might use up more CPU, but seems worthwhile.
 - the mute button pulsates when it's pressed now. I hope this helps users notice that they are mute; the header bar turns red when muted also
 - Added the command &ptz, which can be added to a push link, which enables the pan/tilt control of the camera, if compatible.  This will trigger a new permission popup though (Chrome only)
 - https://obs.ninja/supports This camera settings tool now properly supports pan/tilt detection. (Chrome only)
-- When using &cleanish and &record, you'll get the Record button showing, but nothing else
+- When using `&cleanish` and &record, you'll get the Record button showing, but nothing else
 - wrote up some WebHID code for the streamdeck -- TEST code here: https://obs.ninja/webhid   I'll eventually add this all as hotkey support, though I have little idea how to let users customize what does what so far.
 - clicking anywhere outside a popup alert window will close the window now
 - updated the speedtest to only test with UDP and with the closest server (TCP connections rejected)
-- The &tcp as a flag will force TCP mode *if* connected to a TURN server, versus the default, which may be UDP or TCP. 
+- The `&tcp` as a flag will force TCP mode *if* connected to a TURN server, versus the default, which may be UDP or TCP. 
 - More UDP-based TURN servers available, especially in Europe.
 - the mini preview can now be maximized by clicking on it; it can also be minimized again by clicking on the Compress-icon that's normally there if a video is 'in focus'.  Compatible with mobile/iOS.
 - added a link to less common known issues on the main site
