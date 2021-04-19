@@ -92,7 +92,6 @@ General logic:
 - added the ability for the director to select audio or video devices via the URL, like how guests can do it using &vd=xxx / &ad=yyy 
 - added a few more toggles for the director to use to customize links
 - Re-arranged how the director buttons appear and function, including making the the audio output channels and extended scene buttons available by default
-![image](https://user-images.githubusercontent.com/2575698/115188502-021d5900-a0b3-11eb-9487-c890627392e7.png)
 - The director now can set different resolutions for their camera via the settings ; gear icon appears.
 - if you enable &showdirector as a director, you will now appear as a performer kind of like other performers.  add/remove from scene, highlight, record, order, and the solo-link is easy to access.   
 - if pressing the "Solo talk" in OBS as the director, it will now un-mute you automatically.  it will return you to the previous mute state after you un-solo talk.
@@ -106,6 +105,7 @@ General logic:
 - hide/show guest's video can now be armed with CTRL (plus state is correct after director reloads)
 - added the ability to "hide" a guest's video -- this applies everywhere, in scenes and for group room guests. 
 - added the ability to 'highlight' a guest's video, which essentially just means it makes it full-screen everywhere
+![image](https://user-images.githubusercontent.com/2575698/115188551-12353880-a0b3-11eb-80fa-6607442c6599.png)
 
 ## WebP Custom Codec for reduced CPU-load broadcasting
 - Attempting to solve the CPU issue when broadcasting to many guests in a room, I created a bit of a custom video codec that bypasses the issues I've been having with WebRTC.  This codec uses under 1mbps upload per connection, strives to be as low latency as possible, and uses very little CPU even with many viewers connected.   It's quite experimental, not the greatest quality, and still needs the publisher to be 'visible' on the desktop (else it freezes), but it can be enabled while in a group room by adding &broadcast&webp URL parameter to the guest links.  
