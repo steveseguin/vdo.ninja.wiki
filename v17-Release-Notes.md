@@ -43,6 +43,7 @@ ie:
 ## List of Hidden guests now appears by default
 - should list user's labels in a list, along with whether they are video-muted or not, etc. 
 - includes mic mute states and voice activity meters in the list
+
 ![image](https://user-images.githubusercontent.com/2575698/115191919-19ab1080-a0b8-11eb-882e-86b5d22f3914.png)
 
 ## New Stats added
