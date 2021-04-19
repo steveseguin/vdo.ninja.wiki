@@ -196,6 +196,7 @@ This pretty much lets you remotely monitor a publisher's outbound video stats.
 - multiple graphs per viewer of stream are visible remotely
 - `&remote=privateKey` allows for sharing of stats with remote connections; privateKey value is optional.
 - Feel free to make contributions to Github with improvements to the `monitor.html` page
+- you can use &sid=xxx or &view=xxx, as view might be more familiar, but you're not really viewing a video-- hence sid. (stream ID)
 
 `https://obs.ninja/speedtest?sid=xxxxxxx`
 `https://obs.ninja/monitor?sid=xxxxxxx`
