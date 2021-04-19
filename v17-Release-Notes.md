@@ -41,7 +41,10 @@ One new feature that I'd like to highlight in v17 is a [new custom video mode](#
 
 ## Active Speaker
 - An `active speaker' mixing mode has been added.  It auto-hides remote guests videos when added, if those guests are not speaking actively.
-&activespeaker ( or &as )
+&activespeaker ( or &sas or &speakerview)
+- It will show multiple speakers if there are multiple simultaneous speakers.
+- The last guest to speak will remain visible when speaking stops.
+- Works with scenes, faux-rooms, and on guest-invites.
 
 ## WebP Custom Codec for reduced CPU-load broadcasting
 - Attempting to solve the CPU issue when broadcasting to many guests in a room, I created a bit of a custom video codec that bypasses the issues I've been having with WebRTC.  This codec uses under 1mbps upload per connection, strives to be as low latency as possible, and uses very little CPU even with many viewers connected.  It's quite experimental, not the greatest quality, and still needs the publisher to be 'visible' on the desktop (else it freezes), but it can be enabled while in a group room by adding `&broadcast&webp` URL parameter to the guest links.  
