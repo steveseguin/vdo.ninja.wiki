@@ -15,6 +15,16 @@
 * [Active Speaker](#active-speaker)
 
 
+## Greenscreen and virtual backgrounds
+- added the new virtual background functionality; you can allow a guest to select their own effect by adding &effect to the guest invite URL. 
+- you can manually specify a virtual background effect via URL with the following options:
+`https://obs.ninja/?effects=3`  (bokeh blur)
+`https://obs.ninja/?effects=4`  (greenscreen)
+`https://obs.ninja/?effects=5`  (image; guest can select an image on joining; a sunset image is used by default)
+- green screen doesn't require SIMD support to work, although it won't work as well without it on. I leave a little warning info icon (!) if SIMD is not enabled. 
+- Drop down menus created for the virtual/digital background effects.  You can select a preload image also or upload your own custom one.  Change it via settings of use &effects to pick on startup.  
+![image](https://user-images.githubusercontent.com/2575698/115189500-8cb28800-a0b4-11eb-8cbc-2b708bb0bc32.png)
+
 ## Active Speaker
 - An `active speaker' mixing mode has been added.  It auto-hides remote guests videos when added, if those guests are not speaking actively.
 &activespeaker ( or &as )
@@ -33,6 +43,7 @@ ie:
 ## List of Hidden guests now appears by default
 - should list user's labels in a list, along with whether they are video-muted or not, etc. 
 - includes mic mute states and voice activity meters in the list
+![image](https://user-images.githubusercontent.com/2575698/115191919-19ab1080-a0b8-11eb-882e-86b5d22f3914.png)
 
 ## New Stats added
 - time since connected and a "total" bitrate value.  This includes data-channel and overhead data ; not just audio/video.
@@ -109,16 +120,6 @@ General logic:
 ie:) `https://obs.ninja/?room=xxx123&broadcast&webp` 
 (The director just needs to go live with their camera after that.)
 - added &webpquality (&webpq / &wq) , where you can pass a value from 0 to 5. You add the param to the director and it then sets the the quality target for the &webp mode. 5 (default) = 270p @ ~15fps ; 4 = ~30fps, 3 = ~50fps, 2 = 360p, 1 = 720p, 0 = 1080p.  Based on my testing, the webp mode is only efficient if you are keeping the bitrates under like 2mbps, so the higher qualities make little sense IMO outside of some niche use cases as they use up a lot of bandwidth.  Still, I wanted to give the option.
-
-## Greenscreen and virtual backgrounds
-- added the new virtual background functionality; you can allow a guest to select their own effect by adding &effect to the guest invite URL. 
-- you can manually specify a virtual background effect via URL with the following options:
-`https://obs.ninja/?effects=3`  (bokeh blur)
-`https://obs.ninja/?effects=4`  (greenscreen)
-`https://obs.ninja/?effects=5`  (image; guest can select an image on joining; a sunset image is used by default)
-- green screen doesn't require SIMD support to work, although it won't work as well without it on. I leave a little warning info icon (!) if SIMD is not enabled. 
-- Drop down menus created for the virtual/digital background effects.  You can select a preload image also or upload your own custom one.  Change it via settings of use &effects to pick on startup.  
-![image](https://user-images.githubusercontent.com/2575698/115189500-8cb28800-a0b4-11eb-8cbc-2b708bb0bc32.png)
 
 ## Miscellaneous 
 
