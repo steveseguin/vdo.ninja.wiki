@@ -8,7 +8,6 @@
 * [New Stats](#new-stats-added)
 * [Custom CSS via URL](#custom-css-stylesheet-support)
 * [Chat-only Overlay](#chat-only-overlay)
-* [Recording Changes](#changes-to-recording-functionality)
 * [Remote monitoring support added](#remote-monitoring-support-added)
 * [Miscellaneous](#miscellaneous)
 * [Chat Commands](#chat-commands)
@@ -70,16 +69,13 @@ You can use this tool to encode the URL you want to link to https://meyerweb.com
 ## Chat-only overlay
 - created a basic chat-overlay based on the OBSN chat.   https://obs.ninja/chat?room=asdfasfdsdf
 you can add room, password, or/and view as parameters.  Other parameters are pre-configured to make it work as a faceless chat listener.
-(it's pretty ugly right now, so some styling and easier css styling options are probably needed -- but the code is easy to modify as well. mostly just a template for those to customize it to meet their needs)
+- it's pretty ugly right now, but it's pretty easy to do CSS styling as needed directly in the OBS Browser source styling area.
+![image](https://user-images.githubusercontent.com/2575698/115191474-78bc5580-a0b7-11eb-8b11-5025e6a54fb9.png)
 
 ## Scene changes
-
 - Added &scenetype (aka, &type) .  This is replacing &scene=2 with &scenetype=2.   &scenetype=2 just shows the last guest that was added in the scene; it does a basic mute of the last guest also.  &scenetype=1 does the same thing, but doesn't mute. It's not super sophisticated logic, but it should work in a pinch.
 - Director has access to more scene types by default (scene=5 , etc). You must manually create scene links for OBS to use these extended scene options, as links for scene=0 and scene=1 are the only ones provided by default still.  You can use these added scene links to create dedicated "slots" for guests in an OBS layout. 
 - If using scene=2 or greater, for performance reasons, videos won't load immediately in the background when the scene becomes active; only once the video has been added to the scene will the video stream be loaded.  Videos will still preload however if using &scene=1, (up to 500kbps anyways).   This is a required performance optimization, imo, and it shouldn't impact existing use cases of OBS.NInja.
-
-## Changes to recording functionality
-- when recording video as a director ("local record"), the system will now increase the inbound audio bitrate dynamically as well to match the request. (if no audio bitrate is set via the URL)  Before you had to specify the audio bitrate via the URL, regardless of the recording setting.
 
 General logic:
 - over 4mbps video bitrate, and audio will be 128kbps inbound and record
@@ -104,6 +100,7 @@ General logic:
 - You can use chrome's picture-in-picture within the director's room. This lets you increase the size of the preview's and move it around the screen.
 - hide/show guest's video can now be armed with CTRL (plus state is correct after director reloads)
 - added the ability to "hide" a guest's video -- this applies everywhere, in scenes and for group room guests. 
+- when recording video as a director ("local record"), the system will now increase the inbound audio bitrate dynamically to be meet the quality targets. 
 - added the ability to 'highlight' a guest's video, which essentially just means it makes it full-screen everywhere
 ![image](https://user-images.githubusercontent.com/2575698/115188551-12353880-a0b3-11eb-80fa-6607442c6599.png)
 
@@ -121,6 +118,7 @@ ie:) `https://obs.ninja/?room=xxx123&broadcast&webp`
 `https://obs.ninja/?effects=5`  (image; guest can select an image on joining; a sunset image is used by default)
 - green screen doesn't require SIMD support to work, although it won't work as well without it on. I leave a little warning info icon (!) if SIMD is not enabled. 
 - Drop down menus created for the virtual/digital background effects.  You can select a preload image also or upload your own custom one.  Change it via settings of use &effects to pick on startup.  
+![image](https://user-images.githubusercontent.com/2575698/115189500-8cb28800-a0b4-11eb-8cbc-2b708bb0bc32.png)
 
 ## Miscellaneous 
 
