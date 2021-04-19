@@ -27,6 +27,7 @@
 
 - green screen doesn't require SIMD support to work, although it won't work as well without it on. I leave a little warning info icon (!) if SIMD is not enabled. Please do enable Webassembly-SIMD support under `chrome://flags/` if you'd like to see a large reduction in CPU load when using this feature.
 - Drop down menus created for the virtual/digital background effects.  You can select a preload image also or upload your own custom one.  Change it via settings of use &effects to pick on startup.  
+
 ![image](https://user-images.githubusercontent.com/2575698/115192073-50812680-a0b8-11eb-8cb8-7d289e2cd4bf.png)
 
 ## Active Speaker
