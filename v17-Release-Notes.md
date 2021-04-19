@@ -29,6 +29,12 @@
 - An `active speaker' mixing mode has been added.  It auto-hides remote guests videos when added, if those guests are not speaking actively.
 &activespeaker ( or &as )
 
+## WebP Custom Codec for reduced CPU-load broadcasting
+- Attempting to solve the CPU issue when broadcasting to many guests in a room, I created a bit of a custom video codec that bypasses the issues I've been having with WebRTC.  This codec uses under 1mbps upload per connection, strives to be as low latency as possible, and uses very little CPU even with many viewers connected.   It's quite experimental, not the greatest quality, and still needs the publisher to be 'visible' on the desktop (else it freezes), but it can be enabled while in a group room by adding &broadcast&webp URL parameter to the guest links.  
+ie:) `https://obs.ninja/?room=xxx123&broadcast&webp` 
+(The director just needs to go live with their camera after that.)
+- added &webpquality (&webpq / &wq) , where you can pass a value from 0 to 5. You add the param to the director and it then sets the the quality target for the &webp mode. 5 (default) = 270p @ ~15fps ; 4 = ~30fps, 3 = ~50fps, 2 = 360p, 1 = 720p, 0 = 1080p.  Based on my testing, the webp mode is only efficient if you are keeping the bitrates under like 2mbps, so the higher qualities make little sense IMO outside of some niche use cases as they use up a lot of bandwidth.  Still, I wanted to give the option.
+
 ## Chat commands
 - I felt like it would be fun to add "command" options to the chat box, turning the chat window into a bit of a console. 
 - "/list" will list those connected peers, in format:  UUID : user label
@@ -115,12 +121,6 @@ General logic:
 - when recording video as a director ("local record"), the system will now increase the inbound audio bitrate dynamically to be meet the quality targets. 
 - added the ability to 'highlight' a guest's video, which essentially just means it makes it full-screen everywhere
 ![image](https://user-images.githubusercontent.com/2575698/115188551-12353880-a0b3-11eb-80fa-6607442c6599.png)
-
-## WebP Custom Codec for reduced CPU-load broadcasting
-- Attempting to solve the CPU issue when broadcasting to many guests in a room, I created a bit of a custom video codec that bypasses the issues I've been having with WebRTC.  This codec uses under 1mbps upload per connection, strives to be as low latency as possible, and uses very little CPU even with many viewers connected.   It's quite experimental, not the greatest quality, and still needs the publisher to be 'visible' on the desktop (else it freezes), but it can be enabled while in a group room by adding &broadcast&webp URL parameter to the guest links.  
-ie:) `https://obs.ninja/?room=xxx123&broadcast&webp` 
-(The director just needs to go live with their camera after that.)
-- added &webpquality (&webpq / &wq) , where you can pass a value from 0 to 5. You add the param to the director and it then sets the the quality target for the &webp mode. 5 (default) = 270p @ ~15fps ; 4 = ~30fps, 3 = ~50fps, 2 = 360p, 1 = 720p, 0 = 1080p.  Based on my testing, the webp mode is only efficient if you are keeping the bitrates under like 2mbps, so the higher qualities make little sense IMO outside of some niche use cases as they use up a lot of bandwidth.  Still, I wanted to give the option.
 
 ## Miscellaneous 
 
