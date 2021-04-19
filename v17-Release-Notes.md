@@ -18,9 +18,13 @@
 ## Greenscreen and virtual backgrounds
 - added the new virtual background functionality; you can allow a guest to select their own effect by adding &effect to the guest invite URL. 
 - you can manually specify a virtual background effect via URL with the following options:
+
 `https://obs.ninja/?effects=3`  (bokeh blur)
+
 `https://obs.ninja/?effects=4`  (greenscreen)
+
 `https://obs.ninja/?effects=5`  (image; guest can select an image on joining; a sunset image is used by default)
+
 - green screen doesn't require SIMD support to work, although it won't work as well without it on. I leave a little warning info icon (!) if SIMD is not enabled. 
 - Drop down menus created for the virtual/digital background effects.  You can select a preload image also or upload your own custom one.  Change it via settings of use &effects to pick on startup.  
 ![image](https://user-images.githubusercontent.com/2575698/115192073-50812680-a0b8-11eb-8cb8-7d289e2cd4bf.png)
