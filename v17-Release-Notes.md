@@ -122,7 +122,7 @@ you can add room, password, or/and view as parameters.  Other parameters are pre
 - If using scene=2 or greater, for performance reasons, videos won't load immediately in the background when the scene becomes active; only once the video has been added to the scene will the video stream be loaded.  Videos will still preload however if using &scene=1, (up to 500kbps anyways).   This is a required performance optimization, imo, and it shouldn't impact existing use cases of OBS.NInja.
 
 ## Changes to the built-in video "record" logic
-General logic when setting the recording bitrate:
+ General logic when setting the recording bitrate has been improved: 
 - setting it to over 4mbps video bitrate will have the audio be set to 128kbps. (Inbound transfer and recording)
 - over 2.5mbps, and the audio bitrate will be around 80kbps inbound, with a 128kbps record bitrate.
 - When recording with PCM, (&pcm or w/e) the inbound audio bitrate will be at 256kbps. (regardless of video bitrate)
