@@ -210,7 +210,7 @@ or for a direct link
 
 - https://github.com/rse/vingester is a community created tool to help turn OBS.Ninja feeds into NDI output feeds
 
-## Preview release Notes
+## Previous release Notes
 
 Version 16.3 and 16.4 release notes were not published to Reddit, as they were not major updates, but they are still worth reviewing too. Find them here:
 
