@@ -121,6 +121,7 @@ you can add room, password, or/and view as parameters.  Other parameters are pre
 - Director has access to more scene types by default (scene=5 , etc). You must manually create scene links for OBS to use these extended scene options, as links for scene=0 and scene=1 are the only ones provided by default still.  You can use these added scene links to create dedicated "slots" for guests in an OBS layout. 
 - If using scene=2 or greater, for performance reasons, videos won't load immediately in the background when the scene becomes active; only once the video has been added to the scene will the video stream be loaded.  Videos will still preload however if using &scene=1, (up to 500kbps anyways).   This is a required performance optimization, imo, and it shouldn't impact existing use cases of OBS.NInja.
 
+## Changes to the built-in video "record" logic
 General logic:
 - over 4mbps video bitrate, and audio will be 128kbps inbound and record
 - over 2.5mbps, audio bitrate around 80kbps inbound, with a 128kbps record bitrate.
