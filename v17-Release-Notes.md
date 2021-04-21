@@ -20,6 +20,7 @@ One new feature that I'd like to highlight in v17 is a [new custom video mode](#
 * [Community highlights](#community-highlights)
 * [Active Speaker](#active-speaker)
 
+YouTube video talking about the new release a bit: https://www.youtube.com/watch?v=muZ5BQ1E5Ks
 
 ## Greenscreen and virtual backgrounds
 - added the new virtual background functionality; you can allow a guest to select their own effect by adding &effect to the guest invite URL. 
