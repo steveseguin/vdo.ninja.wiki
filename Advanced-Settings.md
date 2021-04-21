@@ -1241,15 +1241,18 @@ Will show a new set of buttons to let a director control what scene a guest vide
 * You can create custom view links for these new scene options; these links are not provided for you.
 * An example link might be, https://obs.ninja/?room=xxxx&scene=4 , which correlates to button "S4".
 
+(Update in v17: &scenes is displayed by default now)
+
 ### `channels`
 
 Shows buttons to let the director select which audio channel output a video will output to. 
 
 * Left and right is available for most users; channels 1 and 2
-* Up to 8-channels is possible, if your output device supports it.
-* On Windows, you might need to select 7.1 surround sound with your device in the Windows audio settings
+* Up to 6-channels is possible, if your output device supports it.
+* On Windows, you might need to select 5.1 surround sound with your device in the Windows audio settings
 * On macOS, you might want to consider using SoundFlower, as it seems the most correct with its routing.
-* Clicking button "00" will set things back to the defaults.
+
+(Update in v17: &channels are displayed by default now)
 
 ### <a name="rooms"></a> `rooms={ROOM1,ROOM6,ROOM3,ROOMX}`
 
