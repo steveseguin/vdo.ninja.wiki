@@ -1,13 +1,114 @@
-# Contents
+**Table of contents**
 
-1. [Overview](#overview)
-    1. [Passing parameters via the URL to achieve your desired stream settings](#passing-parameters-via-the-url-to-achieve-your-desired-stream-settings)
-    1. [Community created tools and aids](#community-created-tools-and-aids)
-1. [List of parameters](#list-of-parameters)
-    1. [General options (parameters for both Viewers and Publishers)](#general-options)
-    1. [Source-side options (parameters for just Senders)](#source-side-options)
-    1. [Viewer's (OBS Link) options (parameters for just Viewers)](#viewers-obs-link-options)
-    1. [Director-specific options](#director-specific-options)
+
+- [Overview](#overview)
+  - [<a name="urlparameters"></a>Passing parameters via the URL to achieve your desired stream settings](#passing-parameters-via-the-url-to-achieve-your-desired-stream-settings)
+  - [Community created tools and aids](#community-created-tools-and-aids)
+- [List of parameters](#list-of-parameters)
+  - [General options](#general-options)
+    - [<a name="chroma"></a> `chroma={F0F or FF00FF}`](#-chromaf0f-or-ff00ff)
+    - [`cleandirector`](#cleandirector)
+    - [`cleanish`](#cleanish)
+    - [`cleanoutput`](#cleanoutput)
+    - [`flip`](#flip)
+    - [`hideheader`](#hideheader)
+    - [<a name="icefilter"></a> `icefilter={some word, such as: tcp, udp, or host}`](#-icefiltersome-word-such-as-tcp-udp-or-host)
+    - [<a name="label"></a> `label[=somename]`](#-labelsomename)
+    - [<a name="ln"></a> `ln={language code}`](#-lnlanguage-code)
+    - [`midi={1|2|3|4}`](#midi1234)
+    - [`mirror={0|1|2|3}`](#mirror0123)
+    - [`noaudioprocessing`](#noaudioprocessing)
+    - [`nocursor`](#nocursor)
+    - [`obsoff`](#obsoff)
+    - [`password[=some-password]`](#passwordsome-password)
+    - [`portrait`](#portrait)
+    - [`queue`](#queue)
+    - [`relay`](#relay)
+    - [`remote={someSharedPasscode}`](#remotesomesharedpasscode)
+    - [`room={value}`](#roomvalue)
+    - [`showlabels[=skype|ninjablue|toprounded|fire|teams|zoom]`](#showlabelsskypeninjabluetoproundedfireteamszoom)
+    - [`stats`](#stats)
+    - [`stereo={0|1|2|3|4}`](#stereo01234)
+    - [`sticky`](#sticky)
+    - [`style={0|1|2}`](#style012)
+    - [`transparent`](#transparent)
+  - [Source-side options](#source-side-options)
+    - [`aec={0|1}`](#aec01)
+    - [`audiodevice={0|1|a_string_name}`](#audiodevice01a_string_name)
+    - [`autogain={1|0}`](#autogain10)
+    - [`autostart`](#autostart)
+    - [`compressor`](#compressor)
+    - [`denoise={1|0}`](#denoise10)
+    - [`push={value}`](#pushvalue)
+    - [`secure`](#secure)
+    - [`height={value}`](#heightvalue)
+    - [`width={value}`](#widthvalue)
+    - [`framerate={frame rate}`](#framerateframe-rate)
+    - [`quality={0|1|2}`](#quality012)
+    - [`videodevice={0|1|a string_name}`](#videodevice01a-string_name)
+    - [`device={0|1|string_name}`](#device01string_name)
+    - [`mute`](#mute)
+    - [`preview`](#preview)
+    - [`nopreview`](#nopreview)
+    - [`nosettings`](#nosettings)
+    - [`ssb`](#ssb)
+    - [`hands`](#hands)
+    - [`order={integer}`](#orderinteger)
+    - [`record={value}`](#recordvalue)
+    - [`gain={integer}`](#gaininteger)
+    - [`limiter`](#limiter)
+    - [`equalizer `](#equalizer-)
+    - [`forceios`](#forceios)
+    - [`webcam`](#webcam)
+    - [`screenshare`](#screenshare)
+    - [`screenshareid={id}`](#screenshareidid)
+    - [`fileshare`](#fileshare)
+    - [`roombitrate={bitrate in kbps}`](#roombitratebitrate-in-kbps)
+    - [`maxbitrate={bitrate in kbps}`](#maxbitratebitrate-in-kbps)
+    - [`maxviewers={value}`](#maxviewersvalue)
+    - [`transcribe={en-US}`](#transcribeen-us)
+    - [`sensor={value}`](#sensorvalue)
+  - [Viewer's (OBS Link) options](#viewers-obs-link-options)
+    - [<a name="view"></a> `view[=value1,value2,value3,...,valueN]`](#-viewvalue1value2value3valuen)
+    - [<a name="exclude"></a> `exclude=[value1,value2,value3,...,valueN]`](#-excludevalue1value2value3valuen)
+    - [<a name="codec"></a> `codec={vp8|vp9|h264|av1}`](#-codecvp8vp9h264av1)
+    - [<a name="bitrate"></a> `bitrate={bitrate in kbps}`](#-bitratebitrate-in-kbps)
+    - [<a name="audiobitrate"></a> `audiobitrate={bitrate in kbps}`](#-audiobitratebitrate-in-kbps)
+    - [<a name="controlroombitrate"></a> `controlroombitrate={bitrate in kbps}`](#-controlroombitratebitrate-in-kbps)
+    - [<a name="maxptime"></a> `maxptime={60}`](#-maxptime60)
+    - [<a name="minptime"></a> `minptime={10}`](#-minptime10)
+    - [<a name="ptime"></a> `ptime={Integer}`](#-ptimeinteger)
+    - [<a name="samplerate"></a> `samplerate={Integer}`](#-samplerateinteger)
+    - [`enhance`](#enhance)
+    - [<a href="maxpublishers"></a> `maxpublishers={int}`](#-maxpublishersint)
+    - [<a name="totalroombitrate"></a> `totalroombitrate={bitrate in kbps}`](#-totalroombitratebitrate-in-kbps)
+    - [`mono`](#mono)
+    - [`vbr`](#vbr)
+    - [<a name="noaudio"></a> `noaudio={xxx,yyy}`](#-noaudioxxxyyy)
+    - [<a name="novideo"></a> `novideo={xxx,yyy}`](#-novideoxxxyyy)
+    - [<a name="broadcast"></a> `broadcast={xxx}`](#-broadcastxxx)
+    - [<a name="buffer"></a> `buffer={video and audio buffer in milliseconds}`](#-buffervideo-and-audio-buffer-in-milliseconds)
+    - [<a name="sync"></a> `sync={added audio delay to add in milliseconds}`](#-syncadded-audio-delay-to-add-in-milliseconds)
+    - [<a name="scale"></a> `scale={0..100}`](#-scale0100)
+    - [`optimize`= {a bitrate in kbps}](#optimize-a-bitrate-in-kbps)
+    - [`streamlabs`](#streamlabs)
+    - [<a name="obsfix"></a> `obsfix={some-positive-integer|off}`](#-obsfixsome-positive-integeroff)
+    - [<a name="keyframerate"></a> `keyframerate={some integer in milliseconds}`](#-keyframeratesome-integer-in-milliseconds)
+    - [<a name="director"></a> `director={room name}`](#-directorroom-name)
+    - [<a name="rooms"></a> `rooms=[room1,room2,...]`](#-roomsroom1room2)
+    - [<a name="turn"></a> `turn={ false | off | username;password;turnserveraddress}`](#-turn-false--off--usernamepasswordturnserveraddress)
+    - [<a name="scene"></a> `scene={value}`](#-scenevalue)
+    - [`hidemenu`](#hidemenu)
+    - [<a name="sink"></a> `sink={sink device ID}`](#-sinksink-device-id)
+    - [<a name="outputdevice"></a> `outputdevice={label}`](#-outputdevicelabel)
+    - [<a name="channels"></a> `channels={value}`](#-channelsvalue)
+    - [<a name="channeloffset"></a> `channeloffset={value}`](#-channeloffsetvalue)
+    - [<a name="cc"></a> `cc`](#-cc)
+    - [<a name="fontsize"></a> `fontsize={value}`](#-fontsizevalue)
+  - [Director-specific options](#director-specific-options)
+    - [`scenes`](#scenes)
+    - [`channels`](#channels)
+    - [<a name="rooms"></a> `rooms={ROOM1,ROOM6,ROOM3,ROOMX}`](#-roomsroom1room6room3roomx)
 
 # Overview
 
@@ -55,122 +156,56 @@ Please report any info that is out of date or incorrect; I do try to keep it up-
 
 These options apply for both viewers or publishers of a stream.
 
-### <a name="room"></a> `room={value}`
+### <a name="chroma"></a> `chroma={F0F or FF00FF}`
+
+Sets the background for the website to a particular hex color.
+
+* This is useful for the Electron Capture app, as you can then Chroma-key out the picked color
+* Do not include the `#` chracter with the hex value
+* Can be 3 or 6 characters in length, `0` to `F`, in RGB or RRGGBB format.
+
+### `cleandirector`
+
+Hides the invite URL options in the Director's room, allowing for a cleaner looking interface. Useful if using IFRAMES I maybe.
+
+### `cleanish`
+
+Same as `&clean`, except it still shows the play button that allows handling gesture requirements in chrome.
+
+### `cleanoutput`
 
 * Aliases:
-    * `roomid`
-    * `r`
+    * `clean`
 
-Sets a room id for the session to join.
+Hides many of the UI elements and pop-ups that may cause unwanted visual elements not desired in a high-stakes live stream.
 
-* Rooms broadcast to all participants who has joined and chat messages
-* Rooms are complemented by the &director={value} function. Directors can have oversight of a room
-* Rooms limit the viewing bitrate that guests of a room can request. OBS does not have these viewing limits though.
-* Rooms have no forced limit on the number of guests allowed, but practically 10 is about the limit I'd recommend.
-* &showonly=xxx and &roombitrate=0 can be used to help increase the capacity of rooms to 30 or more.
-* An alternative to a &room is a _faux-room_, which can be done with: _?push=aaa&view=bbb,ccc,ddd_
+### `flip`
 
-### <a name="password"></a> `password[=some-password]`
+Inverts the video so it is upside down.
+
+### `hideheader`
 
 * Aliases:
-    * `pass`
-    * `pw`
+    * `noheader`
 
-Sets a password to view a stream or to join a room.
+Hides just the top header-bar. This could be useful for hiding OBSN branding, making videos a bit larger at times, or for IFRAME use-case applications.
 
-* If no password value is provided via the URL parameter, the system will prompt for one when connecting
-* You will want to add the password value to the URL if loading it into OBS
-* No error is provided if the password fails or is incorrect; it will just not work
-* Passwords apply to both Stream IDs and Room IDs.
-* Please use alphanumeric-characters only; spaces or other characters may cause the mechanism to fail.
-* Passwords are CASE-SENSITIVE; mobile users should watch-out for auto-capitalization when entering them.
-* Adding `&hash=HASH_VALUE` will act as if `&password` as added
+### <a name="icefilter"></a> `icefilter={some word, such as: tcp, udp, or host}`
 
-### <a name="stereo"></a> `stereo={0|1|2|3|4}`
+Filters out ICE candidates that do not include the specified word in the candidate string.
 
-* Aliases:
-    * `s`
-    * `proaudio`
-* Defaults to either 3 or 1, depending on if a room guest or not.
+* Added for advanced use-cases and testing purposes
 
-Sets the audio mode to stereo and changes default audio settings to improve audio quality. 
+### <a name="label"></a> `label[=somename]`
 
-* `0` will try to down-mix your mic to mono. Does not enable any pro-audio settings.
-* `1` enables it for both push and view (if used on both links).
-* `2` enables it just for viewing requests and not publishing requests.
-* `3` enables it for just publishing requests and not viewing requests.
-* `4` enables 5.1-multichannel audio support (Experimental and may require a Chrome flag to be set).
+Sets a label.
 
-* With some browsers the viewer AND the listener of a stream both need to enable Stereo for two-channel audio to function. Not all though; some just need the viewer to enable it.
-* This is generally for advanced users who understand the consequences of enabling this.
-* Enabling this could reduce your audio mic level to be quite low, and it can also introduce audio-feedback if in a group call without headphones.
-* You can customize things further using &aec, &ag, &dn, &ab and &mono.
+* Uses the label in OBS Studio if dragging the link into OBS Studio
+* Will change the name of the Browser tab to the Label specified
+* Show up in the Connection debug Stats window
+* It might have a use in labeling people who join a video group chat in the future
+* If left blank, it will prompt the user for a Display Name on load.    
 
-* If `stereo=1` is enabled:
-  * It disables all audio enhancements and effects when publishing.
-  * Turns off audio normalization or auto-gain (default it is on) when publishing
-  * Turns off noise-cancellation (default it is on) when publishing
-  * Turns off echo-cancellation (default it is on) when publishing
-  * Enables higher audio bitrate playback (up to 256-kbps) when listening (viewing)
-
-* If the parameter is used, but left without a value, it is treated as a special case (either 1 or 3). Please see follow link for more info: https://docs.google.com/spreadsheets/d/1onfIh1hNR1Gh_mthkhmezzWNUMYKMGKPrwx7T428_hc/edit?usp=sharing
-
-### `noaudioprocessing`
-
-* Aliases:
-    * `noap`
-
-Disables all audio-processing pipelines
-
-* This will disable the audio processing pipelines of both inbound and outbound audio
-* This can help reduce audio distortion, echo-cancellation issues, and other audio problems, especially if your CPU is overloaded
-* Disabling audio processing will disable many features, such as audio-visualizers and loudness API functions.
-* The ability to remotely mute a guest as a director (along with &gain=0) will not work if audio processing is disabled.
-
-### `obsoff`
-
-* Aliases:
-    * `oo`
-
-Disable the tally light effects; can be applied to both viewer or publisher.
-
-* "tally lights" are represented as a glowing red border around videos. When the light is on, the video is considered "VISIBLE" within OBS Studio. This is based on whether OBS Studio tells OBS.Ninja if a video is active or not.
-* Videos on first-load in OBS, even if visible in OBS, don't glow red; it requires an initial visibility change to trigger it.
-
-### <a name="remote"></a> `remote={someSharedPasscode}`
-
-* Aliases:
-    * `rem`
-
-Allows remote operation of the zoom feature on Android devices.
-
-* Android devices only
-* Must be enabled by both the sender and viewer with identical passcodes in order to work.  This is a security precaution
-* Use the mouse wheel over the video you wish to zoom in or out of
-* Remote focus MAY also work as well by holding CTRL (or Command) while using the mouse wheel
-* https://obs.ninja/supports will show whether your browser and default camera supports focus/zoom.
-* If you are the one publishing with an Android device, you can hold the screen down and move your finger up or down to zoom in and out.
-* The main director of a room can remotely change focus/zoom of a participant without needing the &remote command
-
-### `relay`
-
-* Aliases:
-    * `private`,
-    * `privacy`
-
-Forces [TURN](https://en.wikipedia.org/wiki/Traversal_Using_Relays_around_NAT) relay server into use.
-
-* Forcing relay mode is provided for testing and emergency purposes
-* Using the relay mode Will increase latency; sometimes by a lot. 
-* Alternatives to relay mode include:
-  * Using wired Ethernet instead of Wi-Fi will also reduce packet loss.
-  * A VPN service, like Speedify, will likely be better than using a TURN server.
-* Uses of relay mode include:
-  * Can potentially reduce packet loss with some guests on bad connections
-  * Has the advantage of hiding your IP address from peers.
-* You can [deploy your own TURN server](https://github.com/steveseguin/obsninja/blob/master/turnserver.md) if intending to use this feature a lot.
-* Please feel free to donate to OBS.Ninja to help support the provided TURN servers.
-* Current TURN servers are deployed in North America and Germany. TCP/UDP on port 443.
 
 ### <a name="ln"></a> `ln={language code}`
 
@@ -187,141 +222,6 @@ Sets the language specific interface
 
 You can [contribute new or update existing translations](https://github.com/steveseguin/obsninja/tree/master/translations).
 
-### <a name="icefilter"></a> `icefilter={some word, such as: tcp, udp, or host}`
-
-Filters out ICE candidates that do not include the specified word in the candidate string.
-
-* Added for advanced use-cases and testing purposes
-
-### `nocursor`
-
-Hides the mouse cursor over videos at a CSS level; useful for Electron Capture window capturing purposes.
-
-* This is does not hide the mouse cursor for Chrome-based screen capture, as Chrome does not yet support that
-* This feature is designed for hiding the mouse when using the [Electron Capture](https://github.com/steveseguin/electroncapture) app, to avoid mousing over the capture area by accident.
-* Works better in Windows than on macOS, due to OS-level limitations
-
-### `cleanoutput`
-
-* Aliases:
-    * `clean`
-
-Hides many of the UI elements and pop-ups that may cause unwanted visual elements not desired in a high-stakes live stream.
-
-### `cleanish`
-
-Same as `&clean`, except it still shows the play button that allows handling gesture requirements in chrome.
-
-### `cleandirector`
-
-Hides the invite URL options in the Director's room, allowing for a cleaner looking interface. Useful if using IFRAMES I maybe.
-
-### `stats`
-
-Shows the connection/media stats window by default, without any interaction.
-
-* On mobile, you can just rapidly touch the display to trigger the stats window instead
-* On desktop, you can hold CTRL (or CMD) and Left-Click a video to get it's stats
-* The `stats` URL parameter is for those like VMix users who might not be able to interact with the browser source.
-
-### `transparent`
-
-Makes the background for the website transparent using CSS.
-
-* This is useful for embedding OBS.Ninja as an [IFRAME](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/iframe)
-* This will not be helpful with the Electron Capture app
-* This is not needed for OBS if using default OBS CSS stylesheet:
-
-```css
-body {
-    background-color: rgba(0, 0, 0, 0);
-    margin: 0px auto;
-    overflow: hidden;
-}
-```
-
-### <a name="chroma"></a> `chroma={F0F or FF00FF}`
-
-Sets the background for the website to a particular hex color.
-
-* This is useful for the Electron Capture app, as you can then Chroma-key out the picked color
-* Do not include the `#` chracter with the hex value
-* Can be 3 or 6 characters in length, `0` to `F`, in RGB or RRGGBB format.
-
-### <a name="style"></a> `style={0|1|2}`
-
-Styles lets you select how media elements are displayed in OBS and for guests; audio-only elements in particular.
-
-* `style=1`, I think?, hides audio-only video elements from appearing. By default, they do not show in OBS already.
-* `style=2` replaces audio-only elements with a visual waveform of the audio.
-* Styles are experimental and will undergo change, tweaks, and likely there are more to come.
-
-### `hideheader`
-
-* Aliases:
-    * `noheader`
-
-Hides just the top header-bar. This could be useful for hiding OBSN branding, making videos a bit larger at times, or for IFRAME use-case applications.
-
-### <a name="label"></a> `label[=somename]`
-
-Sets a label.
-
-* Uses the label in OBS Studio if dragging the link into OBS Studio
-* Will change the name of the Browser tab to the Label specified
-* Show up in the Connection debug Stats window
-* It might have a use in labeling people who join a video group chat in the future
-* If left blank, it will prompt the user for a Display Name on load.
-
-### <a name="showlabels"></a> `showlabels[=skype|ninjablue|toprounded|fire|teams|zoom]`
-
-* Aliases:
-    * `showlabel`, `sl`
-
-Display labels as a video overlay.
-
-* Font-size of labels will adjust slightly based on the window size
-* Underscores "_" used in label values will be replaced by spaces, allowing for word separation.
-* CSS of the styles can be set via the OBS browser source stylesheet window. The CSS class name you can customize is called "video-label"
-* There are some "preset" styles you can use by passing skype, ninjablue, toprounded, fire, teams, OR zoom as a value.
-* If no preset is passed, a default generic style is used.
-
-### <a name="mirror"></a> `mirror={0|1|2|3}`
-
-Inverts the video so it is the mirror reflection.
-
-* If `0`, then no mirroring takes place.
-* If no parameter is added, preview video is mirrored only (excluding rear cameras and OBS Virtualcam/NDI)
-* If `1`, inverts the default. Local previews are not mirrored, but guests are mirrored.
-* If `2`, then mirroring is forced for all videos.
-* If `3`, is the same as default, except the entire website is mirrored, including text (useful for teleprompters?)
-
-* Mirroring does not work if using the browser's native video full-screen button. ( Use [`&effects=2`](#effects) instead for this use case) <br/>
-* Try F11 or the Electron Capture app (right-click &rarr; Fullscreen) to hide the browser menu instead.<br/>
-
-### `flip`
-
-Inverts the video so it is upside down.
-
-### `sticky`
-
-Allows a user to save and then later restore their streaming session settings via the use of web Cookies.
-
-### <a name="queue"></a> `queue`
-
-Add this to both the director URL and the guest URL.
-Such as, https://obs.ninja?director=xxxx&queue and https://obs.ninja/?room=xxxx&queue
-
-There will be a new button added to the director's view, which when pressed, loads a guest into the director's room. The guest will be able to see the director and only the director then. The director can add more guests this way, kicking out those they don't want, and continue to cycle thru the queue of guests as they join the room. The director can then Transfer the guest(s) to another room, and when transferred, the guests are no longer considered in 'a queue' and will be able to see everyone in that new room, and vice versa.
-
-### `portrait`
-
-* Aliases:
-    * `916 `
-    * `vertical`
-
-Optimize the auto-mixer to work with video streams that are in portrait mode (versus landscape).
-
 ### `midi={1|2|3|4}`
 
 Global hotkey support via MIDI input. This is experimental and is liable to be changed/tweaked in future versions. The four different options allow shortcuts to different functions to be used, these are currently described under the v16 release notes:
@@ -334,25 +234,329 @@ https://www.youtube.com/watch?v=uidN3bLLiVk
 
 https://www.youtube.com/watch?v=mdAzAZo65Mc
  
+### `mirror={0|1|2|3}`
+Inverts the video so it is the mirror reflection.
+
+Options:
+  * If no value is provided, preview video is mirrored only (excluding rear cameras and OBS Virtualcam/NDI)
+  * `0` - No mirroring.
+  * `1` - Inverts the default. Local previews are not mirrored, but guests are mirrored.
+  * `2` - Mirroring is forced for all videos.
+  * `3` - Same as default, except the entire website is mirrored, including text - useful for teleprompters.
+
+Mirroring does not work if using the browser's native video full-screen button. ( Use [`&effects=2`](#effects) instead for this use case)  
+Try F11 or the Electron Capture app (right-click &rarr; Fullscreen) to hide the browser menu instead.  
+
+### `noaudioprocessing`
+Disables all audio-processing pipelines
+
+* Aliases:
+    * `noap`
+
+Disables the audio processing pipelines of both inbound and outbound audio.  
+Can help reduce audio distortion, echo-cancellation issues, and other audio problems, especially if your CPU is overloaded.  
+⚠️ __Warning:__ Disabling audio processing will disable many features, such as audio-visualizers and loudness API functions.  
+⚠️ __Warning:__ The ability to remotely mute a guest as a director (along with &gain=0) will not work if audio processing is disabled.
+
+
+### `nocursor`
+Hides the mouse cursor over videos at a CSS level; useful for Electron Capture window capturing purposes.
+
+This does not hide the mouse cursor for Chrome-based screen capture, as Chrome does not yet support that.  
+This feature is designed for hiding the mouse when using the [Electron Capture](https://github.com/steveseguin/electroncapture) app, to avoid mousing over the capture area by accident.  
+Works better in Windows than on macOS, due to OS-level limitations.  
+
+
+### `obsoff`
+Disable the tally light effects; can be applied to both viewer or publisher.
+
+* Aliases:
+    * `oo`
+
+Ttally lights are represented as a glowing red border around videos. When the light is on, the video is considered "VISIBLE" within OBS Studio. This is based on whether OBS Studio tells OBS.Ninja if a video is active or not.  
+Videos on first-load in OBS, even if visible in OBS, don't glow red; it requires an initial visibility change to trigger it.  
+
+
+### `password[=some-password]`
+Sets a password to view a stream or to join a room.
+
+* Aliases:
+    * `pass`
+    * `pw`
+
+⚠️ __WARNING:__ No error is provided if the password fails or is incorrect; it will just not work.
+
+If no password value is provided via the URL parameter, the system will prompt for one when connecting.  
+You will want to add the password value to the URL if loading it into OBS.  
+Passwords apply to both Stream IDs and Room IDs.  
+Please use alphanumeric-characters only; spaces or other characters may cause the mechanism to fail.  
+Passwords are CASE-SENSITIVE; mobile users should watch-out for auto-capitalization when entering them.  
+Adding `&hash=HASH_VALUE` will act as if `&password` as added.  
+
+
+### `portrait`
+Optimize for vertical video.
+
+* Aliases:
+    * `916 `
+    * `vertical`
+
+Optimize the auto-mixer to work with video streams that are in portrait mode (versus landscape).
+
+
+### `queue`
+
+Add this to both the director URL and the guest URL.
+
+Example director link:
+````
+https://obs.ninja?director=xxxx&queue
+````
+Corresponding room link:
+````
+https://obs.ninja/?room=xxxx&queue
+````
+
+There will be a new button added to the director's view, which when pressed, loads a guest into the director's room. The guest will be able to see the director and only the director then.  
+The director can add more guests this way, kicking out those they don't want, and continue to cycle thru the queue of guests as they join the room.  
+The director can then Transfer the guest(s) to another room, and when transferred, the guests are no longer considered in 'a queue' and will be able to see everyone in that new room, and vice versa.
+
+
+### `relay`
+Forces [TURN](https://en.wikipedia.org/wiki/Traversal_Using_Relays_around_NAT) relay server into use.
+
+* Aliases:
+    * `private`,
+    * `privacy`
+
+⚠️ __WARNING:__ This costs real money to keep going. Please do not abuse the TURN server.
+
+Forcing relay mode is provided for testing and emergency purposes.
+It will increase latency; sometimes by a lot.  
+
+Alternatives to relay mode include:
+  * Using wired Ethernet instead of Wi-Fi will also reduce packet loss.
+  * A VPN service, like Speedify, will likely be better than using a TURN server.
+
+Uses of relay mode include:
+  * Can potentially reduce packet loss with some guests on bad connections
+  * Has the advantage of hiding your IP address from peers.
+
+You can [deploy your own TURN server](https://github.com/steveseguin/obsninja/blob/master/turnserver.md) if intending to use this feature a lot.
+
+Please feel free to donate to OBS.Ninja to help support the provided TURN servers.  
+Current TURN servers are deployed in North America and Germany.  
+TCP/UDP on port 443.
+
+### `remote={someSharedPasscode}`
+Allows remote operation of the zoom and focus features on Android devices.
+
+* Aliases:
+    * `rem`
+
+Android devices only.
+Must be enabled by both the sender and viewer with identical passcodes in order to work.  This is a security precaution.  
+Use the mouse wheel over the video you wish to zoom in or out of.  
+Remote focus MAY also work as well by holding CTRL (or Command) while using the mouse wheel.  
+https://obs.ninja/supports will show whether your browser and default camera supports focus/zoom.  
+If you are the one publishing with an Android device, you can hold the screen down and move your finger up or down to zoom in and out.  
+The main director of a room can remotely change focus/zoom of a participant without needing the &remote command.
+
+
+### `room={value}`
+Sets a room id for the session to join.
+
+* Aliases:
+    * `roomid`
+    * `r`
+
+
+* Rooms broadcast to all participants who has joined and chat messages
+* Rooms are complemented by the &director={value} function. Directors can have oversight of a room
+* Rooms limit the viewing bitrate that guests of a room can request. OBS does not have these viewing limits though.
+* Rooms have no forced limit on the number of guests allowed, but practically 10 is about the limit I'd recommend.
+* &showonly=xxx and &roombitrate=0 can be used to help increase the capacity of rooms to 30 or more.
+* An alternative to a &room is a _faux-room_, which can be done with: _?push=aaa&view=bbb,ccc,ddd_
+
+
+### `showlabels[=skype|ninjablue|toprounded|fire|teams|zoom]`
+Display labels as a video overlay.
+
+* Aliases:
+    * `showlabel`
+    * `sl`
+
+* Options:
+  * `skype`
+  * `ninjablue`
+  * `toprounded`
+  * `fire`
+  * `teams`
+  * `zoom`
+
+Font-size of labels will adjust slightly based on the window size.  
+Underscores "_" used in label values will be replaced by spaces, allowing for word separation.  
+CSS of the styles can be set via the OBS browser source stylesheet window. The CSS class name you can customize is called "video-label".  
+There are some "preset" styles you can use by passing skype, ninjablue, toprounded, fire, teams, OR zoom as a value.  
+If no preset is passed, a default generic style is used.
+
+
+### `stats`
+Shows the connection/media stats window by default.
+
+On mobile, you can just rapidly touch the display to trigger the stats window instead.  
+On desktop, you can hold CTRL (or CMD) and Left-Click a video to get it's stats.  
+The `stats` URL parameter is for those like VMix users who might not be able to interact with the browser source.
+
+
+### `stereo={0|1|2|3|4}`
+Sets the audio mode to stereo and changes default audio settings to improve audio quality. 
+
+* Aliases:
+    * `s`
+    * `proaudio`
+
+* Options:
+  * `0` will try to down-mix your mic to mono. Does not enable any pro-audio settings.
+  * `1` enables it for both push and view (if used on both links).
+  * `2` enables it just for viewing requests and not publishing requests.
+  * `3` enables it for just publishing requests and not viewing requests.
+  * `4` enables 5.1-multichannel audio support (Experimental and may require a Chrome flag to be set).
+
+Defaults to either 3 or 1, depending on if a room guest or not.
+
+* With some browsers the viewer AND the listener of a stream both need to enable Stereo for two-channel audio to function. Not all though; some just need the viewer to enable it.
+* This is generally for advanced users who understand the consequences of enabling this.
+* Enabling this could reduce your audio mic level to be quite low, and it can also introduce audio-feedback if in a group call without headphones.
+* You can customize things further using &aec, &ag, &dn, &ab and &mono.
+
+* If `stereo=1` is enabled:
+  * It disables all audio enhancements and effects when publishing.
+  * Turns off audio normalization or auto-gain (default it is on) when publishing
+  * Turns off noise-cancellation (default it is on) when publishing
+  * Turns off echo-cancellation (default it is on) when publishing
+  * Enables higher audio bitrate playback (up to 256-kbps) when listening (viewing)
+
+* If the parameter is used, but left without a value, it is treated as a special case (either 1 or 3). Please see follow link for more info: https://docs.google.com/spreadsheets/d/1onfIh1hNR1Gh_mthkhmezzWNUMYKMGKPrwx7T428_hc/edit?usp=sharing
+
+
+### `sticky`
+
+Allows a user to save and then later restore their streaming session settings via the use of web Cookies.
+
+
+### `style={0|1|2}`
+
+Styles lets you select how media elements are displayed in OBS and for guests; audio-only elements in particular.
+
+* Options:
+  * `1` - hides audio-only video elements from appearing. By default, they do not show in OBS already.
+  * `2` - replaces audio-only elements with a visual waveform of the audio.
+
+ Styles are experimental and will undergo change, tweaks, and likely there are more to come.
+
+
+### `transparent`
+
+Makes the background for the website transparent using CSS.
+
+This is useful for embedding OBS.Ninja as an [IFRAME](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/iframe).  
+Not helpful with the Electron Capture app.  
+Not needed for OBS if using default OBS CSS stylesheet:  
+
+```css
+body {
+    background-color: rgba(0, 0, 0, 0);
+    margin: 0px auto;
+    overflow: hidden;
+}
+```
+
+
 ## Source-side options
 
 These options are what you'd add to the URL if *`push`ing* a stream, such as to the end of an iPhone invite URL.
 
-### <a name="push"></a> `push={value}`
+### `aec={0|1}`
+Automatic echo-cancellation is ON or OFF.  
+
+* Aliases:
+    * `ec`
+* Options:
+    * `0` - AEC Off
+    * `1` - AEC On
+
+May need to be disabled to use `stereo` on some older browsers
+
+
+### `audiodevice={0|1|a_string_name}`
+Pre-configures the selected audio device.
+
+* Aliases:
+    * `adevice`
+    * `ad`
+
+* Options:
+  * `0` - disable audio source automatically. No option to change it during setup is provided.
+  * `1` - auto-select the default audio. No option to change it will be allowed.
+  * `cable_output` - will match against "CABLE Output (VB-Audio Virtual Cable). Use any other string to match against other device names.
+  
+It can be changed after the connection has been established.  
+Useful for helping a remote guest skip-past the complex setup of their camera/audio.  
+You can pass a string name to auto-select an audio device that has a label containing that same string.  
+You can pass a device ID as well; see obs.ninja/devices to see the device IDs (specific to obs.ninja's domain)
+
+
+### `autogain={1|0}`
+Sets whether audio auto-normalization is ON or OFF.
+
+* Aliases:
+ * `ag`
+
+### `autostart`
+Auto starts when the camera/audio device is ready.
+
+* Aliases:
+    * `autojoin`
+    * `aj`
+    * `as`
+
+Useful for helping a remote guest skip-past the complex setup of their camera/audio.
+
+
+### `compressor`
+Applies a generic audio compressor to the local microphone.
+
+This will enable the audio processing pipeline.  
+A compressor can help reduce spikes in audio loudness.  
+The compressor is __off by default__.  
+
+
+### `denoise={1|0}`
+Turn audio noise reduction filter ON or OFF.
+
+* Aliases:
+    * `dn`
+
+* Options:
+    * `0` - Noise reduction filter OFF
+    * `1` - Noise reduction filter ON
+
+
+### `push={value}`
+The stream ID that you are publishing with will be the defined value.
 
 * Aliases:
     * `permaid`
 
-* If set, the stream ID that you are publishing with will be the defined value.
-* If the stream ID is already in active use, an error will be shown and the stream will not publish.
-* If the parameter is not provided, a randomly generated stream ID will be used instead.
-* This is a useful parameter if you wish to reuse an invite link or if you refresh the page often.
-* The value needs to be 1 to 24-characters long: aLphaNumEric-characters; case sensitive.
-* If left empty, the stream ID will default to a random one.
+If the stream ID is already in active use, an error will be shown and the stream will not publish.  
+If the parameter is not provided, a randomly generated stream ID will be used instead.  
+This is a useful parameter if you wish to reuse an invite link or if you refresh the page often.  
+The value needs to be 1 to 24-characters long: aLphaNumEric-characters; case sensitive.  
+If left empty, the stream ID will default to a random one.
 
 ### `secure`
-
-Adds additional security by disconnecting communication with the handshake server and providing verbose feedback.
+Disconnects communication with the handshake server as soon as possible and provides verbose feedback.
 
 Example usage:
 
@@ -360,23 +564,22 @@ Example usage:
 https://obs.ninja/?push=xxxxxxx&secure
 ```
 
-* The enhanced security parameter will auto-disconnects you from the handshake-server after the first peer connection is established (Publishers only are disconnected; not viewers). In effect, this makes it impossible for the server to request future handshakes from you, and hence no more future peer connections.
+* The enhanced security parameter will auto-disconnect you from the handshake-server after the first peer connection is established (Publishers only are disconnected; not viewers). In effect, this makes it impossible for the server to request future handshakes from you, and hence no more future peer connections.
 * The feature also makes the connection activity verbose, letting you know when someone starts watching your stream and when that viewer disconnects.
 * The security mode also limits the max number of viewers to just one viewer, and if they do disconnect, they cannot reconnect. No one can actually; you will have to re-setup via a page refresh to let someone try connecting again.
-* Until a password based system can be implemented, this solution should be sufficient for those concerned about security. While the system is pretty secure already, enhanced security should prevent someone from destroying a live stream due to accidentally screen sharing the streamID to the public.
+* This can help prevent someone from destroying a live stream due to accidentally screen sharing the streamID to the public.
 
-* The technical benefits of this include:
+The technical benefits of this include:  
   * The handshake server has no way of talking to the publisher after the stream starts. Fully decentralized once initialized.
   * The publisher cannot be spammed by "Watch Stream" requests if the invite link gets shared accidentally
   * The publisher can clearly see when someone has joined and when someone has disconnected
   * Increased security and privacy, with just some minor added inconveniences.
 
-### <a name="height"></a> `height={value}`
+### `height={value}`
+Sets the __maximum height__ of the video allowed in pixels.
 
 * Aliases:
     * `h`
-
-Sets the maximum height of the video allowed in pixels.
 
 * Actual height may be less based on bandwidth allowances
 * If the camera cannot support the height, it will fail.
@@ -386,124 +589,108 @@ Sets the maximum height of the video allowed in pixels.
 * https://webrtchacks.github.io/WebRTC-Camera-Resolution/ Is a tool to help you find the resolutions supported by your camera
 * You can use [`&scale=50`](#scale) also, as a viewer, to scale down a selected width/height to something more exact.
 
-### <a name="width"></a> `width={value}`
+### `width={value}`
+Sets the __maximum width__ of the video allowed in pixels.
+
 
 * Aliases:
     * `w`
 
-Sets the maximum width of the video allowed in pixels.
 
-* Actual width may be less based on bandwidth allowances
-* If the camera cannot support the width, it will fail
-* Limiting the width can force the camera to use higher frame rates
-* Limiting the width can reduce CPU load
+* Actual width may be less based on bandwidth allowances.
+* If the camera cannot support the width, it will fail.
+* Limiting the width can force the camera to use higher frame rates.
+* Limiting the width can reduce CPU load.
 
-### <a name="framerate"></a> `framerate={frame rate}`
+### `framerate={frame rate}`
+Sets the maximum frame rate of the video in frames per second.
 
 * Aliases:
     * `fps`
     * `fr`
 
-Sets the maximum frame rate of the video in frames per second.
+Actual frame rate could be less.  
+If the camera cannot support this frame rate, it will fail.  
+Limiting the frame rate can reduce the CPU load.  
+Limiting the frame rate can reduce bandwidth.  
 
-* Actual frame rate could be less
-* If the camera cannot support this frame rate, it will fail
-* Limiting the frame rate can reduce the CPU load
-* Limiting the frame rate can reduce bandwidth
-
-### <a name="quality"></a> `quality={0|1|2}`
+### `quality={0|1|2}`
+Less strict way to set quality.
 
 * Aliases:
     * `q`
 
-A single easy value that is less strict than resolution and bitrate.
+* Options:
+  * `0` is about 1080p60, depending on hardware
+  * `1` is about 720p60, depending on hardware
+  * `2` is about 360p30, depending on hardware
 
-* It presets the "quality" setting for a guest.
-* It is not "strict" and is less likely to give errors than explicit resolution requests:
-  * `0` tries to request about 1080p60, but may vary depending on hardware
-  * `1` is about 720p60, but may vary depending on hardware
-  * `2` is about 360p30, but may vary depending on hardware
+Presets the "quality" setting for a guest.  
+Not "strict" and is less likely to give errors than explicit resolution requests.  
 
-### <a name="videodevice"></a> `videodevice={0|1|a string_name}`
+### `videodevice={0|1|a string_name}`
+Pre-configures the selected video device.
 
 * Aliases:
     * `vdevice`
     * `vd`
 
-Pre-configures the selected video device.
+* Options:
+  * `1` - auto-select the default video camera. No option to change it will be allowed.
+  * `0` - disable the video camera automatically. No option to change it during setup is provided.
 
-* `1` will auto-select the default video camera. No option to change it will be allowed.
-* `0` will disable the video camera automatically. No option to change it during setup is provided.
-* It can be changed after the connection has been established though
-* Useful for helping a remote guest skip-past the complex setup of their camera/audio.
-* You can pass a string name to auto-select a video device that has a label containing that same string.
-* You can pass a device ID as well; see obs.ninja/devices to see the device IDs (specific to obs.ninja's domain)
+It can be changed after the connection has been established.  
+Useful for helping a remote guest skip-past the complex setup of their camera/audio.  
+You can pass a string name to auto-select a video device that has a label containing that same string.  
+You can pass a device ID as well; see obs.ninja/devices to see the device IDs (specific to obs.ninja's domain).  
 
-### <a name="audiodevice"></a> `audiodevice={0|1|a string_name}`
-
-* Aliases:
-    * `adevice`
-    * `ad`
-
-Pre-configures the selected audio device.
-
-* `1` will auto-select the default audio. No option to change it will be allowed.
-* `0` will disable audio source automatically. No option to change it during setup is provided.
-* It can be changed after the connection has been established though
-* Useful for helping a remote guest skip-past the complex setup of their camera/audio.
-* You can pass a string name to auto-select an audio device that has a label containing that same string.
-* You can pass a device ID as well; see obs.ninja/devices to see the device IDs (specific to obs.ninja's domain)
-
-### <a name="device"></a> `device={0|1|string_name}`
+### `device={0|1|string_name}`
 
 Same as [`&audiodevice`](#audiodevice) or [`&videodevice`](#videodevice), but applies to both.
 
 * If you set `&device=0`, you disable audio and video inputs, but chat is still available. Chat-only guests can access a group-room this way.
 
 ### `mute`
+Starts with the microphone muted by default.
 
 * Aliases:
     * `muted`
 
-Starts with the microphone muted by default.
-
 ### `preview`
+Forces the guest to have a self-preview, overriding [`&broadcast`](#-broadcastxxx).
 
 * Aliases:
     * `showpreview`
 
-Forces the guest to have a self-preview, even if the &broadcast is set.
-
 ### `nopreview`
+Disables the local self video preview.
 
 * Aliases:
     * `np`
 
-Disables the local self video preview.
-
-* If you don't want to see yourself when in a group chat, this will hide your video.
-* This flag will break iPad or iPhones; they will just send black video. You must have a preview if using those devices and wanting to publish.
+If you don't want to see yourself when in a group chat, this will hide your video.  
+⚠ _iOS users:_ This flag will break stuff; You must have a preview if using those devices and wanting to publish.  
 
 ### `nosettings`
+Disables the local settings button.
 
-Disables the local settings button. You won't be able to change video or audio feeds after initially selecting them. This prevents guests accidentally changing their webcam or microphone after entering a room.
+You won't be able to change video or audio feeds after initially selecting them. This prevents guests accidentally changing their webcam or microphone after entering a room.
 
 * Hides the screen-share button as well.
 
 ### `ssb`
+Forces the screen-share button to appear for guests.
 
-Forces the screen-share button to appear for guests, even if they are on an incompatible device or are using &nosettings.
+Even if they are on an incompatible device or are using `&nosettings`.
 
 ### `hands`
-
 Enables a "Raise Hand" button for guests.
 
 * If pressed, and the user is in a room, the room's director will get a notification that the user pressed the button
 * It will do nothing if the room does not have a director in it.
 * The director can dismiss the user's action
 
-### <a name="order"></a> `order={integer}`
-
+### `order={integer}`
 The order priority of a source video when added to the video mixer.
 
 * Default is 0 and the passed value needs to be an integer value.
@@ -512,7 +699,8 @@ The order priority of a source video when added to the video mixer.
 * If a video has a higher order value assigned to it, it will be drawn first in the order.
 * Order is Left to Right; Top to Bottom. 
 
-### `record`
+### `record={value}`
+Record functionality for guests.
 
 Adds a Record button to the control bar of guests that allows for video/audio recording of local feeds.
 
@@ -529,147 +717,103 @@ Adds a Record button to the control bar of guests that allows for video/audio re
 * It will automatically capture with Stereo audio and echo cancellation off, if available.
 * You can use https://obs.ninja/convert to convert from WebM file formats to opus or wav file formats, without transcoding and without downloads.
 
-### <a name="gain"></a> `gain={integer}`
-
+### `gain={integer}`
 Applies a gain multiplier (as a percentage) to the local microphone.
 
-* This will enable the audio processing pipeline.
-* This can be remotely controlled by the Director if in a room.
-* &gain=0 mutes the microphone so that only the Director can unmute it; the guest cannot unmute.
-* Only applies to the first audio-source selected by a guest, if there is more than one selected.
-* &gain=100 is full-volume and is the default
-* If audio processing is on, then this should be available by default for the director to remotely control.
+* Values:
+  * `0` - mutes the microphone so that only the Director can unmute it; the guest cannot unmute.
+  * `100` - full volume; default.
+  * Any other value
 
-### `compressor`
 
-Applies a generic audio compressor to the local microphone.
+⚠️ This will enable the audio processing pipeline.
 
-* This will enable the audio processing pipeline.
-* A compressor can help reduce spikes in audio loudness
-* The compressor is not on by default
+Can be remotely controlled by the Director if in a room.  
+Only applies to the first audio-source selected by a guest, if there is more than one selected.  
+If audio processing is on, then this should be available by default for the director to remotely control.
 
-### `limiter `
-
+### `limiter`
 Applies a generic audio limiter to the local microphone.
 
-* This will enable the audio processing pipeline.
-* A limiter is like an aggressive compressor.
-* It cannot be used along with the &compressor option.
-* The limiter is not on by default
+⚠️ This will enable the audio processing pipeline.
+A limiter is like an aggressive compressor.  
+It cannot be used along with the &compressor option.  
+The limiter is __off by default__.  
 
 ### `equalizer `
+Provides access to a generic audio equalizer that can be applied to the local microphone.
 
 * Aliases:
     * `eq`
 
-Provides access to a generic audio equalizer that can be applied to the local microphone.
+⚠️ This will enable the audio processing pipeline.
 
-* This will enable the audio processing pipeline.
-* If enabled, it can be accessed via the Settings page or the Director can remotely adjust it
-
-### `autostart`
-
-* Aliases:
-    * `autojoin`
-    * `aj`
-    * `as`
-
-Auto starts when the camera/audio device is ready.
-
-* Useful for helping a remote guest skip-past the complex setup of their camera/audio.
-
-### <a name="aec"></a> `aec={1|0}`
-
-* Aliases:
-    * `ec`
-
-Sets whether echo-cancellation is ON or OFF.
-
-* May need to be disabled to use Stereo on some older browsers
-
-### <a name="autogain"></a> `autogain={1|0}`
-
-* Aliases:
- * `ag`
-
-Sets whether audio auto-normalization is ON or OFF.
-
-### <a name="denoise"></a> `denoise={1|0}`
-
-* Aliases:
-    * `dn`
-
-Sets whether the audio noise reduction filter is ON or OFF.
+It can be accessed via the Settings page or the Director can remotely adjust it.
 
 ### `forceios`
-
 Forces iOS devices to publish video to this room guest.
 
-* By default, iOS devices do not publish video to other guests in a group room.
-* iOS devices can only publish THREE (3) video streams at any one time, before things explode.
+By default, iOS devices do not publish video to other guests in a group room.  
+They can only publish __THREE (3)__ video streams at any one time, before things explode.
 
 ### `webcam`
+Disables Screen-sharing as an option.
 
 * Aliases:
     * `wc`
 
-Disables Screen-sharing as an option.
-
-* Full-screens the Webcam selection window
+Full-screens the Webcam selection window
 
 ### `screenshare`
+Disables Webcam-sharing as an option.
+
 * Aliases
     * `ss`
 
-Disables Webcam-sharing as an option.
+Full-screens the Screenshare selection window
 
-* Full-screens the Screenshare selection window
-
-### <a name="screenshareid"></a> `screenshareid={id}`
+### `screenshareid={id}`
 * Aliases
     * `ssid`
 
-When screen sharing as a guest in a group room, the screen share will now create a second stream for the screen share, keeping your webcam also.
+When screen sharing as a guest in a group room, the screen share will now create a second stream for the screen share, keeping your webcam also.  
 This will preset the ID the screenshare will have.
 
 ### `fileshare`
+Allows the user to select a video or audio file as a source for streaming.
 
 * Aliases:
     * `fs`
 
-Allows the user to select a video or audio FILE as a source for streaming.
+The stream can be paused and scrubbed like a normal video/audio file.  
+It will auto-loop when it ends.  
+Supports audio-only files as well as common video formats. Depends on your browser.  
+If you mute the video, it will mute the video for all the viewers as well.   
+It is extremely simple in functionality and is only available when the URL is used.  
+The resolution used will be limited by the video's native resolution.  
+⚠️ The video will be transcoded for each connected guest!
 
-* The stream can be paused and scrubbed like a normal video/audio file.
-* It will auto-loop when it ends
-* Supports audio-only files as well as common video formats. Depends on your browser I guess.
-* If you mute the video, it will mute the video for all the viewers as well
-* It is extremely simple in functionality and is only available when the URL is used.
-* The resolution used will be limited by the video's native resolution.
-* The video will be transcoded for each connected guest
-
-### <a name="roombitrate"></a> `roombitrate={bitrate in kbps}`
-
+### `roombitrate={bitrate in kbps}`
 Limits any guest viewer in the group chat room from pulling the video stream at more than the specified bitrate value.
 
-* Does not impact what the director sees and does not limit the quality of what OBS has access to.
-* If set to `0`, then it disables access to your video for other guests in a group room.
-* This is like [`maxbitrate`](#maxbitrate), but `roombitrate` only applies to fellow group room guests.
-* Practically, a guest normally won't pull more than 1200-kbps and that's only if they click the HQ full-window button.
-* Set to 600-kbps, 200-kbps, or 80-kbps if the goal is to reduce CPU load. (2x, 3x, or 4x down-scaling is applied at those bitrate limits)
+Does not impact what the director sees and does not limit the quality of what OBS has access to.  
+If set to `0`, then it disables access to your video for other guests in a group room.  
+This is like [`maxbitrate`](#maxbitrate), but `roombitrate` only applies to fellow group room guests.  
+Practically, a guest normally won't pull more than 1200-kbps and that's only if they click the HQ full-window button.  
+Set to 600-kbps, 200-kbps, or 80-kbps if the goal is to reduce CPU load. (2x, 3x, or 4x down-scaling is applied at those bitrate limits)  
 
-### <a name="maxbitrate"></a> `maxbitrate={bitrate in kbps}`
+### `maxbitrate={bitrate in kbps}`
+Limits the max video bitrate out for this publisher, per stream out.
 
 * Aliases:
     * `maxvideobitrate`
     * `mvb`
 
-Limits the max video bitrate out for this publisher, per stream out.
+Not set by default.  
+Set to 600-kbps, 200-kbps, or 80-kbps if the goal is to reduce CPU load also. (2x, 3x, or 4x down-scaling is applied at those bitrate limits).  
+Useful if you are a director and you wish to prevent guests from pulling more than 500-kbps (LQ) or 1200-kbps (HQ) when in broadcast mode.  
 
-* Not set by default
-* Set to 600-kbps, 200-kbps, or 80-kbps if the goal is to reduce CPU load also. (2x, 3x, or 4x down-scaling is applied at those bitrate limits)
-* Useful if you are a director and you wish to prevent guests from pulling more than 500-kbps (LQ) or 1200-kbps (HQ) when in broadcast mode.
-
-### <a name="maxviewers"></a> `maxviewers={value}`
+### `maxviewers={value}`
 
 * Aliases:
     * `mv`
@@ -680,18 +824,28 @@ Limits the number of viewers allowed.
 * Useful to prevent publicly shared guest links from being crashed due to too many viewer requests
 
 
-### <a name="transcribe"></a> `transcribe={en-US}`
+### `transcribe={en-US}`
+Enables transcription and closed captioning.
 
 * Aliases:
-    * `trans`
+  * `trans`
+* Options:
+  * `en-US` for American English.
+  * `de-DE` for German.
+  * `pt-PT` for Portuguese.
+  * any other `xx-XX` style language code. (check [here](https://www.science.co.il/language/Locale-codes.php))
 
-Enables transcription and closed captioning. Uses default system mic as a source and cannot be muted.  
+ Uses default system mic as a source and cannot be muted.  
+
 ⚠️ **WARNING:** Does not work in Safari! ⚠️
 
+### `sensor={value}`
+Access device sensor data at `{value}` rate.
 
-### <a name="sensor"></a> `sensor={value}`
-
-Gyroscopic, accelerometer, magnetometer data can be pushed out. Enable with &sensor=30 (30hz). Results show up in the remote stats log or the remote IFRAME API. Useful for VR live streaming support, where you want to capture a smartphone's movement, as well as video.
+Gyroscopic, accelerometer, magnetometer data can be pushed out.  
+Enable with &sensor=30 (30hz).  
+Results show up in the remote stats log or the remote IFRAME API.  
+Useful for VR live streaming support, where you want to capture a smartphone's movement, as well as video.
 
 ## Viewer's (OBS Link) options
 
