@@ -75,7 +75,7 @@ ie:
 ## List of Hidden guests now appears by default
 - should list user's labels in a list, along with whether they are video-muted or not, etc. 
 - includes mic mute states and voice activity meters in the list
-- Isn't visible in scenes or when using &broadcast mode
+- Isn't visible by default in scenes, faux rooms, or when using &broadcast mode
 - &showlist=1 will force show it and &showlist=0 will force hide it
 - feedback welcomed
 
