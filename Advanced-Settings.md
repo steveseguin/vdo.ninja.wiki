@@ -216,8 +216,12 @@ Sets the language specific interface
 * Some additional languages available are:
   * Russian = `ru`
   * French = `fr`
+  * Japanese - `ja`
   * Portuguese - `pt`
+  * Spanish - `es`
   * Italian - `it`
+  * Turkish- `tr`
+  * Ukranian - `uk`
   * Less Verbose - blank
 
 You can [contribute new or update existing translations](https://github.com/steveseguin/obsninja/tree/master/translations).
