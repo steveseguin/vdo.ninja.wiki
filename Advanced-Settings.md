@@ -2,7 +2,7 @@
 
 <!--ts-->
 - [Overview](#overview)
-  - [<a name="urlparameters"></a>Passing parameters via the URL to achieve your desired stream settings](#passing-parameters-via-the-url-to-achieve-your-desired-stream-settings)
+  - [Passing parameters via the URL to achieve your desired stream settings](#passing-parameters-via-the-url-to-achieve-your-desired-stream-settings)
   - [Community created tools and aids](#community-created-tools-and-aids)
 - [List of parameters](#list-of-parameters)
   - [General options](#general-options)
@@ -126,7 +126,7 @@ The viewer (receiver) and the publisher (sender) each play their own role in det
 
 The following guide details the options, syntax, values, and general use of these available settings/parameters; organized into three sections.
 
-## <a name="urlparameters"></a>Passing parameters via the URL to achieve your desired stream settings
+## Passing parameters via the URL to achieve your desired stream settings
 
 You can customize the playback of videos by adding query string parameters to the OBS.Ninja URL links, along with many other aspects. OBS.Ninja is highly flexible in this regard, letting you achieve your desired outcome without needing to code and without additional software.
 
