@@ -203,6 +203,20 @@ https://obs.ninja/?css=https%3A%2F%2Fs10.fun%2Fmain.css
 
 You can use this tool to encode the URL you want to link to https://meyerweb.com/eric/tools/dencoder/
 
+### `effects={1|2|3|4}`
+Applies effects to the video/audio feeds.
+
+Options:
+* `1` - Face tracker
+* `2` - Mirror image
+* `3` - Blur background
+* `4` - Virtual greenscreen
+* `5` - Background replacement
+
+If no value is given, it shows a "Digital video effects" panel when setting up the devices.  
+Enable SIMD in chrome to get better performance.  
+Go to chrome://flags and enable `WebAssembly SIMD support`.
+
 ### `flip`
 Inverts the video so it is upside down.
 
