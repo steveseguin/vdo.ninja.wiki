@@ -867,7 +867,7 @@ A limiter is like an aggressive compressor.
 It cannot be used along with the &compressor option.  
 The limiter is __off by default__.  
 
-### `equalizer `
+### `equalizer`
 Provides access to a generic audio equalizer that can be applied to the local microphone.
 
 * Aliases:
@@ -876,6 +876,13 @@ Provides access to a generic audio equalizer that can be applied to the local mi
 ⚠️ This will enable the audio processing pipeline.
 
 It can be accessed via the Settings page or the Director can remotely adjust it.
+
+### `lowcut={hz}`
+Adds a low-cut filter
+
+Default cut off frequency is 100hz.
+
+⚠️ This will enable the audio processing pipeline.
 
 ### `forceios`
 Forces iOS devices to publish video to this room guest.
