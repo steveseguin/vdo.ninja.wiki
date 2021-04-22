@@ -10,6 +10,7 @@
     - [`cleandirector`](#cleandirector)
     - [`cleanish`](#cleanish)
     - [`cleanoutput`](#cleanoutput)
+    - [`css={url_encoded_string}`](#cssurl_encoded_string)
     - [`flip`](#flip)
     - [`hideheader`](#hideheader)
     - [`icefilter={tcp|udp|host}`](#icefiltertcpudphost)
@@ -113,9 +114,10 @@
     - [`cc`](#cc)
     - [`fontsize={value}`](#fontsizevalue)
   - [Director-specific options](#director-specific-options)
-    - [`scenes`](#scenes)
     - [`channels`](#channels)
+    - [`scenes`](#scenes)
     - [`rooms=[room1,room2,...]`](#roomsroom1room2)
+    - [`showdirector`](#showdirector)
 <!--te-->
 
 # Overview
@@ -185,6 +187,21 @@ Keeps the output as clean as possible from UI elements.
     * `clean`
 
 Hides many of the UI elements and pop-ups that may cause unwanted visual elements not desired in a high-stakes live stream.
+
+### `css={url_encoded_string}`
+Loads a custom CSS file.
+
+Link to a remotely hosted CSS style sheet via the URL.  
+You can stylize OBS.Ninja without needing to host anything more than a CSS file.  
+The page elements are not visible until the remote style sheet has been loaded.  
+
+URL has to be properly encoded, such as: 
+
+````
+https://obs.ninja/?css=https%3A%2F%2Fs10.fun%2Fmain.css
+````
+
+You can use this tool to encode the URL you want to link to https://meyerweb.com/eric/tools/dencoder/
 
 ### `flip`
 Inverts the video so it is upside down.
@@ -1287,6 +1304,17 @@ Let you set font-size of the closed captions [`show them with &cc`](#cc)
 
 ## Director-specific options
 
+### `channels`
+Shows buttons to let the director select which audio channel output a video will output to. 
+
+* Left and right is available for most users; channels 1 and 2
+* Up to 6-channels is possible, if your output device supports it.
+* On Windows, you might need to select 5.1 surround sound with your device in the Windows audio settings
+* On macOS, you might want to consider using SoundFlower, as it seems the most correct with its routing.
+
+(Update in v17: &channels is displayed by default now)
+
+
 ### `scenes`
 
 Will show a new set of buttons to let a director control what scene a guest video appears in.
@@ -1297,16 +1325,6 @@ Will show a new set of buttons to let a director control what scene a guest vide
 
 (Update in v17: &scenes is displayed by default now)
 
-### `channels`
-Shows buttons to let the director select which audio channel output a video will output to. 
-
-* Left and right is available for most users; channels 1 and 2
-* Up to 6-channels is possible, if your output device supports it.
-* On Windows, you might need to select 5.1 surround sound with your device in the Windows audio settings
-* On macOS, you might want to consider using SoundFlower, as it seems the most correct with its routing.
-
-(Update in v17: &channels are displayed by default now)
-
 ### `rooms=[room1,room2,...]`
 Quick director access to a list of rooms for transfering guests. 
 
@@ -1315,3 +1333,10 @@ Adds buttons to the directors control centre control bar for each room listed un
 Arming can be disabled by clicking the room name again.  
 If the current room is in the list it will be ignored.  
 If [`&cleanoutput`](#cleanoutput) is enabled, rooms parameter is ignored.  
+
+
+### `showdirector`
+Let's director perform alongside guests.
+
+As a director, you will now appear as a performer kind of like other performers.  
+Add/remove from scene, highlight, record, order, and the solo-link is easy to access.
