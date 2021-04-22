@@ -1,21 +1,25 @@
 **Table of contents**
 
-
+<!--ts-->
 - [Overview](#overview)
   - [<a name="urlparameters"></a>Passing parameters via the URL to achieve your desired stream settings](#passing-parameters-via-the-url-to-achieve-your-desired-stream-settings)
   - [Community created tools and aids](#community-created-tools-and-aids)
 - [List of parameters](#list-of-parameters)
   - [General options](#general-options)
-    - [<a name="chroma"></a> `chroma={F0F or FF00FF}`](#-chromaf0f-or-ff00ff)
+    - [`chroma={F0F|FF00FF}`](#chromaf0fff00ff)
     - [`cleandirector`](#cleandirector)
     - [`cleanish`](#cleanish)
     - [`cleanoutput`](#cleanoutput)
     - [`flip`](#flip)
     - [`hideheader`](#hideheader)
-    - [<a name="icefilter"></a> `icefilter={some word, such as: tcp, udp, or host}`](#-icefiltersome-word-such-as-tcp-udp-or-host)
-    - [<a name="label"></a> `label[=somename]`](#-labelsomename)
-    - [<a name="ln"></a> `ln={language code}`](#-lnlanguage-code)
+    - [`icefilter={tcp|udp|host}`](#icefiltertcpudphost)
+    - [`label[=somename]`](#labelsomename)
+    - [`ln={language code}`](#lnlanguage-code)
     - [`midi={1|2|3|4}`](#midi1234)
+      - [midi=1](#midi1)
+      - [midi=2](#midi2)
+      - [midi=3](#midi3)
+      - [midi=4](#midi4)
     - [`mirror={0|1|2|3}`](#mirror0123)
     - [`noaudioprocessing`](#noaudioprocessing)
     - [`nocursor`](#nocursor)
@@ -69,46 +73,50 @@
     - [`transcribe={en-US}`](#transcribeen-us)
     - [`sensor={value}`](#sensorvalue)
   - [Viewer's (OBS Link) options](#viewers-obs-link-options)
-    - [<a name="view"></a> `view[=value1,value2,value3,...,valueN]`](#-viewvalue1value2value3valuen)
-    - [<a name="exclude"></a> `exclude=[value1,value2,value3,...,valueN]`](#-excludevalue1value2value3valuen)
-    - [<a name="codec"></a> `codec={vp8|vp9|h264|av1}`](#-codecvp8vp9h264av1)
-    - [<a name="bitrate"></a> `bitrate={bitrate in kbps}`](#-bitratebitrate-in-kbps)
-    - [<a name="audiobitrate"></a> `audiobitrate={bitrate in kbps}`](#-audiobitratebitrate-in-kbps)
-    - [<a name="controlroombitrate"></a> `controlroombitrate={bitrate in kbps}`](#-controlroombitratebitrate-in-kbps)
-    - [<a name="maxptime"></a> `maxptime={60}`](#-maxptime60)
-    - [<a name="minptime"></a> `minptime={10}`](#-minptime10)
-    - [<a name="ptime"></a> `ptime={Integer}`](#-ptimeinteger)
-    - [<a name="samplerate"></a> `samplerate={Integer}`](#-samplerateinteger)
+    - [`view[=value1,value2,value3,...,valueN]`](#viewvalue1value2value3valuen)
+    - [`exclude=[value1,value2,value3,...,valueN]`](#excludevalue1value2value3valuen)
+    - [`codec={vp8|vp9|h264|av1}`](#codecvp8vp9h264av1)
+      - [H264](#h264)
+      - [VP8](#vp8)
+      - [VP9](#vp9)
+      - [AV1](#av1)
+    - [`bitrate={bitrate in kbps}`](#bitratebitrate-in-kbps)
+    - [`audiobitrate={bitrate in kbps}`](#audiobitratebitrate-in-kbps)
+    - [`controlroombitrate={bitrate in kbps}`](#controlroombitratebitrate-in-kbps)
+    - [`maxptime={60}`](#maxptime60)
+    - [`minptime={10}`](#minptime10)
+    - [`ptime={Integer}`](#ptimeinteger)
+    - [`samplerate={Integer}`](#samplerateinteger)
     - [`enhance`](#enhance)
-    - [<a href="maxpublishers"></a> `maxpublishers={int}`](#-maxpublishersint)
-    - [<a name="totalroombitrate"></a> `totalroombitrate={bitrate in kbps}`](#-totalroombitratebitrate-in-kbps)
+    - [`maxpublishers={int}`](#maxpublishersint)
+    - [`totalroombitrate={bitrate in kbps}`](#totalroombitratebitrate-in-kbps)
     - [`mono`](#mono)
     - [`vbr`](#vbr)
-    - [<a name="noaudio"></a> `noaudio={xxx,yyy}`](#-noaudioxxxyyy)
-    - [<a name="novideo"></a> `novideo={xxx,yyy}`](#-novideoxxxyyy)
-    - [<a name="broadcast"></a> `broadcast={xxx}`](#-broadcastxxx)
-    - [<a name="buffer"></a> `buffer={video and audio buffer in milliseconds}`](#-buffervideo-and-audio-buffer-in-milliseconds)
-    - [<a name="sync"></a> `sync={added audio delay to add in milliseconds}`](#-syncadded-audio-delay-to-add-in-milliseconds)
-    - [<a name="scale"></a> `scale={0..100}`](#-scale0100)
-    - [`optimize`= {a bitrate in kbps}](#optimize-a-bitrate-in-kbps)
+    - [`noaudio={xxx,yyy}`](#noaudioxxxyyy)
+    - [`novideo={xxx,yyy}`](#novideoxxxyyy)
+    - [`broadcast={xxx}`](#broadcastxxx)
+    - [`buffer={milliseconds}`](#buffermilliseconds)
+    - [`sync={milliseconds}`](#syncmilliseconds)
+    - [`scale={0..100}`](#scale0100)
+    - [`optimize`= {bitrate}](#optimize-bitrate)
     - [`streamlabs`](#streamlabs)
-    - [<a name="obsfix"></a> `obsfix={some-positive-integer|off}`](#-obsfixsome-positive-integeroff)
-    - [<a name="keyframerate"></a> `keyframerate={some integer in milliseconds}`](#-keyframeratesome-integer-in-milliseconds)
-    - [<a name="director"></a> `director={room name}`](#-directorroom-name)
-    - [<a name="rooms"></a> `rooms=[room1,room2,...]`](#-roomsroom1room2)
-    - [<a name="turn"></a> `turn={ false | off | username;password;turnserveraddress}`](#-turn-false--off--usernamepasswordturnserveraddress)
-    - [<a name="scene"></a> `scene={value}`](#-scenevalue)
+    - [`obsfix={some-positive-integer|off}`](#obsfixsome-positive-integeroff)
+    - [`keyframerate={milliseconds}`](#keyframeratemilliseconds)
+    - [`director={room_name}`](#directorroom_name)
+    - [`turn={ false | off | username;password;turnserveraddress}`](#turn-false--off--usernamepasswordturnserveraddress)
+    - [`scene={value}`](#scenevalue)
     - [`hidemenu`](#hidemenu)
-    - [<a name="sink"></a> `sink={sink device ID}`](#-sinksink-device-id)
-    - [<a name="outputdevice"></a> `outputdevice={label}`](#-outputdevicelabel)
-    - [<a name="channels"></a> `channels={value}`](#-channelsvalue)
-    - [<a name="channeloffset"></a> `channeloffset={value}`](#-channeloffsetvalue)
-    - [<a name="cc"></a> `cc`](#-cc)
-    - [<a name="fontsize"></a> `fontsize={value}`](#-fontsizevalue)
+    - [`sink={sink device ID}`](#sinksink-device-id)
+    - [`outputdevice={label}`](#outputdevicelabel)
+    - [`channels={value}`](#channelsvalue)
+    - [`channeloffset={value}`](#channeloffsetvalue)
+    - [`cc`](#cc)
+    - [`fontsize={value}`](#fontsizevalue)
   - [Director-specific options](#director-specific-options)
     - [`scenes`](#scenes)
     - [`channels`](#channels)
-    - [<a name="rooms"></a> `rooms={ROOM1,ROOM6,ROOM3,ROOMX}`](#-roomsroom1room6room3roomx)
+    - [`rooms=[room1,room2,...]`](#roomsroom1room2)
+<!--te-->
 
 # Overview
 
@@ -141,14 +149,13 @@ You might notice the stream ID values I'm using (ie: `aaa`, `bbb`, etc); these c
 To make up a valid stream ID of your own though, choose something with less than 31-characters of length and ensure it's AlpHaNuMerIc-only. A stream ID must also not already be in active use, else you will be provided with an error.
 
 ## Community created tools and aids
-
 - [Printable Cheat-Sheets](https://github.com/steveseguin/obsninja/blob/quickstart/README.md) with these options
 - [Wizard-style Link Generator](http://linkgen.obs.ninja/)
 - [Toggle-style Link Generator](https://invite.obs.ninja/)
 
 # List of parameters
 
-<big>The following options are for VERSION 14 of OBS.Ninja.</big>
+<big>The following options are for VERSION 17 of OBS.Ninja.</big>
 
 Please report any info that is out of date or incorrect; I do try to keep it up-to-date and accurate, but things slip now and then.
 
@@ -156,23 +163,23 @@ Please report any info that is out of date or incorrect; I do try to keep it up-
 
 These options apply for both viewers or publishers of a stream.
 
-### <a name="chroma"></a> `chroma={F0F or FF00FF}`
-
+### `chroma={F0F|FF00FF}`
 Sets the background for the website to a particular hex color.
 
-* This is useful for the Electron Capture app, as you can then Chroma-key out the picked color
-* Do not include the `#` chracter with the hex value
-* Can be 3 or 6 characters in length, `0` to `F`, in RGB or RRGGBB format.
+This is useful for the Electron Capture app, as you can then Chroma-key out the picked color.  
+Do not include the `#` chracter with the hex value.  
+Can be 3 or 6 characters in length, `0` to `F`, in RGB or RRGGBB format.  
 
 ### `cleandirector`
+Hides the invite URL options in the Director's room.
 
-Hides the invite URL options in the Director's room, allowing for a cleaner looking interface. Useful if using IFRAMES I maybe.
+Allows for a cleaner looking interface. Useful if using IFRAMES I maybe.
 
 ### `cleanish`
-
 Same as `&clean`, except it still shows the play button that allows handling gesture requirements in chrome.
 
 ### `cleanoutput`
+Keeps the output as clean as possible from UI elements.
 
 * Aliases:
     * `clean`
@@ -180,40 +187,36 @@ Same as `&clean`, except it still shows the play button that allows handling ges
 Hides many of the UI elements and pop-ups that may cause unwanted visual elements not desired in a high-stakes live stream.
 
 ### `flip`
-
 Inverts the video so it is upside down.
 
 ### `hideheader`
+Hides just the top header-bar. 
 
 * Aliases:
     * `noheader`
 
-Hides just the top header-bar. This could be useful for hiding OBSN branding, making videos a bit larger at times, or for IFRAME use-case applications.
+This could be useful for hiding OBSN branding, making videos a bit larger at times, or for IFRAME use-case applications.
 
-### <a name="icefilter"></a> `icefilter={some word, such as: tcp, udp, or host}`
-
+### `icefilter={tcp|udp|host}`
 Filters out ICE candidates that do not include the specified word in the candidate string.
 
-* Added for advanced use-cases and testing purposes
+Added for advanced use-cases and testing purposes
 
-### <a name="label"></a> `label[=somename]`
-
+### `label[=somename]`
 Sets a label.
 
-* Uses the label in OBS Studio if dragging the link into OBS Studio
-* Will change the name of the Browser tab to the Label specified
-* Show up in the Connection debug Stats window
-* It might have a use in labeling people who join a video group chat in the future
-* If left blank, it will prompt the user for a Display Name on load.    
+Uses the label in OBS Studio if dragging the link into OBS Studio.  
+Will change the name of the Browser tab to the Label specified.  
+Show up in the Connection debug Stats window.  
+If left blank, it will prompt the user for a Display Name on load.    
 
 
-### <a name="ln"></a> `ln={language code}`
-
-* Defaults to: `en`
-
+### `ln={language code}`
 Sets the language specific interface
 
-* Some additional languages available are:
+Defaults to: `en`
+
+Some additional languages available are:
   * Russian = `ru`
   * French = `fr`
   * Japanese - `ja`
@@ -227,16 +230,79 @@ Sets the language specific interface
 You can [contribute new or update existing translations](https://github.com/steveseguin/obsninja/tree/master/translations).
 
 ### `midi={1|2|3|4}`
+Global hotkey support via MIDI input.  
 
-Global hotkey support via MIDI input. This is experimental and is liable to be changed/tweaked in future versions. The four different options allow shortcuts to different functions to be used, these are currently described under the v16 release notes:
+⚠️ EXPERIMENTAL ⚠️  
+Liable to be changed/tweaked in future versions.  
 
-https://github.com/steveseguin/obsninja/wiki/v16-release-notes#global-hotkey-support-via-midi-controllers-
+#### midi=1
 
-Video Guides on setting it up:
+| MIDI message 	| Function
+|--------------	|----------	
+| Note G3 	    | Toggle Chat	
+| Note A3       | Toggle Mute        	
+| Note B3       | Toggle Video Output      	
+| Note C4       | Toggle Screen Share      	
+| Note D4       | Hang up      	
+| Note E4       | Raise Hand Toggle      	
+| Note F4       | Record Local Video Toggle      	
+| Note G4       | Enable the Director’s audio [director only]      	
+| Note A4       | Stop the Director’s Audio [director only]      	
 
-https://www.youtube.com/watch?v=uidN3bLLiVk
 
-https://www.youtube.com/watch?v=mdAzAZo65Mc
+#### midi=2
+
+| MIDI message 	| Function
+|--------------	|----------	
+| Note G1 	    | Toggle Chat	
+| Note A1       | Toggle Mute        	
+| Note B1       | Toggle Video Output      	
+| Note C2       | Toggle Screen Share      	
+| Note D2       | Hang up      	
+| Note E2       | Raise Hand Toggle      	
+| Note F2       | Record Local Video Toggle      	
+| Note G2       | Enable the Director’s audio [director only]      	
+| Note A2       | Stop the Director’s Audio [director only]    
+
+#### midi=3
+
+| MIDI message 	| Function
+|--------------	|----------	
+| Note C1 + Velocity 0 	| Toggle Chat	
+| Note C1 + Velocity 1  | Toggle Mute        	
+| Note C1 + Velocity 2  | Toggle Video Output      	
+| Note C1 + Velocity 3  | Toggle Screen Share      	
+| Note C1 + Velocity 4  | Hang up      	
+| Note C1 + Velocity 5  | Raise Hand Toggle      	
+| Note C1 + Velocity 6  | Record Local Video Toggle      	
+| Note C1 + Velocity 7  | Enable the Director’s audio [director only]      	
+| Note C1 + Velocity 8  | Stop the Director’s Audio [director only]   
+
+#### midi=4
+
+| MIDI message   	| Function
+|---------------------	|----------	
+| Command = 110	        | with values accepted from 0 to 8 for local toggle options.	
+| Command = 110+N       | where N is the guest’s order in the control room.        	
+
+In this case, for hotkeying remote guests as a director:
+
+| MIDI message   | Function
+|--------------- |----------	
+| Value 0        | Opens the Transfer Popup	
+| Value 1        | Add/remove from scene        	
+| Value 2        | Mute guest in scene	
+| Value 3        | Mute guest everyone    
+| Value 4        | Hangup the guest
+| Value 5        | Toggle Solo Chat with this guest    
+
+All the above hotkey mappings are purely experimental at this time and will change based on user feedback. These mappings should allow a user to use a StreamDeck with OBS.Ninja.
+
+
+Video Guides on setting it up:  
+
+https://www.youtube.com/watch?v=uidN3bLLiVk  
+https://www.youtube.com/watch?v=mdAzAZo65Mc  
  
 ### `mirror={0|1|2|3}`
 Inverts the video so it is the mirror reflection.
@@ -855,7 +921,7 @@ Useful for VR live streaming support, where you want to capture a smartphone's m
 
 These options are what you'd add to the URL if pulling or viewing a stream, such as on the end of the links you are adding to an OBS Browser Source.
 
-### <a name="view"></a> `view[=value1,value2,value3,...,valueN]`
+### `view[=value1,value2,value3,...,valueN]`
 
 * Aliases:
     * `streamid`
@@ -864,42 +930,47 @@ These options are what you'd add to the URL if pulling or viewing a stream, such
 
 Defines the stream or streams you are receiving, by their stream IDs.
 
-* optional if you are publishing a stream using [`push`](#push)
-* if the `view` parameter is not added, the default behaviour will occur
-* if the `view` parameter is provided, it will try to play any stream listed
-* If the `view` parameter is provided, but no values are provided, no streams will play; only publishing will be allowed.
-* This is useful is you wish to publish a video into a group chat room, but only view video from specific known participants.
-* This is also useful if you wish to create ad-hoc group chat sessions without using a group room.
-* Videos will auto-load when they are available if not already.
+Optional if you are publishing a stream using [`push`](#push).  
+If the `view` parameter is not added, the default behaviour will occur.  
+If the `view` parameter is provided, it will try to play any stream listed.  
+If the `view` parameter is provided, but no values are provided, no streams will play; only publishing will be allowed.  
 
-### <a name="exclude"></a> `exclude=[value1,value2,value3,...,valueN]`
+This is useful is you wish to publish a video into a group chat room, but only view video from specific known participants.  
+This is also useful if you wish to create ad-hoc group chat sessions without using a group room.  
+Videos will auto-load when they are available if not already.  
 
-Same concept as &view, except does the opposite. Any stream ID listed as a value will NOT be played or requested.
+### `exclude=[value1,value2,value3,...,valueN]`
+Same concept as &view, except does the opposite.  
 
-* Excluding a stream ID will prevent even a peer connection, so video, audio, or chat can be had.
+Any stream ID listed as a value will NOT be played or requested.  
+Excluding a stream ID will prevent even a peer connection, so video, audio, or chat can be had.
 
-### <a name="codec"></a> `codec={vp8|vp9|h264|av1}`
+### `codec={vp8|vp9|h264|av1}`
 
 Sets the codec to encode the video.
 
+#### H264
+* H264 may offer hardware encoding for better battery life with mobile and embedded devices
+  * iOS devices should generally use H264, but the max resolution supported then is 1280x720.|
+  * macOS systems generally prefer H264 and will sometimes hardware-encode
+
+#### VP8
 * VP8 is the default in most cases, even though Apple devices may default to H264.
   * OBS on PC does not handle packet loss well when using VP8.
   * The [Electron Capture](https://github.com/steveseguin/electroncapture) app handles VP8 very well.
   * iOS devices can stream at 1080p30 or 720p60 when using VP8, but they get warm in doing so
 
-* H264 may offer hardware encoding for better battery life with mobile and embedded devices
-  * iOS devices should generally use H264, but the max resolution supported then is 1280x720.|
-  * macOS systems generally prefer H264 and will sometimes hardware-encode
-
+#### VP9
 * VP9 offers better compression than VP8, but is also more CPU-intensive to use.
   * VP9 seems to reduce the chance of "rainbow puke" video problems in OBS Studio vs VP8
   * Do not feel compelled to stream at HD resolutions; even 540p can look good and runs much cooler.
 
+#### AV1
 * AV1 is the most advanced codec, but also the most CPU-intensive to use.
   * Requires Chrome v90 or newer on both publisher and viewer to work
   * Experimental at this point in time; may not perform well.
 
-### <a name="bitrate"></a> `bitrate={bitrate in kbps}`
+### `bitrate={bitrate in kbps}`
 
 * Aliases:
     * `videobitrate`
@@ -914,7 +985,7 @@ Sets the "desired target" bitrate in kbps.
 * You might want to increase the bitrate for game streams, to ensure smooth frame rates.
 * Not compatible with Firefox browsers.
 
-### <a name="audiobitrate"></a> `audiobitrate={bitrate in kbps}`
+### `audiobitrate={bitrate in kbps}`
 
 * Aliases:
     * `ab`
@@ -929,12 +1000,12 @@ Manually sets the audio bitrate in kbps
 * Setting the audio bitrate to be very high can sometimes cause video bitrates on weak connections to become stuck at around 30-kbps.
 * For reference, Spotify uses around 96-kbps for stereo audio on mobile devices
 
-### <a name="controlroombitrate"></a> `controlroombitrate={bitrate in kbps}`
+### `controlroombitrate={bitrate in kbps}`
+Allows a guest to control their total room video bitrate dynamically from the settings panel (under video settings).
 
 * Aliases:
     * `crb`
 
-Allows a guest to control their total room video bitrate dynamically from the settings panel (under video settings)
 
 * When parameter added, a slider appears in the guest’s settings menu.
 * This feature could be useful for guests that have limited CPU or Network bandwidth to self-regulate.
@@ -943,27 +1014,24 @@ Allows a guest to control their total room video bitrate dynamically from the se
 * I suppose while listed as a 'viewer' setting, you need to be a publisher also to access this value (as the settings button is needed).
 * Consider using &totalroombitrate if you wish to increase the bitrate higher than the default max of ~ 500-kbps.
 
-### <a name="maxptime"></a> `maxptime={60}`
-
+### `maxptime={60}`
 Maximum packet size of audio in milliseconds. 60ms is common. 30ms is reasonable.
 
 * If you do not know what this is, you definitely don't want to touch it.
 * Optimized already, but it's available for experimentation and fun if desired.
 
-### <a name="minptime"></a> `minptime={10}`
-
+### `minptime={10}`
 Minimum packet size of audio in ms. 10ms is lowest that you can set in Chromium I think.
 
 * If you do not know what this is, you definitely don't want to touch it.
 * Optimized already, but it's available for experimentation and fun if desired.
 
-### <a name="ptime"></a> `ptime={Integer}`
-
+### `ptime={Integer}`
 Audio packet size of audio in ms.
 
 * If you do not know what this is, you definitely don't want to touch it.
 
-### <a name="samplerate"></a> `samplerate={Integer}`
+### `samplerate={Integer}`
 
 * Aliases:
     * `sr`
@@ -990,14 +1058,14 @@ For advanced users, this sets the following of the audio's stream:
 
 For more details, please see: https://www.w3.org/TR/webrtc-priority/#dom-rtcrtpencodingparameters-networkpriority
 
-### <a href="maxpublishers"></a> `maxpublishers={int}`
+### `maxpublishers={int}`
 
 * Aliases:
     * `mp`
 
 Limits the number of remote peer connections that are publishers.
 
-### <a name="totalroombitrate"></a> `totalroombitrate={bitrate in kbps}`
+### `totalroombitrate={bitrate in kbps}`
 
 * Aliases:
     * `totalroomvideobitrate`,
@@ -1025,14 +1093,14 @@ Sets the audio bitrate to be variable, instead of constant, but only when an aud
 * By default, Chrome uses a variable bitrate with a cap at around 32-kbps with mono-audio.
 * When manually specifying a bitrate, Chrome keeps the audio bitrate pretty constant, even if VBR is turned on.
 
-### <a name="noaudio"></a> `noaudio={xxx,yyy}`
+### `noaudio={xxx,yyy}`
 
 * Aliases:
     * `na`
 
 Delivers video only streams; audio playback is disabled.
 
-### <a name="novideo"></a> `novideo={xxx,yyy}`
+### `novideo={xxx,yyy}`
 
 * Aliases:
     * `nv`
@@ -1049,7 +1117,7 @@ When used together with [`noaudio`](#noaudio) (`&novideo&noaudio`), prevents gue
 
 * Useful for directors who may wish to only issue commands or text chat, but not need to see video or audio.
 
-### <a name="broadcast"></a> `broadcast={xxx}`
+### `broadcast={xxx}`
 
 Like [`&novideo`](#novideo), but with some extras added to make setup of large group rooms easier.
 
@@ -1059,59 +1127,57 @@ Like [`&novideo`](#novideo), but with some extras added to make setup of large g
 * Hides the audio-only guest windows that would appear normally; this is akin to [`&style=1`](#style)
 * Disables the top page header ([&noheader](#noheader))
 
-### <a name="buffer"></a> `buffer={video and audio buffer in milliseconds}`
-
+### `buffer={milliseconds}`
 Sets the video buffer.
 
+⚠️ **WARNING:**  This will only work if playing the video in Chrome/Chromium v76 or newer (OBS uses v75).  
+
+
 * `&buffer=0` will force the audio to be in sync with the video, with the video playing back with minimal delay.
-* This will only work if playing the video in Chrome/Chromium v76 or newer (OBS uses v75)
+
 * OBS will support the buffer command in the future, but it currently does not
 * Adding a buffer > ~ 100 will add a time delay to the video
 * Adding a buffer > ~ 100 can help reduce video problems, such as frame jitter
 * Works well with the [Electron Capture](https://github.com/steveseguin/electroncapture) app
 * Using may stopEcho Cancellation from working
 
-### <a name="sync"></a> `sync={added audio delay to add in milliseconds}`
+### `sync={milliseconds}`
+Sets an offset (in ms) for the automatic **audio** sync fix node.
 
-Sets an offset (in ms) for the automatic audio sync fix node.
+[`&buffer=0`](#buffer) or `&sync=0` will do the same thing -- it will try to auto-sync video and audio.  
+Tiny negative offsets *may* work, like `&sync=-25` is possible, but large negative offsets will not work.  
+No clue if it is supported in OBS or not; works in Chromium/Chrome v76 or newer tho.
+Useful if the video device has a large delay that needs compensating for that isn't fixed automatically.  
+`&sync=500` without the `&buffer` command also will only add an audio delay; there will be no additional video buffer or delay.  
+Using may stop Echo Cancellation from working.  
 
-* [`&buffer=0`](#buffer) or `&sync=0` will do the same thing -- it will try to auto-sync video and audio.
-* Tiny negative offsets *may* work, like `&sync=-25` is possible, but large negative offsets will not work
-* No clue if it is supported in OBS or not; works in Chromium/Chrome v76 or newer tho.
-* Useful if the video device has a large delay that needs compensating for that isn't fixed automatically
-* `&sync=500` without the `&buffer` command also will only add an audio delay; there will be no additional video buffer or delay.
-* Using may stopEcho Cancellation from working
-
-### <a name="scale"></a> `scale={0..100}`
-
+### `scale={0..100}`
 Scales the video resolution of the inbound video by the given percent.
 
-* Intended for use by the viewer of inbound video
-* Example: If the video inbound has a resolution of 1920x1080, a `&scale=50` would limit it to 960x540 instead.
-* The nice thing about this is that it doesn't matter which resolution their camera supports; the scale is software based and doesn't care about resolutions or aspect ratios.
-* This can help a viewer reduce frame stuttering, cpu load, and improve frame rates, without having to have the guest rejoin the stream.
-* Requires the publisher of the stream to support dynamic scaling; Firefox and Chrome should be supported.
+Intended for use by the viewer of inbound video.  
+Example: If the video inbound has a resolution of 1920x1080, a `&scale=50` would limit it to 960x540 instead.  
+The nice thing about this is that it doesn't matter which resolution their camera supports; the scale is software based and doesn't care about resolutions or aspect ratios.  
+This can help a viewer reduce frame stuttering, cpu load, and improve frame rates, without having to have the guest rejoin the stream.  
+Requires the publisher of the stream to support dynamic scaling; Firefox and Chrome should be supported.  
 
-### `optimize`= {a bitrate in kbps}
-
+### `optimize`= {bitrate}
 Video bitrate reduced when the video is not visible in OBS (not active in a scene).
 
-* Default bitrate is 600-kbps unless specified.
-* This is mainly there to help with reducing load for OBS and for guests.
-* This does not work with iPhone-sourced video streams.
-* Can take a few seconds for the bitrate to ramp back up after it becomes active again.
-* You can change the default from 600-kbps to something else by passing your own value to it. 
-* optimize=0 will disable the video track when not considered visible in OBS.
+Values are in kbps.  
+Default bitrate is 600-kbps unless specified.  
+This is mainly there to help with reducing load for OBS and for guests.  
+This does not work with iPhone-sourced video streams.  
+Can take a few seconds for the bitrate to ramp back up after it becomes active again.  
+You can change the default from 600-kbps to something else by passing your own value to it.   
+optimize=0 will disable the video track when not considered visible in OBS.  
 
 ### `streamlabs`
-
 Tells OBS.Ninja to not block OBS.Ninja from attempting to run when using Streamlabs OBS for macOS.
 
 * For normal OBS users, update to OBS 26.1.2 on macOS to obtain native support for OBS.Ninja in OBS.
 * StreamLabs for OBS doesn't yet have full support for OBS.Ninja; consider the Electron Capture app if it fails to work well.
 
-### <a name="obsfix"></a> `obsfix={some-positive-integer|off}`
-
+### `obsfix={some-positive-integer|off}`
 Disables or adjusts the sensitivity of the VP8/VP9 Codec packet loss 'fix' for OBS.
 
 * It's on by default and set to `15` if only using OBS and if using the VP8/VP9 video [codec](#codec)
@@ -1124,16 +1190,14 @@ Disables or adjusts the sensitivity of the VP8/VP9 Codec packet loss 'fix' for O
 * VP9 is far less prone to packet loss issues, but it can still happen with heavy packet loss.
 * Increasing the integer value passed to `&obsfix` will reduce the frequency and sensitivity of the keyframe request.
 
-### <a name="keyframerate"></a> `keyframerate={some integer in milliseconds}`
-
+### `keyframerate={milliseconds}`
 This tells the remote publishers to send keyframes at a specified rate
 
 * Could be useful if packet loss is causing a lot frame corruption
 * If you make it less than 1000ms, you will face a pretty steep drop in video quality.
 * It may not work at all if set too low; under 500ms didn't work at all in my testing.
 
-### <a name="director"></a> `director={room name}`
-
+### `director={room_name}`
 * Aliases:
     * `dir`
 
@@ -1144,16 +1208,7 @@ Enters a room as the director, instead of a guest.
 * If the first director refreshes, they will likely still claim the room even if other faux-directors are already connected.
 * Directors have powers over some aspects of those in a group room and its scenes, such as the ability to hangup remote guests
 
-### <a name="rooms"></a> `rooms=[room1,room2,...]`
-
-Adds buttons to the directors control centre control bar for each room listed under this parameter. Pressing any of these buttons will arm the transfer buttons beneath each caller with the chosen room name, allowing callers to be quickly moved from one room to another.
-
-* Arming can be disabled by clicking the room name again
-* If the current room is in the list it will be ignored
-* If <a href="#cleanoutput">&cleanoutput</a> is enabled, rooms parameter is ignored
-
-### <a name="turn"></a> `turn={ false | off | username;password;turnserveraddress}`
-
+### `turn={ false | off | username;password;turnserveraddress}`
 Passes details on related to the TURN server (if in use).
 
 * `&turn=false` or `&turn=off` disables the use of the TURN servers
@@ -1167,8 +1222,7 @@ Passes details on related to the TURN server (if in use).
 * You can see if you are using the TURN server by checking the connection stats window (Left-Click + CTRL while viewing a video)
 * In the stats, "Relay" implies connected to a TURN server. HOST implies connected via a LAN. SRFLX/PRFLX implies connected directly via STUN.
 
-### <a name="scene"></a> `scene={value}`
-
+### `scene={value}`
 Sets a scene, used by a room's [director](#director).
 
 * It's like a room, but the director of that scene can control what videos appear and what video gets muted.
@@ -1181,19 +1235,19 @@ Sets a scene, used by a room's [director](#director).
 * Audio of videos in scenes can be controlled by the director: volume and mute are options.
 
 ### `hidemenu`
-
 Hides the OBS.Ninja-branded menu and header bar.
 
-* Useful for making videos larger for guests by freeing up space
+Useful for making videos larger for guests by freeing up space
 
-### <a name="sink"></a> `sink={sink device ID}`
-
+### `sink={sink device ID}`
 Outputs the audio to the specified audio output device, rather than the default.
 
-* Designed to be used in conjunction with [https://obs.ninja/electron](https://obs.ninja/electron)
-* Device IDs are tied to the browser + domain + cookie session combination.
+Designed to be used in conjunction with [https://obs.ninja/electron](https://obs.ninja/electron).
 
-### <a name="outputdevice"></a> `outputdevice={label}`
+⚠️ **WARNING:** Device IDs are tied to the browser + domain + cookie session combination.  
+
+### `outputdevice={label}`
+Pre-selects the audio output device.
 
 * Aliases:
     * `od`
@@ -1206,15 +1260,14 @@ Like [`&sink`](#sink), but selects the audio output device based on a partial st
 * `&outputdevice=labelname` is consistent across domains / cookie sessions, while `&sink=deviceid` isn't.
 * if parameter's value is left blank, it hides the option to change the output device, including under the settings cog.
 
-### <a name="channels"></a> `channels={value}`
-
+### `channels={value}`
 Specifies the number of output audio channels you wish to mix up or down to.
 
-* designed to be used with [`&channeloffset`](#channeloffset)
+Designed to be used with [`&channeloffset`](#channeloffset).
 
 Please see here for detailed testing results with different audio devices: https://docs.google.com/spreadsheets/d/1R-y7xZ2BCn-GzTlwqq63H8lorXecO02DU9Hu4twuhuA/
 
-### <a name="channeloffset"></a> `channeloffset={value}`
+### `channeloffset={value}`
 
 Shifts audio channels 0 and 1 up channels, based on the offset value.
 
@@ -1223,12 +1276,12 @@ Shifts audio channels 0 and 1 up channels, based on the offset value.
 
 Please see here for detailed testing results with different audio devices: https://docs.google.com/spreadsheets/d/1R-y7xZ2BCn-GzTlwqq63H8lorXecO02DU9Hu4twuhuA/
 
-### <a name="cc"></a> `cc`
+### `cc`
+Enables displaying of closed captioning text.
 
-Enables displaying of closed captioning text, pushed from the source with [`&transcribe`](#transcribe).
+Pushed from the source with [`&transcribe`](#transcribe).
 
-### <a name="fontsize"></a> `fontsize={value}`
-
+### `fontsize={value}`
 Let you set font-size of the closed captions [`show them with &cc`](#cc)
 
 
@@ -1245,7 +1298,6 @@ Will show a new set of buttons to let a director control what scene a guest vide
 (Update in v17: &scenes is displayed by default now)
 
 ### `channels`
-
 Shows buttons to let the director select which audio channel output a video will output to. 
 
 * Left and right is available for most users; channels 1 and 2
@@ -1255,6 +1307,11 @@ Shows buttons to let the director select which audio channel output a video will
 
 (Update in v17: &channels are displayed by default now)
 
-### <a name="rooms"></a> `rooms={ROOM1,ROOM6,ROOM3,ROOMX}`
+### `rooms=[room1,room2,...]`
+Quick director access to a list of rooms for transfering guests. 
 
-Provides buttons that let the director switch between pre-determined rooms to transfer guests to.
+Adds buttons to the directors control centre control bar for each room listed under this parameter. Pressing any of these buttons will arm the transfer buttons beneath each caller with the chosen room name, allowing callers to be quickly moved from one room to another.
+
+Arming can be disabled by clicking the room name again.  
+If the current room is in the list it will be ignored.  
+If [`&cleanoutput`](#cleanoutput) is enabled, rooms parameter is ignored.  
