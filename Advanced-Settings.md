@@ -214,8 +214,8 @@ Options:
 * `5` - Background replacement
 
 If no value is given, it shows a "Digital video effects" panel when setting up the devices.  
-Enable SIMD in chrome to get better performance.  
-Go to chrome://flags and enable `WebAssembly SIMD support`.
+
+Green screen doesn't require SIMD support to work, although it won't work as well without it on. I leave a little warning info icon (!) if SIMD is not enabled. Please do enable Webassembly-SIMD support under chrome://flags/ if you'd like to see a large reduction in CPU load when using this feature.
 
 ### `flip`
 Inverts the video so it is upside down.
