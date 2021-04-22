@@ -574,6 +574,19 @@ body {
 ```
 
 
+### `showlist={0|1}`
+Toggles list of hidden guests
+
+Options:
+* `0` - Force disable the list of hidden guests
+* `1` - Force enable the list of hidden guests
+
+Should list user's labels in a list, along with whether they are video-muted or not, etc.  
+Includes microphone mute states and voice activity meters in the list.  
+Isn't visible by default in scenes, faux rooms, or when using &broadcast mode.  
+&showlist=1 will force show it and &showlist=0 will force hide it.  
+
+
 ## Source-side options
 
 These options are what you'd add to the URL if *`push`ing* a stream, such as to the end of an iPhone invite URL.
