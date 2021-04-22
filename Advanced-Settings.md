@@ -1341,6 +1341,19 @@ Pushed from the source with [`&transcribe`](#transcribe).
 ### `fontsize={value}`
 Let you set font-size of the closed captions [`show them with &cc`](#cc)
 
+### `novideobutton`
+Disables the video button. Guests can't mute video.
+
+* Aliases:
+    * `nvb`
+
+### `nomicbutton `
+Disables the mic button. Guests can't mute audio.
+
+* Aliases:
+    * `nmb`
+
+
 
 ## Director-specific options
 
@@ -1373,7 +1386,6 @@ Adds buttons to the directors control centre control bar for each room listed un
 Arming can be disabled by clicking the room name again.  
 If the current room is in the list it will be ignored.  
 If [`&cleanoutput`](#cleanoutput) is enabled, rooms parameter is ignored.  
-
 
 ### `showdirector`
 Let's director perform alongside guests.
