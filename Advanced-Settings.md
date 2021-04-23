@@ -174,6 +174,22 @@ Please report any info that is out of date or incorrect; I do try to keep it up-
 
 These options apply for both viewers or publishers of a stream.
 
+### `activespeaker`
+Auto-hides remote guests videos when added, if those guests are not speaking actively.
+
+* Aliases:
+  * `as`
+
+### `chatbutton`
+Shows or hides the chat button.
+
+* Aliases:
+  * `cb`
+
+* Options:
+  * `0` - Hides the chat button
+  * `1` - Shows the chat button
+
 ### `chroma={F0F|FF00FF}`
 Sets the background for the website to a particular hex color.
 
@@ -268,6 +284,9 @@ Some additional languages available are:
   * Less Verbose - blank
 
 You can [contribute new or update existing translations](https://github.com/steveseguin/obsninja/tree/master/translations).
+
+### `maxconnections={value}`
+Limits total of view and push connections to `value`
 
 ### `midi={1|2|3|4}`
 Global hotkey support via MIDI input.  
@@ -376,6 +395,11 @@ This does not hide the mouse cursor for Chrome-based screen capture, as Chrome d
 This feature is designed for hiding the mouse when using the [Electron Capture](https://github.com/steveseguin/electroncapture) app, to avoid mousing over the capture area by accident.  
 Works better in Windows than on macOS, due to OS-level limitations.  
 
+### `notify`
+Audio alerts for raised-hands and chat messages, and if somebody joins the room (director)
+
+* Aliases:
+  * `beep`
 
 ### `obsoff`
 Disable the tally light effects; can be applied to both viewer or publisher.
@@ -402,6 +426,10 @@ Passwords apply to both Stream IDs and Room IDs.
 Please use alphanumeric-characters only; spaces or other characters may cause the mechanism to fail.  
 Passwords are CASE-SENSITIVE; mobile users should watch-out for auto-capitalization when entering them.  
 Adding `&hash=HASH_VALUE` will act as if `&password` as added.  
+
+
+### `pip`
+Forces the system-based PIP to trigger on the first video that loads
 
 
 ### `portrait`
@@ -566,6 +594,11 @@ Styles lets you select how media elements are displayed in OBS and for guests; a
  Styles are experimental and will undergo change, tweaks, and likely there are more to come.
 
 
+### `tcp`
+Forces TCP mode if connected to a TURN server.
+
+Versus the default, which may be UDP or TCP.
+
 ### `transparent`
 
 Makes the background for the website transparent using CSS.
@@ -595,6 +628,35 @@ Includes microphone mute states and voice activity meters in the list.
 Isn't visible by default in scenes, faux rooms, or when using &broadcast mode.  
 &showlist=1 will force show it and &showlist=0 will force hide it.  
 
+
+### `webp`
+Custom video codec for broadcasts
+
+Must be used with [`broadcast`](#broadcastxxx), but the director doesn't need to be the designated broadcaster.
+
+The Electron Capture app should work to allow for webp-based broadcasting even if the tab is not visible, as tab throttling is disabled with that application.  
+This is essentially a stream of webp-based images sent over the webRTC data-channels.  
+The quality by default is limited in both frame rate and resolution, as this custom video codec is very inefficient at higher resolutions and frame-rates.  
+
+Based on my testing, the webp mode is only efficient if you are keeping the bitrates under like 2mbps, so the higher qualities make little sense IMO outside of some niche use cases as they use up a lot of bandwidth.
+
+
+### `webpquality={1..5}`
+Quality setting for the [`webp`](#webp) codec.
+
+* Aliases:
+  * `webpq`
+  * `wq`
+
+* Options:
+  * `5` - 270p @ 15fps (default)
+  * `4` - 270p @ 35fps (default) 
+  * `3` - 270p @ 50fps (default)
+  * `2` - 360p
+  * `1` - 720p
+  * `0` - 1080p
+
+You add this parameter to the director (or designated broadcaster) and it then sets the the quality target for the [`webp`](#webp) mode.
 
 ## Source-side options
 
@@ -779,6 +841,9 @@ Starts with the microphone muted by default.
 * Aliases:
     * `muted`
 
+### `pcm`
+Video recordings will be saved as Video + PCM audio format
+
 ### `preview`
 Forces the guest to have a self-preview, overriding [`&broadcast`](#-broadcastxxx).
 
@@ -813,6 +878,18 @@ Enables a "Raise Hand" button for guests.
 * It will do nothing if the room does not have a director in it.
 * The director can dismiss the user's action
 
+### `micdelay={milliseconds}`
+Delays the microphone by specified time in ms
+
+* Aliases:
+  * `md`
+
+### `maxframerate={fps}`
+Like [`&framerate`](#framerateframe-rate), except it will allow for lower frame rates if the specific frame rate requested failed
+
+* Aliases:
+  * `md`
+
 ### `order={integer}`
 The order priority of a source video when added to the video mixer.
 
@@ -820,7 +897,20 @@ The order priority of a source video when added to the video mixer.
 * The director can change this value remotely, changing the order of a video in a mixed scene of videos.
 * If two videos have the same order value, the mixer will decide on its own which is drawn first of the two.
 * If a video has a higher order value assigned to it, it will be drawn first in the order.
-* Order is Left to Right; Top to Bottom. 
+* Order is Left to Right; Top to Bottom.
+
+### `outboundaudiobitrate={bitrate in kbps}`
+Target audio bitrate and max bitrate for outgoing audio streams
+
+* Aliases:
+  * `oab`
+
+### `outboundvideobitrate={bitrate in kbps}`
+Target video bitrate and max bitrate for outgoing video streams
+
+* Aliases:
+  * `oab`
+
 
 ### `record={bitrate}`
 Record functionality for guests.
@@ -994,6 +1084,12 @@ Gyroscopic, accelerometer, magnetometer data can be pushed out.
 Enable with &sensor=30 (30hz).  
 Results show up in the remote stats log or the remote IFRAME API.  
 Useful for VR live streaming support, where you want to capture a smartphone's movement, as well as video.
+
+### `website`
+Only shares a website with viewers
+
+* Aliases:
+  * `iframe`
 
 ## Viewer's (OBS Link) options
 
