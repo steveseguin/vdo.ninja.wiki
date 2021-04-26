@@ -1452,11 +1452,14 @@ Sets a scene, used by a room's [director](#director).
 * It's like a room, but the director of that scene can control what videos appear and what video gets muted.
 * This is generally used for group auto-mixing or solo views the director creates.
 * Must be used in conjunction with a room parameter. 
-* `scene=1` by default has no videos added to the scene. Videos need to be added manually by the director.
 * `scene=0` by default has all videos in the room automatically added to the scene. They cannot be removed.
-* `scene=2` will have the last video added manually to the scene replace any previous video added to the scene.
-* When using a scene, if you manually specify a video via the &view parameter, it automatically is also added on load.
+* `scene=1` by default has no videos added to the scene. Videos need to be added manually by the director. Videos not yet added to the scene are connected, and streaming at around 400-kbps, so when they become active they appear immediately. Bitrate will ramp up after a second to the target bitrate of, normally, 2500-kbps or whatever is set via the URL.
+* `scene=2` is like scene=1, except the video streams that are not yet added to the scene yet are disable with 0-bitrate used. They are connected, but not actively streaming any video data, so it takes a moment longer for videos to appear once added
+* `scene=N`, where N is a positive integer -- just like scene=2.  There are buttons marked S3, S4, .. S8  in the director's room to control these scene types.
+* When using a scene, if you manually specify a video via the &view parameter, it automatically is added to the scene.
 * Audio of videos in scenes can be controlled by the director: volume and mute are options.
+* In v17.2 of OBS.Ninja, if using &view in a scene link, the director won't be able to remotely control the scene. This applies to Solo links. 
+
 
 ### `hidemenu`
 Hides the OBS.Ninja-branded menu and header bar.
