@@ -1416,7 +1416,7 @@ Sets a scene, used by a room's [director](#director).
 * It's like a room, but the director of that scene can control what videos appear and what video gets muted.
 * This is generally used for group auto-mixing or solo views the director creates.
 * Must be used in conjunction with a room parameter. 
-* `scene=1` by default has no videos added to the scene. Videos need to be added manually be the director.
+* `scene=1` by default has no videos added to the scene. Videos need to be added manually by the director.
 * `scene=0` by default has all videos in the room automatically added to the scene. They cannot be removed.
 * `scene=2` will have the last video added manually to the scene replace any previous video added to the scene.
 * When using a scene, if you manually specify a video via the &view parameter, it automatically is also added on load.
