@@ -821,6 +821,14 @@ Mini self preview at the top right corner.
 
 Default behavior when broadcast mode is on.
 
+### `mutespeaker`
+Auto mutes guest's speaker.
+
+* Aliases:
+    * `ms`
+
+Sets the speaker to be muted by default for a guest
+
 ### `quality={0|1|2}`
 Less strict way to set quality.
 
