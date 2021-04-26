@@ -1449,8 +1449,6 @@ Passes details on related to the TURN server (if in use).
 ### `scene={value}`
 Sets a scene, used by a room's [director](#director).
 
-* It's like a room, but the director of that scene can control what videos appear and what video gets muted.
-* This is generally used for group auto-mixing or solo views the director creates.
 * Must be used in conjunction with a room parameter. 
 * `scene=0` by default has all videos in the room automatically added to the scene. They cannot be removed.
 * `scene=1` by default has no videos added to the scene. Videos need to be added manually by the director. Videos not yet added to the scene are connected, and streaming at around 400-kbps, so when they become active they appear immediately. Bitrate will ramp up after a second to the target bitrate of, normally, 2500-kbps or whatever is set via the URL.
