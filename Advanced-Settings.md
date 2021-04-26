@@ -813,6 +813,14 @@ If the camera cannot support this frame rate, it will fail.
 Limiting the frame rate can reduce the CPU load.  
 Limiting the frame rate can reduce bandwidth.  
 
+### `minipreview`
+Mini self preview at the top right corner.
+
+* Aliases:
+    * `mini`
+
+Default behavior when broadcast mode is on.
+
 ### `quality={0|1|2}`
 Less strict way to set quality.
 
