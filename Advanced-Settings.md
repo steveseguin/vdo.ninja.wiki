@@ -302,6 +302,14 @@ You can [contribute new or update existing translations](https://github.com/stev
 ### `maxconnections={value}`
 Limits total of view and push connections to `value`
 
+### `meterstyle=1`
+Optional audio meter style type.
+
+* Aliases:
+    * `meter=1`
+
+Vertical with green to red color change based on loudness
+
 ### `midi={1|2|3|4}`
 Global hotkey support via MIDI input.  
 
