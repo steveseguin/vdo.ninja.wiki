@@ -722,6 +722,8 @@ Auto starts when the camera/audio device is ready.
 
 Useful for helping a remote guest skip-past the complex setup of their camera/audio.
 
+### `blind`
+Video playback is black for guests.
 
 ### `compressor`
 Applies a generic audio compressor to the local microphone.
@@ -730,6 +732,8 @@ This will enable the audio processing pipeline.
 A compressor can help reduce spikes in audio loudness.  
 The compressor is __off by default__.  
 
+### `deafen`
+Audio playback is muted for guests.
 
 ### `denoise={1|0}`
 Turn audio noise reduction filter ON or OFF.
