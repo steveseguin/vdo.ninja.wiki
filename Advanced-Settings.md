@@ -871,6 +871,14 @@ Starts with the microphone muted by default.
 * Aliases:
     * `muted`
 
+### `videomute`
+Auto mutes guest's video.
+
+* Aliases:
+    * `vm`
+
+Sets image to be muted by default for guests.
+
 ### `pcm`
 Video recordings will be saved as Video + PCM audio format
 
