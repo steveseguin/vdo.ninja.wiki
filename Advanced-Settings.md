@@ -607,6 +607,9 @@ Allows a user to save and then later restore their streaming session settings vi
 
 ### `style={0|1|2}`
 
+* Aliases:
+    * `st`
+
 Styles lets you select how media elements are displayed in OBS and for guests; audio-only elements in particular.
 
 * Options:
