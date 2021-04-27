@@ -217,11 +217,6 @@ This is useful for the Electron Capture app, as you can then Chroma-key out the 
 Do not include the `#` chracter with the hex value.  
 Can be 3 or 6 characters in length, `0` to `F`, in RGB or RRGGBB format.  
 
-### `cleandirector`
-Hides the invite URL options in the Director's room.
-
-Allows for a cleaner looking interface. Useful if using IFRAMES I maybe.
-
 ### `cleanish`
 Same as `&clean`, except it still shows the play button that allows handling gesture requirements in chrome.
 
@@ -1543,6 +1538,11 @@ Shows buttons to let the director select which audio channel output a video will
 * On macOS, you might want to consider using SoundFlower, as it seems the most correct with its routing.
 
 (Update in v17: &channels is displayed by default now)
+
+### `cleandirector`
+Hides the invite URL options in the Director's room.
+
+Allows for a cleaner looking interface. Useful if using IFRAMES I maybe.
 
 
 ### `scenes`
