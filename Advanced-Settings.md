@@ -20,6 +20,7 @@
       * [label[=somename]](#labelsomename)
       * [ln={language code}](#lnlanguage-code)
       * [maxconnections={value}](#maxconnectionsvalue)
+      * [meterstyle=1](#meterstyle1)
       * [midi={1|2|3|4}](#midi1234)
          * [midi=1](#midi1)
          * [midi=2](#midi2)
@@ -52,17 +53,22 @@
       * [audiodevice={0|1|a_string_name}](#audiodevice01a_string_name)
       * [autogain={1|0}](#autogain10)
       * [autostart](#autostart)
+      * [blind](#blind)
       * [compressor](#compressor)
+      * [deafen](#deafen)
       * [denoise={1|0}](#denoise10)
       * [push={value}](#pushvalue)
       * [secure](#secure)
       * [height={value}](#heightvalue)
       * [width={value}](#widthvalue)
       * [framerate={frame rate}](#framerateframe-rate)
+      * [minipreview](#minipreview)
+      * [mutespeaker](#mutespeaker)
       * [quality={0|1|2}](#quality012)
       * [videodevice={0|1|a string_name}](#videodevice01a-string_name)
       * [device={0|1|string_name}](#device01string_name)
       * [mute](#mute)
+      * [videomute](#videomute)
       * [pcm](#pcm)
       * [preview](#preview)
       * [nopreview](#nopreview)
@@ -139,7 +145,7 @@
       * [rooms=[room1,room2,...]](#roomsroom1room2)
       * [showdirector](#showdirector)
 
-<!-- Added by: runner, at: Mon Apr 26 03:13:06 UTC 2021 -->
+<!-- Added by: runner, at: Tue Apr 27 03:10:06 UTC 2021 -->
 
 <!--te-->
 
