@@ -1089,6 +1089,10 @@ This is like [`maxbitrate`](#maxbitrate), but `roombitrate` only applies to fell
 Practically, a guest normally won't pull more than 1200-kbps and that's only if they click the HQ full-window button.  
 Set to 600-kbps, 200-kbps, or 80-kbps if the goal is to reduce CPU load. (2x, 3x, or 4x down-scaling is applied at those bitrate limits)  
 
+* Aliases:
+    * `roomvideobitrate`
+    * `rbr`
+
 ### `maxbitrate={bitrate in kbps}`
 Limits the max video bitrate out for this publisher, per stream out.
 
