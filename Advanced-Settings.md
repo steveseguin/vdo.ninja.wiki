@@ -963,7 +963,7 @@ Target audio bitrate and max bitrate for outgoing audio streams
 Target video bitrate and max bitrate for outgoing video streams
 
 * Aliases:
-  * `oab`
+  * `ovb`
 
 
 ### `record={bitrate}`
