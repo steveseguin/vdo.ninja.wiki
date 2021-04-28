@@ -9,7 +9,6 @@
       * [activespeaker](#activespeaker)
       * [chatbutton](#chatbutton)
       * [chroma={F0F|FF00FF}](#chromaf0fff00ff)
-      * [cleandirector](#cleandirector)
       * [cleanish](#cleanish)
       * [cleanoutput](#cleanoutput)
       * [css={url_encoded_string}](#cssurl_encoded_string)
@@ -141,11 +140,12 @@
       * [nomicbutton ](#nomicbutton-)
    * [Director-specific options](#director-specific-options)
       * [channels](#channels)
+      * [cleandirector](#cleandirector)
       * [scenes](#scenes)
       * [rooms=[room1,room2,...]](#roomsroom1room2)
       * [showdirector](#showdirector)
 
-<!-- Added by: runner, at: Tue Apr 27 03:10:06 UTC 2021 -->
+<!-- Added by: runner, at: Wed Apr 28 03:11:36 UTC 2021 -->
 
 <!--te-->
 
