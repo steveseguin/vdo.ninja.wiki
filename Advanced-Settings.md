@@ -47,7 +47,7 @@
       * [showlist={0|1}](#showlist01)
       * [webp](#webp)
       * [webpquality={1..5}](#webpquality15)
-   * [Source-side options (?push=)](#source-side-options)
+   * [Source-side options](#source-side-options)
       * [aec={0|1}](#aec01)
       * [audiodevice={0|1|a_string_name}](#audiodevice01a_string_name)
       * [autogain={1|0}](#autogain10)
@@ -96,7 +96,7 @@
       * [transcribe={en-US}](#transcribeen-us)
       * [sensor={value}](#sensorvalue)
       * [website](#website)
-   * [Viewer's (OBS Link) options (?view=)](#viewers-obs-link-options)
+   * [Viewer's (OBS Link) options](#viewers-obs-link-options)
       * [view[=value1,value2,value3,...,valueN]](#viewvalue1value2value3valuen)
       * [exclude=[value1,value2,value3,...,valueN]](#excludevalue1value2value3valuen)
       * [codec={vp8|vp9|h264|av1}](#codecvp8vp9h264av1)
@@ -145,7 +145,7 @@
       * [rooms=[room1,room2,...]](#roomsroom1room2)
       * [showdirector](#showdirector)
 
-<!-- Added by: runner, at: Wed Apr 28 03:11:36 UTC 2021 -->
+<!-- Added by: runner, at: Thu Apr 29 03:06:57 UTC 2021 -->
 
 <!--te-->
 
