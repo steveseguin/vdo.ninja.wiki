@@ -1,4 +1,6 @@
-The documentation has moved as of May 2021 to https://docs.obs.ninja instead.  The WIKI documentation below is now considered legacy (v16 and under)
+The documentation has moved as of May 2021 to https://docs.obs.ninja instead.
+
+The WIKI documentation below is now considered legacy (still good for ~v16.4 and under)
 
 ### [General FAQ](https://github.com/steveseguin/obsninja/wiki/FAQ)
 * [Project Information and Support Links](https://github.com/steveseguin/obsninja/wiki/FAQ#info)
