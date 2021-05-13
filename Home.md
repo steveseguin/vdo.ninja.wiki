@@ -1,5 +1,4 @@
-# The documentation has moved to
-# https://docs.obs.ninja instead.
+# The documentation has moved to https://docs.obs.ninja instead.
 ----------
 
 The WIKI documentation below is now considered legacy (still good for ~v16.4 and under)
