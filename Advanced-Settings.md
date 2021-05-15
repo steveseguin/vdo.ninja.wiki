@@ -198,7 +198,7 @@ These options apply for both viewers or publishers of a stream.
 Auto-hides remote guests videos when added, if those guests are not speaking actively.
 
 * Aliases:
-  * `as`
+  * `sas`
 
 ### `chatbutton`
 Shows or hides the chat button.
