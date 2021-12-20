@@ -1,6 +1,6 @@
 # The documentation has moved to https://docs.obs.ninja
 
-The WIKI documentation below is now considered legacy (still good for ~v16.4 and under). A read-only git copy of the currently active documentation is found here: https://github.com/steveseguin/vdo.ninja/tree/gitbook , but to view it correctly please use docs.vdo.ninja. 
+The WIKI documentation below is now considered legacy (still useful for ~v16.4 and under). A read-only git copy of the currently active documentation is found here: https://github.com/steveseguin/vdo.ninja/tree/gitbook , but to view it correctly please use docs.vdo.ninja. 
 
 ----------
 
