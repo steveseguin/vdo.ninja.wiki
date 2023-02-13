@@ -122,7 +122,6 @@
       * [buffer={milliseconds}](#buffermilliseconds)
       * [sync={milliseconds}](#syncmilliseconds)
       * [scale={0..100}](#scale0100)
-      * [optimize= {bitrate}](#optimize-bitrate)
       * [streamlabs](#streamlabs)
       * [obsfix={some-positive-integer|off}](#obsfixsome-positive-integeroff)
       * [keyframerate={milliseconds}](#keyframeratemilliseconds)
@@ -145,7 +144,8 @@
       * [rooms=[room1,room2,...]](#roomsroom1room2)
       * [showdirector](#showdirector)
 
-<!-- Added by: runner, at: Mon Feb 28 01:04:26 UTC 2022 -->
+<!-- Created by https://github.com/ekalinin/github-markdown-toc -->
+<!-- Added by: runner, at: Mon Feb 13 00:18:02 UTC 2023 -->
 
 <!--te-->
 
