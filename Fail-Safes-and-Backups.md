@@ -1,3 +1,9 @@
+**Archived guide — use the [current troubleshooting documentation](https://docs.vdo.ninja/common-errors-and-known-issues).**
+
+This page describes older releases, including the former OBS.Ninja name. Version limits, workarounds, service details, and links below may no longer apply. For help, use [discord.vdo.ninja](https://discord.vdo.ninja).
+
+---
+
 Low-latency Live streaming is inherently challenging, and as more remote streams that are added to a live production, the more likely a problem will occur.
 
 OBS.Ninja acknowledges these risks and attempts to mitigate them when possible. Some things OBS.Ninja provides to ensure reliabily:
@@ -10,7 +16,7 @@ OBS.Ninja acknowledges these risks and attempts to mitigate them when possible. 
 
 * DEBUGGING TOOLS: Speed-tests and Debug tools are provided, either via the Left-Click + CTRL (command) options or at https://obs.ninja/speedtest .  These can be useful to diagnose problems, such as whether Packet Loss is a culprit to low-quality video, and remotely determining who is at fault. 
 
-* ACTIVE FREE SUPPORT: There is active support on the DISCORD channel https://discord.gg/sk4caKg, Reddit, and limited support via email: steve@seguin.email  If paid support is requested, there are capable users in the community who can be recommended.
+* ACTIVE FREE SUPPORT: There is active support on the DISCORD channel https://discord.vdo.ninja, Reddit, and limited support via email: steve@seguin.email  If paid support is requested, there are capable users in the community who can be recommended.
 
 * LISTED KNOWN ISSUES: On the main website, currently known issues will be listed, often with links to solutions.
 

@@ -1,3 +1,9 @@
+**Archived guide — use the [current current troubleshooting and known issues](https://docs.vdo.ninja/common-errors-and-known-issues).**
+
+This page describes older releases, including the former OBS.Ninja name. Version limits, workarounds, service details, and links below may no longer apply. For help, use [discord.vdo.ninja](https://discord.vdo.ninja).
+
+---
+
 * Grey video loaded from guest in room.
 Try adding &scale=100 and remove any bitrate limits set. If the issue persists, try a different video codec (&codec=vp9, for example) or ask the guest to connect with &q=2 (smooth and cool).
 

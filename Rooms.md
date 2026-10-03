@@ -1,3 +1,9 @@
+**Archived guide — use the [current room setup guide](https://docs.vdo.ninja/getting-started/rooms).**
+
+This page describes older releases, including the former OBS.Ninja name. Version limits, workarounds, service details, and links below may no longer apply. For help, use [discord.vdo.ninja](https://discord.vdo.ninja).
+
+---
+
 # Rooms 🚪
 
 The rooms feature creates a virtual room where multiple devices can connect to share audio and video. It offers echo-cancellation and text-chat support as well. A room's ‘director’ can manage the guests from the control room, easily accessing individual sources for integration into OBS.

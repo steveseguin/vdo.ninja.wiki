@@ -1,3 +1,9 @@
+**Historical release information — see [current product updates](https://updates.vdo.ninja/) and [official documentation](https://docs.vdo.ninja/).**
+
+This page describes older releases, including the former OBS.Ninja name. Version limits, workarounds, service details, and links below may no longer apply. For help, use [discord.vdo.ninja](https://discord.vdo.ninja).
+
+---
+
 # New features at a glance
 
 * [macOS support](#macOS-support)

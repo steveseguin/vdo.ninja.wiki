@@ -1,9 +1,7 @@
-Please feel free to make feature requests or submit bug reports; feedback of any kind is greatly appreciated. Development is largely based on user-feedback.
+# Feature requests and bug reports
 
-The best way to track submissions is to make them feature requests and bug reports directly to the GitHub repository here: [https://github.com/steveseguin/obsninja/issues](https://github.com/steveseguin/obsninja/issues)
+Submit feature requests and reproducible bugs through the [VDO.Ninja issue tracker](https://github.com/steveseguin/vdo.ninja/issues). Search existing issues first. Explain the workflow you want to support, or provide reproduction steps and relevant browser, OS, and application versions for a bug.
 
-You can also submit bug reports or feature requests elsewhere, though they are more likely to be lost or missed:
+For setup questions and discussion, join [Discord](https://discord.vdo.ninja) or [r/vdoninja](https://www.reddit.com/r/vdoninja/). Current instructions are at [docs.vdo.ninja](https://docs.vdo.ninja/).
 
-**developer/maintainer**: [steve@seguin.email](mailto:steve@seguin.email)<br/>
-**Discord**: [discord.gg/EksyhGA](https://discord.gg/EksyhGA)<br/>
-**Reddit**: [reddit.com/r/obsninja](reddit.com/r/obsninja)
+Remove private links, passwords, and access tokens from public reports. For urgent or business inquiries, [email Steve](mailto:steve@seguin.email).

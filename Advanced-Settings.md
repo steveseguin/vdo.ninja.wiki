@@ -1,3 +1,9 @@
+**Archived guide — use the [current URL parameter reference](https://docs.vdo.ninja/advanced-settings).**
+
+This page describes older releases, including the former OBS.Ninja name. Version limits, workarounds, service details, and links below may no longer apply. For help, use [discord.vdo.ninja](https://discord.vdo.ninja).
+
+---
+
 **Table of contents**
 
 <!--ts-->

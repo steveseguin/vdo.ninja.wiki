@@ -1,3 +1,9 @@
+**Historical release information — see [current product updates](https://updates.vdo.ninja/) and [official documentation](https://docs.vdo.ninja/).**
+
+This page describes older releases, including the former OBS.Ninja name. Version limits, workarounds, service details, and links below may no longer apply. For help, use [discord.vdo.ninja](https://discord.vdo.ninja).
+
+---
+
 Version 17 mainly focuses on user feature requests. Apologies that I didn't get all requested features included this time around, but please be sure to keep the requests coming. As always, please report bugs and provide feedback; it is critical to ensure development continues in a health direction.
 
 If there are problems with version 17, the previous version of OBS.Ninja can still be found at [https://obs.ninja/v164 ](https://obs.ninja/v164 )

@@ -1,3 +1,9 @@
+**Historical release information — see [current product updates](https://updates.vdo.ninja/) and [official documentation](https://docs.vdo.ninja/).**
+
+This page describes older releases, including the former OBS.Ninja name. Version limits, workarounds, service details, and links below may no longer apply. For help, use [discord.vdo.ninja](https://discord.vdo.ninja).
+
+---
+
 * V16.4 (updated March 1st 2021) https://obs.ninja/v16 **[(release notes)](https://github.com/steveseguin/obsninja/wiki/v16.4-update-notes)**
 * V16.3 (updated Feb 24th 2021) **[(release notes)](https://github.com/steveseguin/obsninja/wiki/v16.3-update-notes)**
 * V16.0 (updated January 30th 2021) **[(release notes)](https://github.com/steveseguin/obsninja/wiki/v16-release-notes)**
